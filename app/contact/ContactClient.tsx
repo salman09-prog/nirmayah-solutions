@@ -237,7 +237,7 @@ function QuickContact() {
   );
 }
 
-/* ---------- ENHANCED MAIN FORM (With Custom Theme Validation) ---------- */
+/* ---------- ENHANCED MAIN FORM (With Required Email Validation) ---------- */
 function ContactForm() {
   const [status, setStatus] = useState<
     "idle" | "loading" | "success" | "error"
@@ -256,13 +256,20 @@ function ContactForm() {
 
     if (!name || name.trim().length < 2)
       errors.name = "Please enter your full name.";
+
     if (!phone || phone.trim().length === 0) {
       errors.phone = "Phone number is required.";
     } else if (!/^\+?[\d\s-]{10,}$/.test(phone)) {
       errors.phone = "Please enter a valid 10-digit phone number.";
     }
-    if (email && !/^\S+@\S+\.\S+$/.test(email))
+
+    // Email is now STRICTLY REQUIRED on the Contact Us page
+    if (!email || email.trim().length === 0) {
+      errors.email = "Email address is required.";
+    } else if (!/^\S+@\S+\.\S+$/.test(email)) {
       errors.email = "Please enter a valid email address.";
+    }
+
     if (!location || location.trim().length === 0)
       errors.location = "Please provide your area or location.";
     if (!property) errors.property = "Please select a property type.";
@@ -409,16 +416,25 @@ function ContactForm() {
                       error={fieldErrors.phone}
                       onChange={() => clearFieldError("phone")}
                     />
-                    <div className="md:col-span-2">
-                      <Field
-                        label="Location / Area"
-                        name="location"
-                        required
-                        disabled={status === "loading"}
-                        error={fieldErrors.location}
-                        onChange={() => clearFieldError("location")}
-                      />
-                    </div>
+
+                    {/* EMAIL IS NOW REQUIRED */}
+                    <Field
+                      label="Email address"
+                      name="email"
+                      type="email"
+                      required
+                      disabled={status === "loading"}
+                      error={fieldErrors.email}
+                      onChange={() => clearFieldError("email")}
+                    />
+                    <Field
+                      label="Location / Area"
+                      name="location"
+                      required
+                      disabled={status === "loading"}
+                      error={fieldErrors.location}
+                      onChange={() => clearFieldError("location")}
+                    />
 
                     <Select
                       label="Property type"
@@ -1032,7 +1048,6 @@ export function FinalCTA() {
           </Reveal>
 
           <Reveal delay={240}>
-            {/* Mobile: Buttons stack and take full width. Desktop: Side-by-side */}
             <div className="mt-7 sm:mt-9 flex flex-col sm:flex-row justify-center gap-3">
               <a
                 href="tel:+910000000000"
@@ -1044,7 +1059,7 @@ export function FinalCTA() {
               <button
                 onClick={() => {
                   setIsModalOpen(true);
-                  document.body.style.overflow = "hidden"; // Prevent scrolling
+                  document.body.style.overflow = "hidden";
                 }}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-white/10 px-6 sm:px-8 py-3.5 sm:py-4 text-sm font-semibold border border-white/20 hover:bg-white/15 transition"
               >
@@ -1075,19 +1090,16 @@ export function FinalCTA() {
       {/* ---------- APPOINTMENT MODAL OVERLAY ---------- */}
       {isModalOpen && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center p-2 sm:p-4 md:p-6 animate-fade-in text-left">
-          {/* Dark Blurred Backdrop */}
           <div
             className="absolute inset-0 bg-primary/40 backdrop-blur-sm"
             aria-hidden="true"
           />
 
-          {/* Modal Container */}
           <div className="relative z-10 w-full max-w-2xl max-h-[95vh] sm:max-h-[90vh] overflow-y-auto scrollbar-thin rounded-2xl sm:rounded-3xl bg-white shadow-2xl">
-            {/* Close Button */}
             <button
               onClick={() => {
                 setIsModalOpen(false);
-                document.body.style.overflow = "auto"; // Restore scrolling
+                document.body.style.overflow = "auto";
               }}
               className="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 grid h-8 w-8 place-items-center rounded-full bg-secondary text-primary hover:bg-border transition-colors"
               aria-label="Close modal"
@@ -1095,7 +1107,6 @@ export function FinalCTA() {
               <X className="h-4 w-4" />
             </button>
 
-            {/* Render the Appointment Form Component */}
             <div className="p-0.5 sm:p-1">
               <AppointmentForm sourcePage="Dark CTA Section" />
             </div>

@@ -127,7 +127,6 @@ export function AppointmentForm({
 
     try {
       if (file) {
-        // NOTE: Ensure this API endpoint exists and works
         const uploadResponse = await fetch(
           `/api/upload?filename=${encodeURIComponent(file.name)}`,
           {
@@ -161,7 +160,6 @@ export function AppointmentForm({
         imageUrl: uploadedImageUrl,
       };
 
-      // NOTE: Ensure this API endpoint exists and works
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -486,6 +484,7 @@ function Field({
   );
 }
 
+/* ---------- SMOOTH SLIDING SELECT COMPONENT ---------- */
 function Select({
   label,
   name,
@@ -549,26 +548,31 @@ function Select({
         />
       </button>
 
-      {isOpen && !disabled && (
-        <div className="absolute z-50 mt-2 w-full overflow-hidden rounded-2xl bg-white border border-border shadow-glow animate-fade-in listbox">
-          <div className="max-h-60 overflow-y-auto p-1.5 scrollbar-thin">
-            {options.map((o) => (
-              <div
-                key={o}
-                role="option"
-                aria-selected={selected === o}
-                onClick={() => handleSelect(o)}
-                className={`cursor-pointer rounded-xl px-4 py-2.5 text-sm sm:text-base transition-colors flex items-center justify-between gap-2 ${selected === o ? "bg-secondary text-primary font-semibold" : "text-foreground/80 hover:bg-ivory"}`}
-              >
-                <span className="truncate">{o}</span>
-                {selected === o && (
-                  <Check className="h-4 w-4 sm:h-5 sm:w-5 text-leaf shrink-0" />
-                )}
-              </div>
-            ))}
-          </div>
+      {/* Changed to Smooth Slider instead of Conditional Fade */}
+      <div
+        className={`absolute z-50 w-full overflow-hidden rounded-2xl bg-white transition-all duration-300 ease-in-out ${
+          isOpen && !disabled
+            ? "mt-2 max-h-[300px] border border-border shadow-glow opacity-100 pointer-events-auto"
+            : "mt-0 max-h-0 border-transparent shadow-none opacity-0 pointer-events-none"
+        }`}
+      >
+        <div className="max-h-60 overflow-y-auto p-1.5 scrollbar-thin">
+          {options.map((o) => (
+            <div
+              key={o}
+              role="option"
+              aria-selected={selected === o}
+              onClick={() => handleSelect(o)}
+              className={`cursor-pointer rounded-xl px-4 py-2.5 text-sm sm:text-base transition-colors flex items-center justify-between gap-2 ${selected === o ? "bg-secondary text-primary font-semibold" : "text-foreground/80 hover:bg-ivory"}`}
+            >
+              <span className="truncate">{o}</span>
+              {selected === o && (
+                <Check className="h-4 w-4 sm:h-5 sm:w-5 text-leaf shrink-0" />
+              )}
+            </div>
+          ))}
         </div>
-      )}
+      </div>
 
       {error && (
         <p className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-destructive animate-fade-in pl-1">
@@ -579,7 +583,7 @@ function Select({
   );
 }
 
-/* ---------- PREMIUM CUSTOM DATE PICKER (Shadcn Style) ---------- */
+/* ---------- SMOOTH SLIDING CUSTOM DATE PICKER ---------- */
 function DatePicker({
   label,
   name,
@@ -684,8 +688,16 @@ function DatePicker({
         <CalendarIcon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0 text-muted-foreground ml-2" />
       </button>
 
-      {isOpen && !disabled && (
-        <div className="absolute z-50 mt-2 w-full min-w-[280px] max-w-[320px] p-4 bg-white border border-border rounded-2xl shadow-glow animate-fade-in left-0 md:right-0 md:left-auto">
+      {/* Changed to Smooth Slider instead of Conditional Fade */}
+      <div
+        className={`absolute z-50 w-full min-w-[280px] max-w-[320px] bg-white overflow-hidden rounded-2xl transition-all duration-300 ease-in-out left-0 md:right-0 md:left-auto ${
+          isOpen && !disabled
+            ? "mt-2 max-h-[400px] border border-border shadow-glow opacity-100 pointer-events-auto"
+            : "mt-0 max-h-0 border-transparent shadow-none opacity-0 pointer-events-none"
+        }`}
+      >
+        {/* Inner wrapper holds the padding so max-h-0 can completely hide it */}
+        <div className="p-4">
           <div className="flex items-center justify-between mb-4">
             <button
               type="button"
@@ -759,7 +771,7 @@ function DatePicker({
             })}
           </div>
         </div>
-      )}
+      </div>
 
       {error && (
         <p className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-destructive animate-fade-in pl-1">
