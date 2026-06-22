@@ -134,16 +134,23 @@ export async function POST(req: Request) {
         preferredDate,
       });
 
-      sendEmail({
-        senderText: "Nirmayah Solutions",
-        receiver: email,
-        subject:
-          leadType === "booking"
-            ? "Appointment Request Received"
-            : "We've received your inquiry",
-        body: customerHtml,
-        purpose: `New ${leadType} - Customer Auto-Reply`,
-      }).catch((err) => console.error("⚠️ Background task failed:", err));
+      // FIX: We must 'await' this so Vercel doesn't kill the function before it sends!
+      try {
+        await sendEmail({
+          senderText: "Nirmayah Solutions",
+          receiver: email,
+          subject:
+            leadType === "booking"
+              ? "Appointment Request Received"
+              : "We've received your inquiry",
+          body: customerHtml,
+          purpose: `New ${leadType} - Customer Auto-Reply`,
+        });
+      } catch (err) {
+        // We catch the error here so that if the customer email fails (e.g. invalid address),
+        // it doesn't crash the route and the Lead is still successfully saved to your DB.
+        console.error("⚠️ Customer email failed to send:", err);
+      }
     }
 
     return NextResponse.json(
