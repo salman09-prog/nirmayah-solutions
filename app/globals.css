@@ -1,26 +1,250 @@
 @import "tailwindcss";
+@import "tw-animate-css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* Dark mode configuration */
+@custom-variant dark (&:is(.dark *));
 
+/* Tailwind v4 Inline Theme Configuration */
 @theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Brand colors */
+  --color-sage: var(--sage);
+  --color-sage-soft: var(--sage-soft);
+  --color-amber-warm: var(--amber-warm);
+  --color-ivory: var(--ivory);
+  --color-ivory-deep: var(--ivory-deep);
+  --color-leaf: var(--leaf);
+
+  /* Typography */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* CSS Variables */
+:root {
+  --radius: 1rem;
+
+  /* Brand palette */
+  --ivory: oklch(0.985 0.008 95);
+  --ivory-deep: oklch(0.965 0.013 92);
+  --background: oklch(0.985 0.008 95);
+  --foreground: oklch(0.235 0.018 150);
+
+  --primary: oklch(0.395 0.07 140); /* deep olive */
+  --primary-foreground: oklch(0.985 0.008 95);
+
+  --sage: oklch(0.65 0.085 150);
+  --sage-soft: oklch(0.88 0.045 145);
+  --leaf: oklch(0.55 0.13 145);
+
+  --secondary: oklch(0.92 0.025 130);
+  --secondary-foreground: oklch(0.28 0.04 145);
+
+  --amber-warm: oklch(0.72 0.16 60);
+  --accent: oklch(0.72 0.16 60);
+  --accent-foreground: oklch(0.99 0.01 90);
+
+  --muted: oklch(0.95 0.015 100);
+  --muted-foreground: oklch(0.48 0.025 145);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.235 0.018 150);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.235 0.018 150);
+
+  --destructive: oklch(0.6 0.22 25);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.9 0.02 130);
+  --input: oklch(0.92 0.018 130);
+  --ring: oklch(0.65 0.085 150);
+
+  /* Shadows & Gradients */
+  --shadow-soft: 0 10px 40px -15px oklch(0.395 0.07 140 / 0.18);
+  --shadow-glow: 0 20px 60px -20px oklch(0.395 0.07 140 / 0.35);
+  --shadow-amber: 0 15px 40px -15px oklch(0.72 0.16 60 / 0.45);
+  --gradient-hero: linear-gradient(
+    135deg,
+    oklch(0.985 0.008 95) 0%,
+    oklch(0.94 0.03 130) 100%
+  );
+  --gradient-leaf: linear-gradient(
+    135deg,
+    oklch(0.65 0.085 150) 0%,
+    oklch(0.395 0.07 140) 100%
+  );
+  --gradient-amber: linear-gradient(
+    135deg,
+    oklch(0.78 0.14 70) 0%,
+    oklch(0.68 0.18 50) 100%
+  );
+}
+
+/* Base Styles */
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    font-weight: 500;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Typography Utilities */
+@utility text-balance {
+  text-wrap: balance;
+}
+@utility text-pretty {
+  text-wrap: pretty;
+}
+
+/* Shadow Utilities */
+@utility shadow-soft {
+  box-shadow: var(--shadow-soft);
+}
+@utility shadow-glow {
+  box-shadow: var(--shadow-glow);
+}
+@utility shadow-amber {
+  box-shadow: var(--shadow-amber);
+}
+
+/* Gradient Utilities */
+@utility bg-gradient-hero {
+  background: var(--gradient-hero);
+}
+@utility bg-gradient-leaf {
+  background: var(--gradient-leaf);
+}
+@utility bg-gradient-amber {
+  background: var(--gradient-amber);
+}
+
+/* UI Component Utilities */
+@utility glass-card {
+  background: color-mix(in oklab, white 75%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid color-mix(in oklab, white 60%, transparent);
+}
+
+@utility leaf-divider {
+  background-image: radial-gradient(
+    circle at 50% 0%,
+    var(--sage-soft) 0%,
+    transparent 60%
+  );
+}
+
+/* Keyframes */
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(1deg);
+  }
+}
+
+@keyframes float-slower {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-18px) rotate(-1.5deg);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 oklch(0.65 0.085 150 / 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 18px oklch(0.65 0.085 150 / 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 oklch(0.65 0.085 150 / 0);
+  }
+}
+
+/* Animation Utilities */
+@utility animate-float {
+  animation: float-slow 6s ease-in-out infinite;
+}
+@utility animate-float-delayed {
+  animation: float-slower 8s ease-in-out infinite;
+}
+@utility animate-fade-up {
+  animation: fade-up 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@utility animate-fade-in {
+  animation: fade-in 0.8s ease-out both;
+}
+@utility animate-pulse-ring {
+  animation: pulse-ring 2.2s ease-out infinite;
 }
