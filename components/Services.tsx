@@ -12,18 +12,10 @@ import zoneWalls from "@/public/zone-walls.jpg";
 import zoneStorage from "@/public/zone-storage.jpg";
 import zoneCommercial from "@/public/zone-commercial.jpg";
 
+// Aligned exactly with the "What We Do" image graphic
 const HOMEPAGE_SERVICES = [
   {
-    name: "Termite Control",
-    slug: "termite-control",
-    short: "Silent damage to wood, walls, and furniture structural paths.",
-    price: "From ₹4,499*",
-    duration: "2–4 hours",
-    warranty: "5-Year Warranty",
-    img: zoneWalls,
-  },
-  {
-    name: "Cockroach Control",
+    name: "Cockroaches Management Services",
     slug: "cockroach-control",
     short: "Hidden colonies behind high-heat appliances and dark cabinets.",
     price: "From ₹999*",
@@ -32,16 +24,7 @@ const HOMEPAGE_SERVICES = [
     img: zoneKitchen,
   },
   {
-    name: "Rodent Control",
-    slug: "rodent-control",
-    short: "Contamination mapping, exclusion seals, and hidden pathways.",
-    price: "From ₹1,499*",
-    duration: "45–60 mins",
-    warranty: "90-Day Warranty",
-    img: zoneStorage,
-  },
-  {
-    name: "Mosquito Control",
+    name: "Mosquitoes Management Services",
     slug: "mosquito-control",
     short: "Foliage barrier sprays and source reduction breeding sweeps.",
     price: "From ₹1,199*",
@@ -50,7 +33,16 @@ const HOMEPAGE_SERVICES = [
     img: zoneGarden,
   },
   {
-    name: "Bed Bug Treatment",
+    name: "Rodent Management Services",
+    slug: "rodent-control",
+    short: "Contamination mapping, exclusion seals, and hidden pathways.",
+    price: "From ₹1,499*",
+    duration: "45–60 mins",
+    warranty: "90-Day Warranty",
+    img: zoneStorage,
+  },
+  {
+    name: "Bed bug Management Services",
     slug: "bed-bug-treatment",
     short: "Mattress-safe extraction and cycle-breaking hidden egg purges.",
     price: "From ₹1,999*",
@@ -59,16 +51,35 @@ const HOMEPAGE_SERVICES = [
     img: zoneBedroom,
   },
   {
-    name: "Commercial IPM",
-    slug: "commercial-pest-mgmt",
-    short: "Discreet corporate and food-safe hospitality maintenance plans.",
+    name: "Fly Management Services",
+    slug: "fly-management",
+    short: "Targeted baits, UV traps, and sanitation audits for a fly-free zone.",
+    price: "From ₹1,299*",
+    duration: "45 mins",
+    warranty: "30-Day Warranty",
+    img: zoneCommercial,
+  },
+  {
+    name: "Invisible Grill Installation",
+    slug: "invisible-grill",
+    short: "High-tensile, rust-proof stainless steel cables for safety and unblocked views.",
     price: "Custom Quote",
-    duration: "Monthly Visits",
-    warranty: "Continuous AMC",
+    duration: "1-2 Days",
+    warranty: "5-Year Warranty",
+    img: zoneWalls,
+  },
+  {
+    name: "Bird Control Services",
+    slug: "bird-control",
+    short: "Humane bird netting and spike installations to prevent roosting and droppings.",
+    price: "Custom Quote",
+    duration: "Half Day",
+    warranty: "3-Year Warranty",
     img: zoneCommercial,
   },
 ];
 
+// NOTE: Ensure the 'export' keyword is right here!
 export function Services() {
   return (
     <section id="services" className="bg-ivory-deep py-24 md:py-32">
@@ -78,12 +89,10 @@ export function Services() {
           <Reveal>
             <div>
               <span className="text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
-                Targeted Treatments
+                Comprehensive Protection
               </span>
               <h2 className="mt-3 font-display text-4xl text-primary md:text-5xl">
-                Specialized protection,
-                <br />
-                tailored to each pest.
+                What We Do
               </h2>
             </div>
           </Reveal>
@@ -92,7 +101,7 @@ export function Services() {
               href="/services"
               className="inline-flex items-center gap-2 rounded-full border border-primary/15 bg-white px-6 py-3.5 text-sm font-semibold text-primary shadow-soft hover:bg-secondary transition-all"
             >
-              View All 9 Protocols <ArrowRight className="h-4 w-4" />
+              View All Protocols <ArrowRight className="h-4 w-4" />
             </Link>
           </Reveal>
         </div>
@@ -118,7 +127,7 @@ export function Services() {
 
                 {/* Core Context Block */}
                 <div className="p-6 flex flex-col flex-grow bg-white">
-                  <h3 className="font-display text-2xl text-primary group-hover:text-leaf transition-colors duration-300">
+                  <h3 className="font-display text-xl sm:text-2xl text-primary group-hover:text-leaf transition-colors duration-300">
                     {s.name}
                   </h3>
                   <p className="mt-2 text-sm text-muted-foreground leading-relaxed flex-grow">
@@ -150,7 +159,7 @@ export function Services() {
                   </div>
 
                   {/* Context Footer Action */}
-                  <div className="flex items-center justify-between border-t border-border/50 pt-4 mt-auto">
+                  <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between border-t border-border/50 pt-4 mt-auto gap-3 sm:gap-0">
                     <span className="text-[11px] font-semibold text-leaf tracking-wide flex items-center gap-1">
                       <ShieldCheck className="h-3.5 w-3.5" /> {s.warranty}
                     </span>

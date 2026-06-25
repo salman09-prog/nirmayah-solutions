@@ -105,7 +105,14 @@ export function Footer() {
                   className="flex items-center justify-center lg:justify-start gap-2 sm:gap-2.5 hover:text-leaf transition-colors"
                 >
                   <PhoneCall className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-leaf shrink-0" />{" "}
-                  <span className="truncate">+91 00000 00000</span>
+                  <span className="truncate">+91 91364 49149</span>
+                </a>
+                     <a
+                  href="tel:+910000000000"
+                  className="flex items-center justify-center lg:justify-start gap-2 sm:gap-2.5 hover:text-leaf transition-colors"
+                >
+                  <PhoneCall className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-leaf shrink-0" />{" "}
+                  <span className="truncate">+91 91364 49150</span>
                 </a>
               </li>
               <li>
@@ -125,7 +132,7 @@ export function Footer() {
                   className="flex items-center justify-center lg:justify-start gap-2 sm:gap-2.5 hover:text-leaf transition-colors"
                 >
                   <Mail className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-leaf shrink-0" />{" "}
-                  <span className="truncate">care@nirmayah.in</span>
+                  <span className="truncate">info@nirmayahsolutions.in</span>
                 </a>
               </li>
               <li>
@@ -139,7 +146,9 @@ export function Footer() {
                   <span className="leading-snug text-pretty text-center lg:text-left">
                     Headquarters <br />
                     <span className="text-[10px] sm:text-xs font-normal text-muted-foreground">
-                      Mumbai, Maharashtra
+                      Unit #3, The Heights
+                      Marol Maroshi Bus Depot,
+                      Andheri East, Mumbai-400059
                     </span>
                   </span>
                 </a>

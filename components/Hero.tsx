@@ -44,23 +44,22 @@ export function Hero() {
 
             <Reveal delay={80}>
               <h1 className="mt-5 font-display text-4xl leading-[1.05] text-primary md:text-6xl lg:text-[68px]">
-                Protect your home
+                Protecting Spaces,
                 <span className="block italic text-leaf">
-                  before pests take over.
+                  Preserving Lives.
                 </span>
               </h1>
             </Reveal>
 
             <Reveal delay={160}>
               <p className="mt-5 max-w-xl text-pretty text-base text-muted-foreground md:text-lg">
-                Nirmayah Solutions delivers premium, family-safe pest protection
-                for homes and businesses — backed by trained technicians, gentle
-                treatments and year-round prevention plans.
+                Science-led, eco-responsible pest management solution for
+                healthier and safer environments.
               </p>
             </Reveal>
 
             <Reveal delay={240}>
-              <div className="mt-2 flex flex-wrap items-center gap-3">
+              <div className="mt-6 flex flex-wrap items-center gap-3">
                 {/* Changed to a button to open the modal */}
                 <button
                   onClick={() => {
@@ -169,7 +168,7 @@ export function Hero() {
       {isModalOpen && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 animate-fade-in">
           {/* Dark Blurred Backdrop */}
-         <div
+          <div
             className="absolute inset-0 bg-primary/40 backdrop-blur-sm"
             aria-hidden="true"
           />

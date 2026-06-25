@@ -29,8 +29,6 @@ export async function POST(req: Request) {
       location,
       property,
       service,
-      pest,
-      urgency,
       preferredDate,
       preferredSlot,
       imageUrl,
@@ -69,8 +67,6 @@ export async function POST(req: Request) {
     const cleanLocation = location ? sanitize(location) : "Not Provided";
     const cleanProperty = property ? sanitize(property) : "Not Specified";
     const cleanService = service ? sanitize(service) : "General Inquiry";
-    const cleanPest = pest ? sanitize(pest) : "Not Specified";
-    const cleanUrgency = urgency ? sanitize(urgency) : "Standard";
 
     // Save to Mongo
     const newLead = await Lead.create({
@@ -82,11 +78,9 @@ export async function POST(req: Request) {
       location: cleanLocation,
       propertyType: cleanProperty,
       serviceNeeded: cleanService,
-      pestType: cleanPest,
-      urgency: cleanUrgency,
       preferredDate: preferredDate ? sanitize(preferredDate) : undefined,
       preferredSlot: preferredSlot ? sanitize(preferredSlot) : undefined,
-      imageUrl, // Vercel Blob URL
+      imageUrl,
       message: message ? sanitize(message).substring(0, 1000) : undefined,
     });
 
@@ -107,8 +101,6 @@ export async function POST(req: Request) {
       location: cleanLocation,
       propertyType: cleanProperty,
       serviceNeeded: cleanService,
-      pestType: cleanPest,
-      urgency: cleanUrgency,
       preferredDate,
       preferredSlot,
       imageUrl,
@@ -134,7 +126,6 @@ export async function POST(req: Request) {
         preferredDate,
       });
 
-      // FIX: We must 'await' this so Vercel doesn't kill the function before it sends!
       try {
         await sendEmail({
           senderText: "Nirmayah Solutions",
@@ -147,8 +138,6 @@ export async function POST(req: Request) {
           purpose: `New ${leadType} - Customer Auto-Reply`,
         });
       } catch (err) {
-        // We catch the error here so that if the customer email fails (e.g. invalid address),
-        // it doesn't crash the route and the Lead is still successfully saved to your DB.
         console.error("⚠️ Customer email failed to send:", err);
       }
     }

@@ -60,16 +60,13 @@ export const getContactLeadAdminTemplate = (data: any) => {
     .uploaded-img { width: 100%; max-width: 400px; border-radius: 12px; margin-top: 10px; border: 1px solid #e2e8f0; }
   `;
 
-  const isUrgent =
-    data.urgency.toLowerCase().includes("immediate") ||
-    data.urgency.toLowerCase().includes("today");
+  // const isUrgent =
+  //   data.urgency.toLowerCase().includes("immediate") ||
+  //   data.urgency.toLowerCase().includes("today");
 
   const html = `
     <div class="content">
-      <span class="badge ${isBooking ? "badge-booking" : isUrgent ? "badge-urgent" : "badge-normal"}">
-        ${isBooking ? "📅 APPOINTMENT REQUEST" : "Urgency: " + data.urgency}
-      </span>
-      
+
       <h2 style="margin: 0 0 10px 0; color: #0f172a; font-size: 22px;">
         ${isBooking ? "New Appointment Request" : "New Pest Inquiry"}
       </h2>
@@ -93,7 +90,6 @@ export const getContactLeadAdminTemplate = (data: any) => {
         <tr><td class="data-label">Service</td><td class="data-value">${data.serviceNeeded}</td></tr>
         ${data.location !== "Not Provided" ? `<tr><td class="data-label">Location</td><td class="data-value">${data.location} <br/><a href="${mapLink}" target="_blank" class="btn btn-map">📍 Open Maps</a></td></tr>` : ""}
         ${data.propertyType !== "Not Specified" ? `<tr><td class="data-label">Property</td><td class="data-value">${data.propertyType}</td></tr>` : ""}
-        ${data.pestType !== "Not Specified" ? `<tr><td class="data-label">Pest</td><td class="data-value">${data.pestType}</td></tr>` : ""}
       </table>
       
       ${

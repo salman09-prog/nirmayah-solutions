@@ -23,6 +23,9 @@ import {
   Star,
   Users,
   X,
+  Handshake,
+  BookOpen,
+  Leaf,
 } from "lucide-react";
 import Image from "next/image";
 import aboutFamily from "@/public/about-family.jpg";
@@ -61,57 +64,48 @@ function Certifications() {
   );
 }
 
-function Story() {
+export function Story() {
+  // We mapped the second half of the client's text into the timeline design
   const timeline = [
     {
-      year: "The Beginning",
-      title: "Started as a frustrated homeowner",
-      body: "Founded after realizing the industry needed a calmer, safer approach to pest control.",
+      year: "The Promise",
+      title: "Methodical & Lasting Protection",
+      body: "Every engagement we take on is guided by that promise - methodical, safe, and lasting protection for our clients and their environments.",
     },
     {
-      year: "The Standard",
-      title: "Built our family-safe protocol",
-      body: "Codified gentle, low-residue treatments and a strict inspection-first standard for every visit.",
+      year: "The Reach",
+      title: "Protecting Diverse Environments",
+      body: "We operate across residential complexes, commercial establishments, healthcare facilities, hospitality chains, food processing units, and warehouses.",
     },
     {
-      year: "The Expansion",
-      title: "Expanded to commercial care",
-      body: "Began long-term IPM contracts for kitchens, clinics, schools and warehouses.",
-    },
-    {
-      year: "Today",
-      title: "Growing through word of mouth",
-      body: "Still small enough to know your name. Still treating every property like our own.",
+      year: "The Approach",
+      title: "Global Standards, Local Practices",
+      body: "Our certified technicians combine global standards with locally adapted practices to deliver interventions that work - and that last.",
     },
   ];
+
   return (
     <section className="bg-background py-16 md:py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="grid gap-14 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
+          {/* LEFT COLUMN */}
           <Reveal>
             <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
               <FileText className="h-3.5 w-3.5" /> Our story
             </span>
             <h2 className="mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
-              We started because pest control felt
-              <span className="italic text-leaf">
+              Every space deserves to be
+              <span className="italic text-leaf block sm:inline">
                 {" "}
-                harsh, rushed and unclear.
+                free from the threat of pests.
               </span>
             </h2>
 
             <div className="mt-6 md:mt-8 space-y-4 md:space-y-5 text-sm md:text-base text-foreground/80 text-pretty">
               <p>
-                Most families we met had the same story — someone showed up in a
-                hurry, sprayed everything in sight, left a strong smell behind
-                and disappeared until the pests returned. The home never really
-                felt safe afterwards.
-              </p>
-              <p>
-                Nirmayah Solutions began as a quiet response to that. We slowed
-                the process down. We started <em>looking</em> before treating.
-                We swapped heavy chemicals for targeted, low-residue methods
-                that respect children, pets and the people who live in the home.
+                Niramayah Solutions was founded on a straightforward belief -
+                that every space where people live, work, and heal deserves to
+                be free from the threat of pests.
               </p>
             </div>
 
@@ -119,17 +113,17 @@ function Story() {
               <div className="flex items-center gap-3 mb-2">
                 <Heart className="h-5 w-5 text-leaf shrink-0" />
                 <h3 className="font-bold text-primary">
-                  Growing Through Word of Mouth
+                  The Meaning of Niramayah
                 </h3>
               </div>
               <p className="text-sm text-muted-foreground">
-                We don't rely on aggressive sales tactics. Our business grows
-                simply because our customers trust us enough to recommend us to
-                their neighbors.
+                The name Niramayah itself speaks to our deepest purpose: rooted
+                in Sanskrit, it means free from disease.
               </p>
             </div>
           </Reveal>
 
+          {/* RIGHT COLUMN */}
           <Reveal delay={120}>
             <div className="relative">
               <div className="relative overflow-hidden rounded-3xl shadow-glow">
@@ -141,10 +135,10 @@ function Story() {
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 text-white">
                   <div className="text-[10px] sm:text-[11px] uppercase tracking-[0.2em] opacity-80">
-                    Why we exist
+                    Our Deepest Purpose
                   </div>
                   <div className="mt-1 font-display text-lg sm:text-xl">
-                    So families can stop thinking about pests.
+                    Free from disease.
                   </div>
                 </div>
               </div>
@@ -176,8 +170,6 @@ function Story() {
   );
 }
 
-/* ---------- 1. CAPABLE & EMOTIONAL HERO ---------- */
-
 function Hero() {
   return (
     <section className="relative pt-20 pb-16 md:pt-32 md:pb-24 overflow-hidden bg-background">
@@ -194,22 +186,25 @@ function Hero() {
         </Reveal>
 
         <Reveal delay={100}>
-          {/* Scaled text for smaller screens */}
+          {/* Main Heading */}
           <h1 className="mt-6 sm:mt-8 font-display text-4xl leading-[1.1] sm:text-5xl text-primary md:text-7xl lg:text-[80px] text-balance">
-            Pest control built on <br />
-            <span className="italic text-leaf">empathy, not chemicals.</span>
+            A Healthier Environment <br />
+            <span className="italic text-leaf">Starts Right Here</span>
           </h1>
         </Reveal>
 
         <Reveal delay={200}>
+          {/* Description */}
           <p className="mx-auto mt-6 sm:mt-8 max-w-2xl text-base sm:text-lg md:text-xl text-foreground/80 leading-relaxed text-pretty">
             <span className="font-semibold text-primary">
-              Safe. Effective. Trusted by families.
+              "Our mission is not merely to eliminate pests - it is to restore
+              peace of mind, protect public health, and leave every environment
+              safer than we found it."
             </span>{" "}
             <br className="hidden md:block" />
-            We are a collective of technicians and customer champions redefining
-            home protection. No rushed visits. No toxic fumes. Just quiet,
-            reliable care.
+            <span className="text-sm md:text-base">
+              — Core Mission, Niramayah Solutions
+            </span>
           </p>
         </Reveal>
       </div>
@@ -217,39 +212,40 @@ function Hero() {
   );
 }
 
-function Values() {
+export function Values() {
   const values = [
     {
       icon: ShieldCheck,
-      title: "Safe Around Children & Pets",
-      body: "Every product, dose and method is chosen with your family's safety as the absolute priority.",
-    },
-    {
-      icon: HandHeart,
-      title: "We Leave Your Home Clean",
-      body: "We lay drop-cloths, clean up our mess, and leave your space exactly the way we found it.",
-    },
-    {
-      icon: Clock,
-      title: "We Arrive When Promised",
-      body: "We value your time. We confirm appointments, show up on time, and don't rush the job.",
+      title: "Safety First",
+      body: "Every product and protocol is chosen to protect human health, pets, and the environment - not just to eliminate pests.",
     },
     {
       icon: FileText,
-      title: "Clear, Honest Communication",
-      body: "You get a written inspection report and a plain-language plan. No surprises, no jargon.",
-    },
-    {
-      icon: Sprout,
-      title: "Long-Term Prevention",
-      body: "Our goal is to solve the root cause so you need fewer visits over time, not to oversell you.",
+      title: "Transparency",
+      body: "We document every visit, every product applied, and every recommendation. Our clients never wonder what was done or why.",
     },
     {
       icon: BadgeCheck,
-      title: "Professional Execution",
-      body: "Trained technicians, calibrated equipment, and a strict checklist for every single visit.",
+      title: "Accountability",
+      body: "We stand behind our work. If a treatment does not perform, we return and make it right - at no additional cost.",
+    },
+    {
+      icon: BookOpen,
+      title: "Continual Learning",
+      body: "Our team undergoes regular training on emerging treatment technologies.",
+    },
+    {
+      icon: Leaf,
+      title: "Eco-Responsibility",
+      body: "We actively reduce our chemical footprint through bio-rational products, exclusion techniques, and habitat modification advice.",
+    },
+    {
+      icon: Handshake,
+      title: "Client Partnership",
+      body: "We view each engagement as a long-term relationship built on consistent service quality and honest communication.",
     },
   ];
+
   return (
     <section className="relative bg-ivory-deep py-16 md:py-24 lg:py-32">
       <div
@@ -260,11 +256,10 @@ function Values() {
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
             <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white px-3.5 py-1 text-xs font-medium text-primary">
-              <Compass className="h-3.5 w-3.5" /> Our Standards
+              <Compass className="h-3.5 w-3.5" /> What Drives Us
             </span>
             <h2 className="mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
-              Quiet promises we keep on{" "}
-              <span className="italic text-leaf">every single visit.</span>
+              Our Values & Commitments
             </h2>
           </div>
         </Reveal>
@@ -456,7 +451,7 @@ function TrustSection() {
 
 /* ---------- 8. LOCAL AUTHORITY / SEO ---------- */
 
-function LocalAuthority() {
+export function LocalAuthority() {
   const areas = ["Mumbai", "Navi Mumbai", "Thane", "Mira Road"];
 
   return (
@@ -500,19 +495,19 @@ function LocalAuthority() {
             </p>
           </Reveal>
 
+          {/* Map Container */}
           <Reveal delay={120}>
-            <div className="relative overflow-hidden rounded-3xl border border-border bg-white p-6 sm:p-8 md:p-10 shadow-glow text-center h-full flex flex-col justify-center">
-              <div className="grid h-14 w-14 sm:h-16 sm:w-16 place-items-center rounded-full bg-gradient-leaf text-white mx-auto mb-5 sm:mb-6">
-                <Users className="h-7 w-7 sm:h-8 sm:w-8" />
-              </div>
-              <h3 className="font-display text-xl sm:text-2xl text-primary mb-3">
-                Real Professionals. <br /> Real Accountability.
-              </h3>
-              <p className="text-muted-foreground text-xs sm:text-sm leading-relaxed">
-                When you call Nirmayah, you reach a person who actually knows
-                your neighborhood, your property type, and your follow-up plan.
-                No giant call centers, just genuine local care.
-              </p>
+            <div className="relative overflow-hidden rounded-3xl border border-border bg-white shadow-glow h-[400px] w-full">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120563.85600213854!2d72.8258!3d19.2319!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b1029c7b5b5b%3A0x63351d18f572719d!2sMira%20Road%2C%20Thane%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Service Area Map"
+              />
             </div>
           </Reveal>
         </div>
@@ -730,8 +725,8 @@ export default function AboutClientPage() {
         <Certifications />
         <Story />
         <Values />
-        <HowWeWork />
-        <TrustSection />
+        {/* <HowWeWork /> */}
+        {/* <TrustSection /> */}
         <LocalAuthority />
         <SafetyPromise />
         <TestimonialBanner />

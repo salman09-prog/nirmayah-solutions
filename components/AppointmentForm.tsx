@@ -153,7 +153,7 @@ export function AppointmentForm({
         property: formData.get("property"),
         pest: formData.get("pest"),
         service: formData.get("service") || prefilledService,
-        urgency: formData.get("urgency"),
+        // urgency: formData.get("urgency"),
         preferredDate: formData.get("preferredDate"),
         preferredSlot: formData.get("preferredSlot"),
         message: formData.get("message"),
@@ -323,7 +323,7 @@ export function AppointmentForm({
               ]}
               disabled={status === "uploading" || status === "submitting"}
             />
-            <Select
+            {/* <Select
               label="Urgency"
               name="urgency"
               options={[
@@ -332,7 +332,7 @@ export function AppointmentForm({
                 "Within 2 Days",
               ]}
               disabled={status === "uploading" || status === "submitting"}
-            />
+            /> */}
           </div>
         </div>
 

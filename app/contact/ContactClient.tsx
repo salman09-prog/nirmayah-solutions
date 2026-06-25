@@ -237,7 +237,6 @@ function QuickContact() {
   );
 }
 
-/* ---------- ENHANCED MAIN FORM (With Required Email Validation) ---------- */
 function ContactForm() {
   const [status, setStatus] = useState<
     "idle" | "loading" | "success" | "error"
@@ -252,7 +251,6 @@ function ContactForm() {
     const email = formData.get("email") as string;
     const location = formData.get("location") as string;
     const property = formData.get("property") as string;
-    const urgency = formData.get("urgency") as string;
 
     if (!name || name.trim().length < 2)
       errors.name = "Please enter your full name.";
@@ -263,7 +261,6 @@ function ContactForm() {
       errors.phone = "Please enter a valid 10-digit phone number.";
     }
 
-    // Email is now STRICTLY REQUIRED on the Contact Us page
     if (!email || email.trim().length === 0) {
       errors.email = "Email address is required.";
     } else if (!/^\S+@\S+\.\S+$/.test(email)) {
@@ -273,7 +270,6 @@ function ContactForm() {
     if (!location || location.trim().length === 0)
       errors.location = "Please provide your area or location.";
     if (!property) errors.property = "Please select a property type.";
-    if (!urgency) errors.urgency = "Please select an urgency level.";
 
     return errors;
   };
@@ -299,6 +295,13 @@ function ContactForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
       });
+      
+      // Catch server crashes (like the 500 error) before parsing JSON
+      const contentType = response.headers.get("content-type");
+      if (!contentType || !contentType.includes("application/json")) {
+        throw new Error("Server returned an invalid response. Check database connection.");
+      }
+
       const result = await response.json();
       if (!response.ok)
         throw new Error(result.error || "Something went wrong.");
@@ -392,7 +395,6 @@ function ContactForm() {
                       autoComplete="off"
                     />
 
-                    {/* Inject Routing Target for Tracking */}
                     <input
                       type="hidden"
                       name="email_page"
@@ -417,7 +419,6 @@ function ContactForm() {
                       onChange={() => clearFieldError("phone")}
                     />
 
-                    {/* EMAIL IS NOW REQUIRED */}
                     <Field
                       label="Email address"
                       name="email"
@@ -469,36 +470,6 @@ function ContactForm() {
                         "Not Sure",
                       ]}
                       disabled={status === "loading"}
-                    />
-                    <Select
-                      label="Pest type"
-                      name="pest"
-                      options={[
-                        "Cockroach",
-                        "Termite",
-                        "Rodent",
-                        "Mosquito",
-                        "Bed Bug",
-                        "Ant",
-                        "Wood Borer",
-                        "Not Sure / Other",
-                      ]}
-                      disabled={status === "loading"}
-                    />
-                    <Select
-                      label="Urgency level"
-                      name="urgency"
-                      options={[
-                        "Immediate / Emergency",
-                        "Today",
-                        "Within 2 Days",
-                        "This Week",
-                        "Just Need Information",
-                      ]}
-                      required
-                      disabled={status === "loading"}
-                      error={fieldErrors.urgency}
-                      onChange={() => clearFieldError("urgency")}
                     />
 
                     <div className="md:col-span-2">
@@ -871,149 +842,6 @@ function OfficeInfo() {
   );
 }
 
-/* ---------- 5. BELIEVABLE SERVICE AREA SECTION ---------- */
-function ServiceArea() {
-  const localAreas = [
-    "Mumbai",
-    "Thane",
-    "Navi Mumbai",
-    "Mira Road",
-    "Borivali",
-    "Andheri",
-    "Malad",
-    "Powai",
-  ];
-  return (
-    <section id="area" className="bg-ivory-deep py-16 md:py-24 lg:py-32">
-      <div className="mx-auto max-w-4xl px-5 md:px-8 text-center">
-        <Reveal>
-          <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white px-3.5 py-1 text-xs font-medium text-primary shadow-sm">
-            <MapPin className="h-3.5 w-3.5" /> Local Coverage
-          </span>
-          <h2 className="mt-4 md:mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
-            Areas We <span className="italic text-leaf">Serve.</span>
-          </h2>
-          <div className="mt-8 md:mt-10 flex flex-wrap justify-center gap-2 sm:gap-3">
-            {localAreas.map((area) => (
-              <div
-                key={area}
-                className="rounded-xl sm:rounded-2xl border border-border bg-white px-4 sm:px-6 py-2 sm:py-3 text-sm sm:text-lg font-display text-primary shadow-soft"
-              >
-                {area}
-              </div>
-            ))}
-          </div>
-          <div className="mt-8 md:mt-10 rounded-2xl bg-secondary/50 p-5 sm:p-6 inline-block text-center border border-border w-full sm:w-auto">
-            <div className="text-sm sm:text-base font-semibold text-primary">
-              More locations coming soon.
-            </div>
-            <div className="text-xs sm:text-sm text-muted-foreground mt-1 text-balance">
-              Don't see your area? Call us to confirm availability.
-            </div>
-            <a
-              href="tel:+910000000000"
-              className="mt-3 sm:mt-4 inline-flex items-center justify-center gap-2 text-sm font-bold text-leaf hover:text-primary transition-colors"
-            >
-              <PhoneCall className="h-3.5 w-3.5 sm:h-4 sm:w-4" /> Check
-              Availability
-            </a>
-          </div>
-        </Reveal>
-      </div>
-    </section>
-  );
-}
-
-/* ---------- 6. ENHANCED FAQ (Pricing added) ---------- */
-const FAQS = [
-  {
-    q: "How much does pest control cost?",
-    a: "Pricing depends on property size and treatment type. Contact us for a free, transparent estimate with absolutely no hidden charges.",
-  },
-  {
-    q: "How quickly will you respond?",
-    a: "Most messages and calls are answered within 2–4 working hours. WhatsApp replies are usually quicker.",
-  },
-  {
-    q: "Do you offer same-day inspections?",
-    a: "Yes — same-day inspections are available in most of our service zones, subject to technician availability.",
-  },
-  {
-    q: "Do you handle homes and businesses?",
-    a: "Yes. We work with apartments, independent homes, offices, retail, restaurants, clinics, schools, hotels and warehouses.",
-  },
-  {
-    q: "Is your treatment safe for children and pets?",
-    a: "Yes. We use low-toxicity, low-odour products applied through targeted methods, and your technician will walk you through any short waiting period.",
-  },
-];
-
-function FAQ() {
-  const [open, setOpen] = useState<number | null>(0);
-  return (
-    <section className="bg-background py-16 md:py-24 lg:py-32">
-      <div className="mx-auto grid max-w-6xl gap-10 md:gap-12 px-5 md:px-8 lg:grid-cols-[1fr_1.4fr]">
-        <Reveal>
-          <div className="lg:sticky lg:top-24">
-            <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
-              FAQ
-            </span>
-            <h2 className="mt-2 sm:mt-3 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
-              Quick answers{" "}
-              <span className="italic text-leaf block sm:inline">
-                before you reach out.
-              </span>
-            </h2>
-            <p className="mt-3 sm:mt-4 text-sm sm:text-base text-muted-foreground">
-              Still curious? Our team is just a call or message away.
-            </p>
-            <div className="mt-5 sm:mt-6 flex flex-wrap gap-2">
-              <a
-                href="tel:+910000000000"
-                className="inline-flex items-center justify-center gap-2 rounded-full border border-primary/15 bg-white px-5 sm:px-4 py-2 text-sm font-medium text-primary hover:bg-secondary"
-              >
-                <PhoneCall className="h-3.5 w-3.5 sm:h-4 sm:w-4" /> Call
-              </a>
-            </div>
-          </div>
-        </Reveal>
-        <div className="space-y-2 sm:space-y-3">
-          {FAQS.map((f, i) => (
-            <Reveal key={f.q} delay={i * 50}>
-              <div
-                className={`overflow-hidden rounded-xl sm:rounded-2xl border bg-white transition-all duration-300 ${open === i ? "border-leaf/40 shadow-soft" : "border-border"}`}
-              >
-                <button
-                  onClick={() => setOpen(open === i ? null : i)}
-                  className="flex w-full items-center justify-between gap-3 sm:gap-4 p-4 sm:p-5 text-left outline-none"
-                >
-                  <span className="font-display text-base sm:text-lg text-primary">
-                    {f.q}
-                  </span>
-                  <span
-                    className={`grid h-7 w-7 sm:h-8 sm:w-8 shrink-0 place-items-center rounded-full bg-secondary text-leaf transition-transform ${open === i ? "rotate-45" : ""}`}
-                  >
-                    <Plus className="h-3 w-3 sm:h-4 sm:w-4" />
-                  </span>
-                </button>
-                <div
-                  className={`grid transition-all duration-500 ${open === i ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
-                >
-                  <div className="overflow-hidden">
-                    <p className="px-4 pb-4 sm:px-5 sm:pb-5 text-xs sm:text-sm text-foreground/75 text-pretty">
-                      {f.a}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 /* ---------- 7. FINAL CTA ---------- */
 
 export function FinalCTA() {
@@ -1126,8 +954,6 @@ export default function ContactClientPage() {
         <QuickContact />
         <ContactForm />
         <OfficeInfo />
-        <ServiceArea />
-        <FAQ />
         <FinalCTA />
       </main>
     </div>

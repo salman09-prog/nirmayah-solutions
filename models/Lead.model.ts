@@ -9,8 +9,8 @@ export interface ILead extends Document {
   location?: string;
   propertyType?: string;
   serviceNeeded?: string;
-  pestType?: string;
-  urgency?: string;
+  // pestType?: string;
+  // urgency?: string;
   preferredDate?: string;
   preferredSlot?: string;
   imageUrl?: string; // For the Vercel Blob image
@@ -29,8 +29,8 @@ const LeadSchema: Schema = new Schema(
     location: { type: String, trim: true },
     propertyType: { type: String, default: "Not Specified" },
     serviceNeeded: { type: String, default: "General Inquiry" },
-    pestType: { type: String, default: "Not Specified" },
-    urgency: { type: String, default: "Standard" },
+    // pestType: { type: String, default: "Not Specified" },
+    // urgency: { type: String, default: "Standard" },
     preferredDate: { type: String },
     preferredSlot: { type: String },
     imageUrl: { type: String },
@@ -40,5 +40,6 @@ const LeadSchema: Schema = new Schema(
   { timestamps: true },
 );
 
-export default mongoose.models.Lead ||
-  mongoose.model<ILead>("Lead", LeadSchema);
+const Lead = mongoose.models.Lead || mongoose.model<ILead>("Lead", LeadSchema);
+
+export default Lead;

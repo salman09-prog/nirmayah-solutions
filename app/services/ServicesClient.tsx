@@ -39,6 +39,8 @@ import {
   AlertCircle,
   Send,
   ChevronDown,
+  Waves,
+  ShieldAlert,
 } from "lucide-react";
 
 // Assuming standard Next.js public/assets directory structure
@@ -53,6 +55,7 @@ import zoneCommercial from "@/public/zone-commercial.jpg";
 import { MobileBar } from "@/components/layout/MobileBar";
 import { X } from "lucide-react";
 import { AppointmentForm } from "@/components/AppointmentForm";
+import { IndustriesWeServe } from "./components/IndustriesWeServe";
 
 /* ---------- Reveal ---------- */
 
@@ -153,97 +156,100 @@ function ServicesHero() {
 
 const SERVICES = [
   {
-    id: "termite",
-    name: "Termite Control",
-    short: "Silent damage to wood, walls and furniture.",
-    benefit: "Barrier treatment stops them at the source.",
-    price: "Starting from ₹4,499*",
-    duration: "2–4 hours",
-    warranty: "Up to 5 Years Warranty",
-    icon: Sprout,
-    img: zoneWalls,
-    featured: true,
-  },
-  {
     id: "cockroach",
-    name: "Cockroach Control",
-    short: "Hidden infestations behind appliances.",
-    benefit: "Gel-bait treatment without emptying cabinets.",
-    price: "Starting from ₹999*",
+    name: "Cockroaches Management",
+    slug: "cockroach-control",
+    short: "Hidden colonies behind high-heat appliances and dark cabinets.",
+    benefit:
+      "We flush them out at the source, preventing recurring infestations.",
+    price: "From ₹999*",
     duration: "30–45 mins",
     warranty: "90-Day Warranty",
-    icon: Bug,
     img: zoneKitchen,
-  },
-  {
-    id: "rodent",
-    name: "Rodent Control",
-    short: "Droppings, gnaw marks and fire hazards.",
-    benefit: "Tamper-proof baiting & exclusion sealing.",
-    price: "Starting from ₹1,499*",
-    duration: "45–60 mins",
-    warranty: "90-Day Warranty",
-    icon: ShieldCheck,
-    img: zoneStorage,
+    icon: Bug,
   },
   {
     id: "mosquito",
-    name: "Mosquito Control",
-    short: "Outdoor breeding and indoor disease risk.",
-    benefit: "Source reduction + safe outdoor fogging.",
-    price: "Starting from ₹1,199*",
+    name: "Mosquitoes Management",
+    slug: "mosquito-control",
+    short: "Foliage barrier sprays and source reduction breeding sweeps.",
+    benefit:
+      "Reduces biting population immediately while breaking the breeding cycle.",
+    price: "From ₹1,199*",
     duration: "45 mins",
     warranty: "Seasonal Plans",
-    icon: Leaf,
     img: zoneGarden,
+    icon: Sparkles,
+  },
+  {
+    id: "rodent",
+    name: "Rodent Management",
+    slug: "rodent-control",
+    short: "Contamination mapping, exclusion seals, and hidden pathways.",
+    benefit: "Secures entry points and eliminates nesting sites permanently.",
+    price: "From ₹1,499*",
+    duration: "45–60 mins",
+    warranty: "90-Day Warranty",
+    img: zoneStorage,
+    icon: ShieldAlert,
   },
   {
     id: "bedbug",
-    name: "Bed Bug Treatment",
-    short: "Bites, blood spots and sleepless nights.",
-    benefit: "Mattress-safe heat & residual treatment.",
-    price: "Starting from ₹1,999*",
+    name: "Bed bug Management",
+    slug: "bed-bug-treatment",
+    short: "Mattress-safe extraction and cycle-breaking hidden egg purges.",
+    benefit:
+      "High-heat and targeted application to ensure complete eradication.",
+    price: "From ₹1,999*",
     duration: "1–2 hours",
     warranty: "15-Day Follow-Up",
-    icon: Heart,
     img: zoneBedroom,
+    icon: Bug,
   },
   {
-    id: "ant",
-    name: "Ant Control",
-    short: "Trails across kitchens and bathrooms.",
-    benefit: "Colony-level baiting, not just surface kill.",
-    price: "Starting from ₹899*",
-    duration: "30 mins",
-    warranty: "90-Day Warranty",
-    icon: Sparkles,
-    img: zoneGarden,
-  },
-  {
-    id: "woodborer",
-    name: "Wood Borer Treatment",
-    short: "Fine yellow powder falling from furniture.",
-    benefit: "Deep injection treatment saves woodwork.",
-    price: "Starting from ₹1,799*",
-    duration: "1–2 hours",
-    warranty: "1-Year Warranty",
-    icon: Search,
-    img: zoneWalls,
-  },
-  {
-    id: "commercial",
-    name: "Commercial AMC",
-    short: "Audit-ready protection for businesses.",
-    benefit: "FSSAI & ISO compliant management.",
-    price: "Custom Quote",
-    duration: "Monthly Visits",
-    warranty: "Continuous Coverage",
-    icon: Building2,
+    id: "fly",
+    name: "Fly Management",
+    slug: "fly-management",
+    short:
+      "Targeted baits, UV traps, and sanitation audits for a fly-free zone.",
+    benefit: "Ensures hygienic environments for food preparation areas.",
+    price: "From ₹1,299*",
+    duration: "45 mins",
+    warranty: "30-Day Warranty",
     img: zoneCommercial,
+    icon: Zap,
+  },
+  {
+    id: "grill",
+    name: "Invisible Grill Installation",
+    slug: "invisible-grill",
+    short:
+      "High-tensile, rust-proof stainless steel cables for safety and unblocked views.",
+    benefit:
+      "Provides essential fall protection without compromising your home's aesthetics.",
+    price: "Custom Quote",
+    duration: "1-2 Days",
+    warranty: "5-Year Warranty",
+    img: zoneWalls,
+    icon: ShieldCheck,
+  },
+  {
+    id: "bird",
+    name: "Bird Control",
+    slug: "bird-control",
+    short:
+      "Humane bird netting and spike installations to prevent roosting and droppings.",
+    benefit:
+      "Deters persistent birds while keeping your facade clean and damage-free.",
+    price: "Custom Quote",
+    duration: "Half Day",
+    warranty: "3-Year Warranty",
+    img: zoneCommercial,
+    icon: Waves,
   },
 ];
 
-function ServiceOverview() {
+export function ServiceOverview() {
   const [featured, ...rest] = SERVICES;
   const featuredSlug = featured.name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
@@ -373,7 +379,6 @@ function ServiceOverview() {
                         {s.short}
                       </p>
 
-                      {/* Elite Conversion Metrics (Compact) */}
                       <div className="space-y-2 mb-4 sm:mb-5 bg-white rounded-xl p-3 border border-border/60">
                         <div className="flex justify-between items-center text-[11px] sm:text-xs">
                           <span className="text-muted-foreground">Price</span>
@@ -1082,6 +1087,7 @@ export default function ServicesPage() {
       <ServicesHero />
       <ServiceOverview />
       <CommonSigns />
+      <IndustriesWeServe /> {/* Add this line */}
       <Identification />
       <CommercialAMC />
       <HowItWorks />
