@@ -1,5 +1,7 @@
-const LOGO_URL =
-  "https://cb75nkws13cjufyy.public.blob.vercel-storage.com/nirmayah-logo.jpeg";
+const URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+
+const BASE_URL = URL || "https://nirmayah-solutions.vercel.app";
+const LOGO_URL = `${BASE_URL}/logo.jpeg`;
 const ADMIN_PHONE = "+910000000000";
 
 const generateEmailLayout = (contentStyles: string, contentHtml: string) => `
