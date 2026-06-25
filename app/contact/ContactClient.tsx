@@ -295,11 +295,12 @@ function ContactForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
       });
-      
-      // Catch server crashes (like the 500 error) before parsing JSON
+
       const contentType = response.headers.get("content-type");
       if (!contentType || !contentType.includes("application/json")) {
-        throw new Error("Server returned an invalid response. Check database connection.");
+        throw new Error(
+          "Server returned an invalid response. Check database connection.",
+        );
       }
 
       const result = await response.json();
@@ -512,7 +513,14 @@ function ContactForm() {
               <InfoCard
                 icon={Send}
                 title="What happens next"
-                body="1. We confirm your slot · 2. Technician inspects · 3. You get a written plan · 4. Treatment only with your approval."
+                body={
+                  <ul className="flex flex-col gap-2 mt-1">
+                    <li>1. We confirm your slot</li>
+                    <li>2. Technician inspects</li>
+                    <li>3. You get a written plan</li>
+                    <li>4. Treatment only with your approval</li>
+                  </ul>
+                }
               />
               <InfoCard
                 icon={Calendar}
@@ -526,7 +534,6 @@ function ContactForm() {
     </section>
   );
 }
-
 /* ---------- CUSTOM UI COMPONENTS ---------- */
 function Field({
   label,
@@ -665,7 +672,7 @@ function InfoCard({
 }: {
   icon: any;
   title: string;
-  body: string;
+  body: React.ReactNode; // Changed from 'string' to 'React.ReactNode' to support our new list
   cta?: { href: string; label: string };
 }) {
   return (
@@ -678,9 +685,9 @@ function InfoCard({
           {title}
         </div>
       </div>
-      <p className="mt-3 text-xs sm:text-sm text-muted-foreground flex-grow">
+      <div className="mt-3 text-xs sm:text-sm text-muted-foreground flex-grow">
         {body}
-      </p>
+      </div>
       {cta && (
         <a
           href={cta.href}
