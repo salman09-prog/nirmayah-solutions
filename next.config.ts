@@ -10,9 +10,8 @@ const nextConfig = {
       },
     ],
   },
-  experimental: {
-    serverComponentsExternalPackages: ["mongoose"],
-  },
+  serverComponentsExternalPackages: ["mongoose"],
+
 };
 
 export default nextConfig;

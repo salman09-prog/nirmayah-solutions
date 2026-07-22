@@ -93,10 +93,10 @@ function Hero() {
           </div>
         </Reveal>
 
-        <Reveal delay={100}>
+    <Reveal delay={100}>
           <h1 className="mt-6 md:mt-8 font-display text-4xl sm:text-5xl leading-[1.1] md:leading-[1.05] text-primary md:text-7xl lg:text-[80px] text-balance">
-            Pest problems don't wait. <br className="hidden sm:block" />
-            <span className="italic text-leaf">Neither do we.</span>
+            One quick conversation. <br className="hidden sm:block" />
+            <span className="italic text-leaf">Total peace of mind.</span>
           </h1>
         </Reveal>
 
@@ -115,7 +115,7 @@ function Hero() {
             <div className="rounded-2xl sm:rounded-[2rem] border border-border/50 bg-white/60 p-4 sm:p-6 shadow-soft backdrop-blur-md flex flex-col items-center justify-center">
               <Award className="h-5 w-5 sm:h-6 sm:w-6 text-amber-warm mb-2 sm:mb-3" />
               <div className="font-display text-xl sm:text-2xl md:text-3xl text-primary">
-                10+ Years
+                4+ Years
               </div>
               <div className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-muted-foreground mt-1">
                 Experience
@@ -124,7 +124,7 @@ function Hero() {
             <div className="rounded-2xl sm:rounded-[2rem] border border-border/50 bg-white/60 p-4 sm:p-6 shadow-soft backdrop-blur-md flex flex-col items-center justify-center">
               <ShieldCheck className="h-5 w-5 sm:h-6 sm:w-6 text-leaf mb-2 sm:mb-3" />
               <div className="font-display text-xl sm:text-2xl md:text-3xl text-primary">
-                5,000+
+                100+
               </div>
               <div className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-muted-foreground mt-1">
                 Homes Protected
@@ -705,13 +705,14 @@ function InfoCard({
 /* ---------- 4. HIGH-CONVERSION MAPS INTEGRATION ---------- */
 function OfficeInfo() {
   const areas = [
-    "Andheri",
-    "Borivali",
-    "Bandra",
-    "Goregaon",
-    "Powai",
-    "Thane",
-    "Navi Mumbai",
+    // "Andheri",
+    // "Borivali",
+    // "Bandra",
+    // "Goregaon",
+    // "Powai",
+    // "Thane",
+    // "Navi Mumbai",
+    "Pan India"
   ];
   const reasons = [
     "Govt. Approved Chemicals",
@@ -735,7 +736,7 @@ function OfficeInfo() {
     {
       icon: Navigation,
       label: "Service coverage",
-      value: "8 cities · 60+ technicians",
+      value: "Pan India",
     },
     {
       icon: AlertCircle,

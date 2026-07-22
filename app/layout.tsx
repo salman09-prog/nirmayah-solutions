@@ -17,13 +17,13 @@ const fraunces = Fraunces({
   display: "swap",
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.nirmayah.in";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.niramayah.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Nirmayah Solutions | Trusted Pest Control Services in Mumbai",
-    template: "%s | Nirmayah Solutions",
+    default: "Niramayah Solutions | Trusted Pest Control Services in Mumbai",
+    template: "%s | Niramayah Solutions",
   },
   description:
     "Safe and effective pest control for homes and businesses in Mumbai, Navi Mumbai, and Thane. Book a free inspection with Nirmayah Solutions today.",

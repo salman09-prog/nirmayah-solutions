@@ -2,11 +2,9 @@ import { Check } from "lucide-react";
 
 export function TrustStrip() {
   const items = [
-    "Eco-Certified",
     "ISO 9001",
     "Govt. Approved",
     "Insured Service",
-    "Pet-Safe Formula",
     "24/7 Support",
   ];
 

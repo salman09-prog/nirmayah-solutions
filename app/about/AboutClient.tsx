@@ -723,12 +723,12 @@ export default function AboutClientPage() {
       <main>
         <Hero />
         <Certifications />
-        <Story />
+        {/* <Story /> */}
         <Values />
         {/* <HowWeWork /> */}
         {/* <TrustSection /> */}
         <LocalAuthority />
-        <SafetyPromise />
+        {/* <SafetyPromise /> */}
         <TestimonialBanner />
         <FinalCTA />
       </main>

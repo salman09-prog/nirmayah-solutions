@@ -31,12 +31,13 @@ export function Footer() {
     {
       h: "Service Areas",
       items: [
-        { label: "Mumbai", href: "/contact#area" },
-        { label: "Navi Mumbai", href: "/contact#area" },
-        { label: "Thane", href: "/contact#area" },
-        { label: "Mira Road", href: "/contact#area" },
-        { label: "Andheri", href: "/contact#area" },
-        { label: "Borivali", href: "/contact#area" },
+        // { label: "Mumbai", href: "/contact#area" },
+        // { label: "Navi Mumbai", href: "/contact#area" },
+        // { label: "Thane", href: "/contact#area" },
+        // { label: "Mira Road", href: "/contact#area" },
+        // { label: "Andheri", href: "/contact#area" },
+        // { label: "Borivali", href: "/contact#area" },
+        { label: "Pan India", href: "/contact#area" },
       ],
     },
   ];

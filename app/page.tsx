@@ -18,7 +18,7 @@ export default function HomePage() {
       <main>
         <Hero />
         <TrustStrip />
-        <ProtectionMap />
+        {/* <ProtectionMap /> */}
         <WhyUs />
         <Process />
         <Services />

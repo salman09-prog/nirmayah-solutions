@@ -157,65 +157,65 @@ function ServicesHero() {
 const SERVICES = [
   {
     id: "cockroach",
-    name: "Cockroaches Management",
+    name: "Cockroaches Management System",
     slug: "cockroach-control",
     short: "Hidden colonies behind high-heat appliances and dark cabinets.",
     benefit:
       "We flush them out at the source, preventing recurring infestations.",
-    price: "From ₹999*",
+    // price: "From ₹999*",
     duration: "30–45 mins",
-    warranty: "90-Day Warranty",
+    // warranty: "90-Day Warranty",
     img: zoneKitchen,
     icon: Bug,
   },
   {
     id: "mosquito",
-    name: "Mosquitoes Management",
+    name: "Mosquitoes Management System",
     slug: "mosquito-control",
     short: "Foliage barrier sprays and source reduction breeding sweeps.",
     benefit:
       "Reduces biting population immediately while breaking the breeding cycle.",
-    price: "From ₹1,199*",
+    // price: "From ₹1,199*",
     duration: "45 mins",
-    warranty: "Seasonal Plans",
+    // warranty: "Seasonal Plans",
     img: zoneGarden,
     icon: Sparkles,
   },
   {
     id: "rodent",
-    name: "Rodent Management",
+    name: "Rodent Management System",
     slug: "rodent-control",
     short: "Contamination mapping, exclusion seals, and hidden pathways.",
     benefit: "Secures entry points and eliminates nesting sites permanently.",
-    price: "From ₹1,499*",
+    // price: "From ₹1,499*",
     duration: "45–60 mins",
-    warranty: "90-Day Warranty",
+    // warranty: "90-Day Warranty",
     img: zoneStorage,
     icon: ShieldAlert,
   },
   {
     id: "bedbug",
-    name: "Bed bug Management",
+    name: "Bed bug Management System",
     slug: "bed-bug-treatment",
     short: "Mattress-safe extraction and cycle-breaking hidden egg purges.",
     benefit:
       "High-heat and targeted application to ensure complete eradication.",
-    price: "From ₹1,999*",
+    // price: "From ₹1,999*",
     duration: "1–2 hours",
-    warranty: "15-Day Follow-Up",
+    // warranty: "15-Day Follow-Up",
     img: zoneBedroom,
     icon: Bug,
   },
   {
     id: "fly",
-    name: "Fly Management",
+    name: "Fly Management System",
     slug: "fly-management",
     short:
       "Targeted baits, UV traps, and sanitation audits for a fly-free zone.",
     benefit: "Ensures hygienic environments for food preparation areas.",
-    price: "From ₹1,299*",
+    // price: "From ₹1,299*",
     duration: "45 mins",
-    warranty: "30-Day Warranty",
+    // warranty: "30-Day Warranty",
     img: zoneCommercial,
     icon: Zap,
   },
@@ -227,9 +227,9 @@ const SERVICES = [
       "High-tensile, rust-proof stainless steel cables for safety and unblocked views.",
     benefit:
       "Provides essential fall protection without compromising your home's aesthetics.",
-    price: "Custom Quote",
+    // price: "Custom Quote",
     duration: "1-2 Days",
-    warranty: "5-Year Warranty",
+    // warranty: "5-Year Warranty",
     img: zoneWalls,
     icon: ShieldCheck,
   },
@@ -241,9 +241,9 @@ const SERVICES = [
       "Humane bird netting and spike installations to prevent roosting and droppings.",
     benefit:
       "Deters persistent birds while keeping your facade clean and damage-free.",
-    price: "Custom Quote",
+    // price: "Custom Quote",
     duration: "Half Day",
-    warranty: "3-Year Warranty",
+    // warranty: "3-Year Warranty",
     img: zoneCommercial,
     icon: Waves,
   },
@@ -310,14 +310,14 @@ export function ServiceOverview() {
 
                 {/* Elite Conversion Metrics */}
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4 mb-6 sm:mb-8 bg-white rounded-2xl p-4 sm:p-5 border border-border/60 shadow-sm">
-                  <div>
+                  {/* <div>
                     <div className="text-[9px] sm:text-[10px] uppercase tracking-wider text-muted-foreground mb-1">
                       Starting From
                     </div>
                     <div className="font-semibold text-sm sm:text-base text-primary">
                       {featured.price}
                     </div>
-                  </div>
+                  </div> */}
                   <div>
                     <div className="text-[9px] sm:text-[10px] uppercase tracking-wider text-muted-foreground mb-1">
                       Duration
@@ -327,7 +327,7 @@ export function ServiceOverview() {
                       {featured.duration}
                     </div>
                   </div>
-                  <div className="col-span-2 md:col-span-1 border-t md:border-t-0 border-border/50 pt-3 md:pt-0 mt-1 md:mt-0">
+                  {/* <div className="col-span-2 md:col-span-1 border-t md:border-t-0 border-border/50 pt-3 md:pt-0 mt-1 md:mt-0">
                     <div className="text-[9px] sm:text-[10px] uppercase tracking-wider text-muted-foreground mb-1">
                       Guarantee
                     </div>
@@ -335,7 +335,7 @@ export function ServiceOverview() {
                       <CheckCircle2 className="h-3 w-3 sm:h-3.5 sm:w-3.5" />{" "}
                       {featured.warranty}
                     </div>
-                  </div>
+                  </div> */}
                 </div>
 
                 <div className="mt-auto flex flex-wrap items-center gap-3">
@@ -380,12 +380,12 @@ export function ServiceOverview() {
                       </p>
 
                       <div className="space-y-2 mb-4 sm:mb-5 bg-white rounded-xl p-3 border border-border/60">
-                        <div className="flex justify-between items-center text-[11px] sm:text-xs">
+                        {/* <div className="flex justify-between items-center text-[11px] sm:text-xs">
                           <span className="text-muted-foreground">Price</span>
                           <span className="font-semibold text-primary">
                             {s.price}
                           </span>
-                        </div>
+                        </div> */}
                         <div className="flex justify-between items-center text-[11px] sm:text-xs">
                           <span className="text-muted-foreground">
                             Duration
@@ -395,14 +395,14 @@ export function ServiceOverview() {
                             {s.duration}
                           </span>
                         </div>
-                        <div className="flex justify-between items-center text-[11px] sm:text-xs border-t border-border/50 pt-2 mt-2">
+                        {/* <div className="flex justify-between items-center text-[11px] sm:text-xs border-t border-border/50 pt-2 mt-2">
                           <span className="text-muted-foreground">
                             Warranty
                           </span>
                           <span className="font-semibold text-leaf flex items-center gap-1">
                             <CheckCircle2 className="h-3 w-3" /> {s.warranty}
                           </span>
-                        </div>
+                        </div> */}
                       </div>
 
                       <div className="mt-auto inline-flex items-center gap-1 text-xs sm:text-sm font-bold text-leaf group-hover:text-amber-warm transition-colors">
@@ -1086,7 +1086,7 @@ export default function ServicesPage() {
     <div className="bg-background">
       <ServicesHero />
       <ServiceOverview />
-      <CommonSigns />
+      {/* <CommonSigns /> */}
       <IndustriesWeServe /> {/* Add this line */}
       <Identification />
       <CommercialAMC />

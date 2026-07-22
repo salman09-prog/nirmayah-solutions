@@ -14,7 +14,7 @@ import { Reveal } from "@/components/Reveal";
 import { Counter } from "@/components/Counter";
 import { AppointmentForm } from "@/components/AppointmentForm";
 
-import heroHome from "@/public/hero-home.jpg";
+import heroHome from "@/public/hero-home.png";
 import technicianImg from "@/public/technician.jpg";
 
 export function Hero() {
@@ -85,9 +85,9 @@ export function Hero() {
             <Reveal delay={320}>
               <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-4 border-t border-border/60 pt-5 sm:grid-cols-4">
                 {[
-                  { v: 10, s: "+", l: "Years Experience" },
-                  { v: 5000, s: "+", l: "Homes Protected" },
-                  { v: 98, s: "%", l: "Satisfaction" },
+                  { v: 4, s: "+", l: "Years Experience" },
+                  { v: 100, s: "+", l: "Homes Protected" },
+                  { v: 90, s: "%", l: "Satisfaction" },
                   { v: 24, s: "h", l: "Response Time" },
                 ].map((s) => (
                   <div key={s.l}>
@@ -116,11 +116,11 @@ export function Hero() {
             </div>
 
             <div className="absolute -left-2 bottom-12 w-[55%] max-w-[280px] overflow-hidden rounded-2xl border-4 border-ivory shadow-glow animate-float">
-              <Image
+              {/* <Image
                 src={technicianImg}
                 alt="Nirmayah trained technician"
                 className="h-56 w-full object-cover"
-              />
+              /> */}
               <div className="bg-white p-3">
                 <div className="flex items-center gap-2">
                   <div className="h-2 w-2 rounded-full bg-leaf animate-pulse" />
