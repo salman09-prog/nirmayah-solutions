@@ -35,12 +35,12 @@
           <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 pt-10 pb-16 md:px-8 lg:grid-cols-[1.05fr_1fr] lg:gap-14 lg:pt-16 lg:pb-24">
             {/* LEFT */}
             <div className="relative">
-              <Reveal>
+              {/* <Reveal>
                 <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white/70 px-4 py-1.5 text-xs font-medium text-primary">
                   <Sparkles className="h-3.5 w-3.5 text-amber-warm" /> Trusted by
                   5,000+ households
                 </span>
-              </Reveal>
+              </Reveal> */}
 
               <Reveal delay={80}>
                 <h1 className="mt-5 font-display text-4xl leading-[1.05] text-primary md:text-6xl lg:text-[68px]">
