@@ -148,7 +148,7 @@
                 </div>
               </div>
 
-              <div className="absolute right-6 bottom-20 rounded-2xl bg-white/95 px-4 py-3 shadow-glow animate-float">
+              {/* <div className="absolute right-6 bottom-20 rounded-2xl bg-white/95 px-4 py-3 shadow-glow animate-float">
                 <div className="flex items-center gap-1 text-amber-warm">
                   {Array.from({ length: 5 }).map((_, i) => (
                     <Star key={i} className="h-4 w-4 fill-current" />
@@ -157,7 +157,7 @@
                 <div className="mt-1 text-xs font-medium text-primary">
                   4.9 / 5 · 1,200+ reviews
                 </div>
-              </div>
+              </div> */}
 
               <div className="absolute left-1/2 top-1/3 h-3 w-3 -translate-x-1/2 rounded-full bg-amber-warm animate-pulse-ring" />
             </div>
