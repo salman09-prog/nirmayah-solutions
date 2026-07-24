@@ -28,8 +28,9 @@ import {
   Leaf,
 } from "lucide-react";
 import Image from "next/image";
-import aboutFamily from "@/public/about-family.jpg";
-import safetyPromise from "@/public/safety-promise.jpg";
+import aboutUsImg from "@/public/about-us.jpeg"; 
+
+import safetyPromise from "@/public/safety-promise.jpeg";
 import { MobileBar } from "@/components/layout/MobileBar";
 import { useState } from "react";
 import { AppointmentForm } from "@/components/AppointmentForm";
@@ -148,9 +149,10 @@ export function Story() {
             <div className="relative">
               <div className="relative overflow-hidden rounded-3xl shadow-glow">
                 <Image
-                  src={aboutFamily}
-                  alt="A family relaxing safely in their home"
-                  className="h-64 sm:h-80 w-full object-cover"
+                  src={aboutUsImg}
+                  alt="A family relaxing safely in their home protected by Niramayah"
+                  /* Adjusted height to be significantly taller to accommodate the squarish aspect ratio and prevent cropping */
+                  className="h-[350px] sm:h-[450px] lg:h-[500px] w-full object-cover object-center"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/20 to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 text-white">
@@ -538,19 +540,23 @@ export function LocalAuthority() {
 
 /* ---------- 9. TRUE SAFETY PROMISE ---------- */
 
-function SafetyPromise() {
+export function SafetyPromise() {
   const points = [
     "Treatments selected specifically for residential environments",
     "Pet-aware application — no exposed baits or unsafe sprays",
     "Clear pre-service and post-service safety instructions",
     "Personal protective equipment for our team",
   ];
+
   return (
     <section className="bg-background py-16 md:py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="overflow-hidden rounded-[2rem] sm:rounded-[2.5rem] border border-border bg-white shadow-glow">
           <div className="grid lg:grid-cols-2">
-            <div className="relative h-64 sm:h-80 lg:min-h-[450px] w-full">
+            
+            {/* FIXED: Replaced non-existent h-66/h-90 with standard h-72/h-96. 
+                Added lg:h-full so the image perfectly matches the text container's height on desktop. */}
+            <div className="relative h-72 sm:h-96 lg:h-full lg:min-h-[450px] w-full">
               <Image
                 src={safetyPromise}
                 alt="A safe home environment"
@@ -561,6 +567,7 @@ function SafetyPromise() {
                 <ShieldCheck className="h-3.5 w-3.5" /> Safety Promise
               </div>
             </div>
+
             <div className="p-6 sm:p-8 md:p-12 flex flex-col justify-center">
               <Reveal>
                 <h2 className="font-display text-2xl sm:text-3xl text-primary md:text-4xl">
@@ -587,6 +594,7 @@ function SafetyPromise() {
                 </ul>
               </Reveal>
             </div>
+            
           </div>
         </div>
       </div>
@@ -748,7 +756,7 @@ export default function AboutClientPage() {
         {/* <HowWeWork /> */}
         {/* <TrustSection /> */}
         <LocalAuthority />
-        {/* <SafetyPromise /> */}
+        <SafetyPromise />
         <TestimonialBanner />
         <FinalCTA />
       </main>

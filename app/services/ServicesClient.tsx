@@ -158,7 +158,7 @@ function ServicesHero() {
 const SERVICES = [
   {
     id: "cockroach",
-    name: "Cockroach Management System",
+    name: "Cockroach Management Services",
     slug: "cockroach-control",
     short: "Hidden colonies behind high-heat appliances and dark cabinets.",
     benefit:
@@ -171,7 +171,7 @@ const SERVICES = [
   },
   {
     id: "mosquito",
-    name: "Mosquitoes Management System",
+    name: "Mosquitoes Management Services",
     slug: "mosquito-control",
     short: "Foliage barrier sprays and source reduction breeding sweeps.",
     benefit:
@@ -184,7 +184,7 @@ const SERVICES = [
   },
   {
     id: "rodent",
-    name: "Rodent Management System",
+    name: "Rodent Management Services",
     slug: "rodent-control",
     short: "Contamination mapping, exclusion seals, and hidden pathways.",
     benefit: "Secures entry points and eliminates nesting sites permanently.",
@@ -196,7 +196,7 @@ const SERVICES = [
   },
   {
     id: "bedbug",
-    name: "Bed bug Management System",
+    name: "Bed bug Management Services",
     slug: "bed-bug-treatment",
     short: "Mattress-safe extraction and cycle-breaking hidden egg purges.",
     benefit:
@@ -209,7 +209,7 @@ const SERVICES = [
   },
   {
     id: "fly",
-    name: "Fly Management System",
+    name: "Fly Management Services",
     slug: "fly-management",
     short:
       "Targeted baits, UV traps, and sanitation audits for a fly-free zone.",
