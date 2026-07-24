@@ -25,7 +25,7 @@ const REVIEWS = [
   {
     name: "Vikram S.",
     role: "Homeowner · Delhi",
-    q: "Termites were a nightmare. Nirmayah gave us a 5-year warranty and the peace of mind that came with it.",
+    q: "Termites were a nightmare. Niramayah gave us a 5-year warranty and the peace of mind that came with it.",
   },
 ];
 

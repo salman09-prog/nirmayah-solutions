@@ -5,7 +5,7 @@ import { MessageCircle } from "lucide-react";
 export function WhatsAppButton() {
   // Replace with the actual client phone number
   const phoneNumber = "910000000000"; 
-  const message = encodeURIComponent("Hi Nirmayah Solutions! I need help with a pest problem at my property.");
+  const message = encodeURIComponent("Hi Niramayah Solutions! I need help with a pest problem at my property.");
 
   return (
     <a

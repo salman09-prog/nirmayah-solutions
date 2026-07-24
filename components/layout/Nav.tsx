@@ -39,12 +39,12 @@ export function Nav() {
           <Link href="/" className="flex items-center gap-2 md:gap-3">
             <Image
               src={logo}
-              alt="Nirmayah Solutions"
+              alt="Niramayah Solutions"
               className="h-10 w-10 md:h-12 md:w-12 rounded-full object-contain bg-white p-1 shadow-soft"
             />
             <div className="leading-tight hidden sm:block">
               <div className="font-display text-base md:text-lg text-primary">
-                Nirmayah Solutions
+                Niramayah Solutions
               </div>
               <div className="text-[9px] md:text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
                 Healthy Home Protection

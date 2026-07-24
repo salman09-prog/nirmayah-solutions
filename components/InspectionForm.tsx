@@ -139,7 +139,7 @@ export function InspectionForm() {
                     </p>
                     <div className="flex flex-wrap items-center justify-center gap-3">
                       <a
-                        href="https:/wa/.me/910000000000?text=Hi%20Nirmayah%20Team!%20I%20just%20submitted%20a%20request%20online%20and%20need%20urgent%20assistance."
+                        href="https:/wa/.me/910000000000?text=Hi%Niramayah%20Team!%20I%20just%20submitted%20a%20request%20online%20and%20need%20urgent%20assistance."
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-white shadow-soft hover:-translate-y-0.5 transition"

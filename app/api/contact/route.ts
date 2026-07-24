@@ -109,7 +109,7 @@ export async function POST(req: Request) {
     });
 
     await sendEmail({
-      senderText: "Nirmayah Website",
+      senderText: "Niramayah Website",
       receiver: adminEmail,
       subject: adminSubject,
       body: adminHtml,
@@ -128,7 +128,7 @@ export async function POST(req: Request) {
 
       try {
         await sendEmail({
-          senderText: "Nirmayah Solutions",
+          senderText: "Niramayah Solutions",
           receiver: email,
           subject:
             leadType === "booking"

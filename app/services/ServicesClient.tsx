@@ -46,12 +46,13 @@ import {
 // Assuming standard Next.js public/assets directory structure
 import heroHome from "@/public/hero-home.jpg";
 import inspectionImg from "@/public/inspection.jpg";
-import zoneKitchen from "@/public/zone-kitchen.jpg";
-import zoneBedroom from "@/public/zone-bedroom.jpg";
-import zoneGarden from "@/public/zone-garden.jpg";
-import zoneWalls from "@/public/zone-walls.jpg";
-import zoneStorage from "@/public/zone-storage.jpg";
-import zoneCommercial from "@/public/zone-commercial.jpg";
+import cockroach from "@/public/cockroach-2.png";
+import bedbug from "@/public/bedbug-2.png";
+import mosquito from "@/public/mosquito-2.png";
+import grill from "@/public/grill-2.png";
+import rodent from "@/public/rodent-2.png";
+import fly from "@/public/fly-2.png";
+import bird from "@/public/bird-2.png";
 import { MobileBar } from "@/components/layout/MobileBar";
 import { X } from "lucide-react";
 import { AppointmentForm } from "@/components/AppointmentForm";
@@ -157,7 +158,7 @@ function ServicesHero() {
 const SERVICES = [
   {
     id: "cockroach",
-    name: "Cockroaches Management System",
+    name: "Cockroach Management System",
     slug: "cockroach-control",
     short: "Hidden colonies behind high-heat appliances and dark cabinets.",
     benefit:
@@ -165,7 +166,7 @@ const SERVICES = [
     // price: "From ₹999*",
     duration: "30–45 mins",
     // warranty: "90-Day Warranty",
-    img: zoneKitchen,
+    img: cockroach,
     icon: Bug,
   },
   {
@@ -178,7 +179,7 @@ const SERVICES = [
     // price: "From ₹1,199*",
     duration: "45 mins",
     // warranty: "Seasonal Plans",
-    img: zoneGarden,
+    img: mosquito,
     icon: Sparkles,
   },
   {
@@ -190,7 +191,7 @@ const SERVICES = [
     // price: "From ₹1,499*",
     duration: "45–60 mins",
     // warranty: "90-Day Warranty",
-    img: zoneStorage,
+    img: rodent,
     icon: ShieldAlert,
   },
   {
@@ -203,7 +204,7 @@ const SERVICES = [
     // price: "From ₹1,999*",
     duration: "1–2 hours",
     // warranty: "15-Day Follow-Up",
-    img: zoneBedroom,
+    img: bedbug,
     icon: Bug,
   },
   {
@@ -216,7 +217,7 @@ const SERVICES = [
     // price: "From ₹1,299*",
     duration: "45 mins",
     // warranty: "30-Day Warranty",
-    img: zoneCommercial,
+    img: fly,
     icon: Zap,
   },
   {
@@ -230,7 +231,7 @@ const SERVICES = [
     // price: "Custom Quote",
     duration: "1-2 Days",
     // warranty: "5-Year Warranty",
-    img: zoneWalls,
+    img: grill,
     icon: ShieldCheck,
   },
   {
@@ -244,7 +245,7 @@ const SERVICES = [
     // price: "Custom Quote",
     duration: "Half Day",
     // warranty: "3-Year Warranty",
-    img: zoneCommercial,
+    img: bird,
     icon: Waves,
   },
 ];
@@ -623,7 +624,7 @@ function Identification() {
                             Not sure?
                           </div>
                           <a
-                            href="https://wa.me/910000000000?text=Hi%20Nirmayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
+                            href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
                             target="_blank"
                             rel="noopener noreferrer"
                             className="mt-1 flex items-center gap-1.5 text-[10px] sm:text-xs font-bold text-leaf hover:text-amber-warm transition-colors"

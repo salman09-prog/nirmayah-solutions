@@ -52,12 +52,12 @@ export function Footer() {
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
               <Image
                 src={logo}
-                alt="Nirmayah Solutions"
+                alt="Niramayah Solutions"
                 className="h-14 w-14 sm:h-12 sm:w-12 rounded-full bg-white object-contain p-1 shadow-soft shrink-0"
               />
               <div>
                 <div className="font-display text-xl sm:text-lg text-primary">
-                  Nirmayah Solutions
+                  Niramayah Solutions
                 </div>
                 <div className="text-[10px] sm:text-[9px] md:text-[10px] uppercase tracking-[0.18em] text-muted-foreground mt-0.5">
                   सुरक्षा की अदृश्य दिवार
@@ -118,7 +118,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://wa.me/910000000000?text=Hi%20Nirmayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
+                  href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center lg:justify-start gap-2 sm:gap-2.5 hover:text-leaf transition-colors"
@@ -129,11 +129,11 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:care@nirmayah.in"
+                  href="mailto:care@niarmayah.in"
                   className="flex items-center justify-center lg:justify-start gap-2 sm:gap-2.5 hover:text-leaf transition-colors"
                 >
                   <Mail className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-leaf shrink-0" />{" "}
-                  <span className="truncate">info@nirmayahsolutions.in</span>
+                  <span className="truncate">info@niramayahsolutions.in</span>
                 </a>
               </li>
               <li>
@@ -161,7 +161,7 @@ export function Footer() {
         {/* Bottom Bar - Stacks on mobile, inline on desktop */}
         <div className="mt-12 flex flex-col md:flex-row items-center justify-between gap-4 border-t border-border pt-6 text-[11px] sm:text-xs text-muted-foreground text-center md:text-left">
           <div>
-            © {new Date().getFullYear()} Nirmayah Solutions. Healthy Home
+            © {new Date().getFullYear()} Niramayah Solutions. Healthy Home
             Protection.
           </div>
           <div className="flex flex-wrap justify-center gap-4 sm:gap-5 font-medium">

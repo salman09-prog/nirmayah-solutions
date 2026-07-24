@@ -1,6 +1,6 @@
 const URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
-const BASE_URL = URL || "https://nirmayah-solutions.vercel.app";
+const BASE_URL = URL || "https://niramayah-solutions.vercel.app";
 const LOGO_URL = `${BASE_URL}/logo.jpeg`;
 const ADMIN_PHONE = "+910000000000";
 
@@ -22,15 +22,15 @@ const generateEmailLayout = (contentStyles: string, contentHtml: string) => `
       <table width="100%" cellpadding="0" cellspacing="0" border="0" role="presentation">
         <tr>
           <td align="center">
-            <img src="${LOGO_URL}" alt="Nirmayah Solutions Logo" width="70" style="width: 70px; max-width: 70px; height: auto; border-radius: 50%; border: 3px solid #ffffff; margin-bottom: 15px; display: block;" />
-            <h1 style="margin: 0; font-size: 24px; color: #ffffff; letter-spacing: 2px; text-transform: uppercase;">NIRMAYAH <span style="color: #D97706;">SOLUTIONS</span></h1>
+            <img src="${LOGO_URL}" alt="Niramayah Solutions Logo" width="70" style="width: 70px; max-width: 70px; height: auto; border-radius: 50%; border: 3px solid #ffffff; margin-bottom: 15px; display: block;" />
+            <h1 style="margin: 0; font-size: 24px; color: #ffffff; letter-spacing: 2px; text-transform: uppercase;">NIRAMAYAH <span style="color: #D97706;">SOLUTIONS</span></h1>
           </td>
         </tr>
       </table>
     </div>
     ${contentHtml}
     <div class="footer">
-      <p style="margin: 0 0 4px 0;">© ${new Date().getFullYear()} Nirmayah Solutions. All Rights Reserved.</p>
+      <p style="margin: 0 0 4px 0;">© ${new Date().getFullYear()} Niramayah Solutions. All Rights Reserved.</p>
     </div>
   </div>
 </body>
@@ -138,7 +138,7 @@ export const getContactLeadCustomerTemplate = (data: any) => {
       </h2>
       <p style="font-size: 16px; line-height: 1.6;">
         Hi <strong>${data.name}</strong>,<br><br>
-        Thank you for reaching out to Nirmayah Solutions. We have received your request and our team is reviewing your details right now.
+        Thank you for reaching out to Niramayah Solutions. We have received your request and our team is reviewing your details right now.
       </p>
       
       <div style="font-size: 16px; line-height: 1.6; background-color: #f1f5f9; padding: 15px; border-radius: 12px; margin-top: 20px;">
@@ -158,7 +158,7 @@ export const getContactLeadCustomerTemplate = (data: any) => {
         <strong>Is this an absolute emergency?</strong><br>
         Don't wait for our call. Tap the button below to message our priority WhatsApp line immediately.
       </p>
-      <a href="https://wa.me/${ADMIN_PHONE}?text=Hi%20Nirmayah!%20I%20just%20submitted%20a%20request%20online%20and%20need%20urgent%20help." class="btn">Priority WhatsApp Support</a>
+      <a href="https://wa.me/${ADMIN_PHONE}?text=Hi%20Niramayah!%20I%20just%20submitted%20a%20request%20online%20and%20need%20urgent%20help." class="btn">Priority WhatsApp Support</a>
     </div>
   `;
 

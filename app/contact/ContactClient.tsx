@@ -174,7 +174,7 @@ function QuickContact() {
       icon: MessageCircle,
       label: "WhatsApp",
       line: "Chat with us, share photos, get quick guidance.",
-      href: "https://wa.me/910000000000?text=Hi%20Nirmayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property.",
+      href: "https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property.",
       cta: "Start Chat",
       external: true,
     },
@@ -182,7 +182,7 @@ function QuickContact() {
       icon: Mail,
       label: "Email",
       line: "Send details and we'll come back with a plan.",
-      href: "mailto:care@nirmayah.in",
+      href: "mailto:care@niramayah.in",
       cta: "Email Us",
       external: false,
     },
@@ -347,7 +347,7 @@ function ContactForm() {
                     </p>
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                       <a
-                        href="https://wa.me/910000000000?text=Hi%20Nirmayah%20Team!%20I%20just%20submitted%20a%20request%20online%20and%20need%20urgent%20assistance."
+                        href="https://wa.me/910000000000?text=Hi%20Niramayah%20Team!%20I%20just%20submitted%20a%20request%20online%20and%20need%20urgent%20assistance."
                         target="_blank"
                         rel="noopener noreferrer"
                         className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3.5 sm:py-3 text-sm font-bold text-white shadow-soft hover:-translate-y-0.5 transition"

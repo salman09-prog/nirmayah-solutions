@@ -37,9 +37,8 @@ import { AppointmentForm } from "@/components/AppointmentForm";
 function Certifications() {
   const certs = [
     { icon: Award, t: "Government Licensed" },
-    { icon: ShieldCheck, t: "FSSAI Compliant" },
+    { icon: ShieldCheck, t: "FSSAI Compliance" },
     { icon: BadgeCheck, t: "Certified Technicians" },
-    { icon: HandHeart, t: "Fully Insured" },
   ];
   return (
     <section className="relative z-20 border-y border-border/60 bg-white">
@@ -452,7 +451,7 @@ function TrustSection() {
 /* ---------- 8. LOCAL AUTHORITY / SEO ---------- */
 
 export function LocalAuthority() {
-  const areas = ["Mumbai", "Navi Mumbai", "Thane", "Mira Road"];
+  const areas = ["Pan India"];
 
   return (
     <section className="bg-ivory-deep py-16 md:py-24 lg:py-32">

@@ -5,23 +5,24 @@ import Link from "next/link";
 import { ArrowRight, Clock, ShieldCheck, Tag } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 
-import zoneKitchen from "@/public/zone-kitchen.jpg";
-import zoneBedroom from "@/public/zone-bedroom.jpg";
-import zoneGarden from "@/public/zone-garden.jpg";
-import zoneWalls from "@/public/zone-walls.jpg";
-import zoneStorage from "@/public/zone-storage.jpg";
-import zoneCommercial from "@/public/zone-commercial.jpg";
+import cockroach from "@/public/cockroach-1.png";
+import bedbug from "@/public/bedbug-1.png";
+import mosquito from "@/public/mosquito-1.png";
+import grill from "@/public/grill-1.png";
+import rodent from "@/public/rodent-1.png";
+import fly from "@/public/fly-1.png"
+import bird from "@/public/bird-1.png"
 
 // Aligned exactly with the "What We Do" image graphic
 const HOMEPAGE_SERVICES = [
   {
-    name: "Cockroaches Management Services",
+    name: "Cockroach Management Services",
     slug: "cockroach-control",
     short: "Hidden colonies behind high-heat appliances and dark cabinets.",
     price: "From ₹999*",
     duration: "30–45 mins",
     warranty: "90-Day Warranty",
-    img: zoneKitchen,
+    img: cockroach,
   },
   {
     name: "Mosquitoes Management Services",
@@ -30,7 +31,7 @@ const HOMEPAGE_SERVICES = [
     price: "From ₹1,199*",
     duration: "45 mins",
     warranty: "Seasonal Plans",
-    img: zoneGarden,
+    img: mosquito,
   },
   {
     name: "Rodent Management Services",
@@ -39,7 +40,7 @@ const HOMEPAGE_SERVICES = [
     price: "From ₹1,499*",
     duration: "45–60 mins",
     warranty: "90-Day Warranty",
-    img: zoneStorage,
+    img: rodent,
   },
   {
     name: "Bed bug Management Services",
@@ -48,34 +49,37 @@ const HOMEPAGE_SERVICES = [
     price: "From ₹1,999*",
     duration: "1–2 hours",
     warranty: "15-Day Follow-Up",
-    img: zoneBedroom,
+    img: bedbug,
   },
   {
     name: "Fly Management Services",
     slug: "fly-management",
-    short: "Targeted baits, UV traps, and sanitation audits for a fly-free zone.",
+    short:
+      "Targeted baits, UV traps, and sanitation audits for a fly-free zone.",
     price: "From ₹1,299*",
     duration: "45 mins",
     warranty: "30-Day Warranty",
-    img: zoneCommercial,
+    img: fly,
   },
   {
     name: "Invisible Grill Installation",
     slug: "invisible-grill",
-    short: "High-tensile, rust-proof stainless steel cables for safety and unblocked views.",
+    short:
+      "High-tensile, rust-proof stainless steel cables for safety and unblocked views.",
     price: "Custom Quote",
     duration: "1-2 Days",
     warranty: "5-Year Warranty",
-    img: zoneWalls,
+    img: grill,
   },
   {
     name: "Bird Control Services",
     slug: "bird-control",
-    short: "Humane bird netting and spike installations to prevent roosting and droppings.",
+    short:
+      "Humane bird netting and spike installations to prevent roosting and droppings.",
     price: "Custom Quote",
     duration: "Half Day",
     warranty: "3-Year Warranty",
-    img: zoneCommercial,
+    img: bird,
   },
 ];
 
@@ -136,7 +140,7 @@ export function Services() {
 
                   {/* Compact Metrics Grid */}
                   <div className="my-5 grid grid-cols-2 gap-2.5 bg-ivory-deep/40 rounded-xl p-3.5 border border-border/40 text-xs">
-                    <div className="flex items-center gap-2">
+                    {/* <div className="flex items-center gap-2">
                       <Tag className="h-3.5 w-3.5 text-amber-warm shrink-0" />
                       <div>
                         <div className="text-[9px] uppercase tracking-wider text-muted-foreground font-semibold">
@@ -144,7 +148,7 @@ export function Services() {
                         </div>
                         <div className="font-bold text-primary">{s.price}</div>
                       </div>
-                    </div>
+                    </div> */}
                     <div className="flex items-center gap-2 border-l border-border/60 platform-measure pl-3">
                       <Clock className="h-3.5 w-3.5 text-amber-warm shrink-0" />
                       <div>
@@ -160,9 +164,9 @@ export function Services() {
 
                   {/* Context Footer Action */}
                   <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between border-t border-border/50 pt-4 mt-auto gap-3 sm:gap-0">
-                    <span className="text-[11px] font-semibold text-leaf tracking-wide flex items-center gap-1">
+                    {/* <span className="text-[11px] font-semibold text-leaf tracking-wide flex items-center gap-1">
                       <ShieldCheck className="h-3.5 w-3.5" /> {s.warranty}
-                    </span>
+                    </span> */}
 
                     <Link
                       href={`/services/${s.slug}`}

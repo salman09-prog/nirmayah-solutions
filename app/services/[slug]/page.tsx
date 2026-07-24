@@ -153,7 +153,7 @@ const SERVICE_DB: Record<string, any> = {
       },
     ],
     testimonial: {
-      q: "We had termites eating our modular kitchen. Nirmayah treated it in one afternoon without making a mess. A year later, not a single termite in sight.",
+      q: "We had termites eating our modular kitchen. Niramayah treated it in one afternoon without making a mess. A year later, not a single termite in sight.",
       author: "Priya Desai",
       loc: "Andheri West",
     },
@@ -571,7 +571,7 @@ const SERVICE_DB: Record<string, any> = {
       },
     ],
     testimonial: {
-      q: "Since switching to Nirmayah, our warehouse audits have been flawless. Their documentation is perfect and their response time is unmatched.",
+      q: "Since switching to Niramayah, our warehouse audits have been flawless. Their documentation is perfect and their response time is unmatched.",
       author: "Logistics Manager, TechSupply",
       loc: "Bhiwandi",
     },
@@ -1119,7 +1119,7 @@ export default function ServiceDetailPage({
                 Book Appointment
               </button>
               <a
-                href="https://wa.me/910000000000?text=Hi%20Nirmayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
+                href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-border bg-white px-6 sm:px-8 py-3.5 sm:py-4 text-sm font-bold text-primary hover:bg-secondary transition"
               >
                 <MessageCircle className="h-4 w-4 text-leaf" /> Chat on WhatsApp

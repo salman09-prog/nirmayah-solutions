@@ -11,7 +11,7 @@ export function MobileBar() {
           <PhoneCall className="h-4 w-4 text-leaf" /> Call
         </a>
         <a
-        href="https://wa.me/910000000000?text=Hi%20Nirmayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
+        href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
           className="flex flex-col items-center gap-1 rounded-xl bg-leaf py-2 text-[11px] font-semibold text-white"
         >
           <MessageCircle className="h-4 w-4" /> WhatsApp

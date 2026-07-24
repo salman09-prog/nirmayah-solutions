@@ -26,16 +26,16 @@ export const metadata: Metadata = {
     template: "%s | Niramayah Solutions",
   },
   description:
-    "Safe and effective pest control for homes and businesses in Mumbai, Navi Mumbai, and Thane. Book a free inspection with Nirmayah Solutions today.",
+    "Safe and effective pest control for homes and businesses in Mumbai, Navi Mumbai, and Thane. Book a free inspection with Niramayah Solutions today.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Nirmayah Solutions | Safe Pest Protection",
+    title: "Niramayah Solutions | Safe Pest Protection",
     description:
       "Premium family-safe pest control. Protecting homes, families and businesses with trained technicians and same-day inspections.",
     url: SITE_URL,
-    siteName: "Nirmayah Solutions",
+    siteName: "Niramayah Solutions",
     locale: "en_IN",
     type: "website",
     images: [
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Nirmayah Solutions Pest Control",
+        alt: "Niramayah Solutions Pest Control",
       },
     ],
   },
@@ -55,14 +55,14 @@ export default function RootLayout({
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Nirmayah Solutions",
+    name: "Niramayah Solutions",
     url: SITE_URL,
   };
 
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: "Nirmayah Solutions",
+    name: "Niramayah Solutions",
     telephone: "+910000000000",
     address: {
       "@type": "PostalAddress",
