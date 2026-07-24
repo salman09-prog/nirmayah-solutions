@@ -6,24 +6,40 @@ import { Reveal } from "@/components/Reveal";
 
 const FAQS = [
   {
-    q: "Are your treatments safe for children?",
-    a: "Yes. We use low-toxicity, odour-controlled formulations and apply them through targeted methods like gel baits and crack-and-crevice treatment — no fogging required indoors.",
+    q: "Are the chemicals safe?",
+    a: "Yes. We use government-approved chemicals from reputed manufacturers and apply them according to recommended safety guidelines.",
   },
   {
-    q: "Is the service safe for pets?",
-    a: "Absolutely. We use pet-safe products and your technician will walk you through any short waiting period before pets re-enter treated rooms.",
+    q: "Which chemicals do you use?",
+    a: "We use high-quality products manufactured by Ajay Biotech India Limited, Arbuda Agrochemicals Limited, and other approved manufacturers as required.",
+  },
+  {
+    q: "Are your treatments safe for children and pets?",
+    a: "Yes. We use low-toxicity, odour-controlled, and pet-safe formulations. Your technician will walk you through any short waiting period before re-entering treated rooms.",
+  },
+  {
+    q: "Do I need to leave my home?",
+    a: "Only for certain treatments. Our technician will advise based on the service.",
+  },
+  {
+    q: "How long does treatment take?",
+    a: "Usually between 30 minutes and 2 hours depending on the service.",
+  },
+  {
+    q: "Will pests disappear immediately?",
+    a: "Some pests die immediately, while others may take some time depending on the treatment.",
+  },
+  {
+    q: "Do you provide warranty?",
+    a: "Yes. Warranty depends on the selected treatment and service type.",
+  },
+  {
+    q: "Is inspection free?",
+    a: "Yes, for selected locations.",
   },
   {
     q: "How quickly can service be scheduled?",
     a: "Most inspections are scheduled within 24 hours. Treatments typically begin the same or next day.",
-  },
-  {
-    q: "How long does a treatment take?",
-    a: "A standard residential treatment takes 45–90 minutes. Commercial sites are scoped during the inspection.",
-  },
-  {
-    q: "Do you provide follow-up visits?",
-    a: "Yes — every treatment includes scheduled follow-ups, and our annual plans add quarterly preventive visits.",
   },
   {
     q: "Do you handle commercial properties?",
@@ -57,7 +73,7 @@ export function FAQ() {
                 <PhoneCall className="h-4 w-4" /> Call
               </a>
               <a
-              href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
+                href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-leaf px-4 py-2 text-sm font-medium text-white hover:opacity-95 transition"
@@ -113,7 +129,7 @@ export function FAQ() {
                 </p>
               </div>
               <a
-              href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
+                href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="shrink-0 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3.5 text-sm font-bold text-white shadow-soft hover:-translate-y-0.5 transition"

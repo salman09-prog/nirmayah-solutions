@@ -40,16 +40,21 @@ function Certifications() {
     { icon: ShieldCheck, t: "FSSAI Compliance" },
     { icon: BadgeCheck, t: "Certified Technicians" },
   ];
+
   return (
     <section className="relative z-20 border-y border-border/60 bg-white">
       <div className="mx-auto max-w-7xl px-5 md:px-8 py-8 md:py-0">
-        {/* Mobile: 2x2 grid with gaps. Desktop: 1x4 grid with vertical dividers */}
-        <div className="grid grid-cols-2 gap-y-8 gap-x-4 md:grid-cols-4 md:gap-y-0 md:divide-x md:divide-border/60">
+        {/* Changed md:grid-cols-4 to md:grid-cols-3 */}
+        <div className="grid grid-cols-2 gap-y-8 gap-x-4 md:grid-cols-3 md:gap-y-0 md:divide-x md:divide-border/60">
           {certs.map((c, i) => (
             <Reveal
               key={i}
               delay={i * 100}
-              className="flex flex-col items-center text-center gap-3 md:p-8"
+              // Added a dynamic class to center the 3rd item on mobile (col-span-2)
+              // but keep it standard on desktop (md:col-span-1)
+              className={`flex flex-col items-center text-center gap-3 md:p-8 ${
+                i === 2 ? "col-span-2 md:col-span-1" : ""
+              }`}
             >
               <c.icon className="h-8 w-8 text-leaf shrink-0" />
               <div className="text-xs sm:text-sm font-bold uppercase tracking-wider text-primary text-balance">
@@ -64,22 +69,21 @@ function Certifications() {
 }
 
 export function Story() {
-  // We mapped the second half of the client's text into the timeline design
   const timeline = [
     {
-      year: "The Promise",
-      title: "Methodical & Lasting Protection",
-      body: "Every engagement we take on is guided by that promise - methodical, safe, and lasting protection for our clients and their environments.",
+      year: "2021",
+      title: "The Foundation",
+      body: "Founded by Mr. Vishnu Pandey during the challenging COVID-19 pandemic. Our operations were further strengthened through the dedicated leadership of Mrs. Sunita Pandey and Mr. Kavi Arason.",
     },
     {
-      year: "The Reach",
-      title: "Protecting Diverse Environments",
-      body: "We operate across residential complexes, commercial establishments, healthcare facilities, hospitality chains, food processing units, and warehouses.",
+      year: "2026",
+      title: "Leadership Expansion",
+      body: "Mr. Sudhir Mishra joined as Co-Founder, bringing over 18 years of rich industry experience from PCI, ISS Hicare, and Arbuda Agrochemicals Ltd. to accelerate our growth and strategic vision.",
     },
     {
-      year: "The Approach",
-      title: "Global Standards, Local Practices",
-      body: "Our certified technicians combine global standards with locally adapted practices to deliver interventions that work - and that last.",
+      year: "Today",
+      title: "A United Vision",
+      body: "Under our combined leadership, we deliver scientifically driven, eco-conscious pest management to residential, commercial, industrial, healthcare, hospitality, and infrastructure sectors.",
     },
   ];
 
@@ -92,32 +96,49 @@ export function Story() {
             <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
               <FileText className="h-3.5 w-3.5" /> Our story
             </span>
-            <h2 className="mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
-              Every space deserves to be
+            <h2 className="mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl leading-[1.15]">
+              A healthy environment is the
               <span className="italic text-leaf block sm:inline">
                 {" "}
-                free from the threat of pests.
+                foundation of a healthy life.
               </span>
             </h2>
 
             <div className="mt-6 md:mt-8 space-y-4 md:space-y-5 text-sm md:text-base text-foreground/80 text-pretty">
               <p>
-                Niramayah Solutions was founded on a straightforward belief -
-                that every space where people live, work, and heal deserves to
-                be free from the threat of pests.
+                What began as a determined entrepreneurial journey has grown into
+                a trusted pest management company, driven by quality, integrity,
+                and customer satisfaction.
+              </p>
+              <p>
+                We combine technical expertise, quality products, and trained
+                professionals to provide professional pest management services
+                using safe, effective, and scientifically proven methods.
               </p>
             </div>
 
             <div className="mt-8 md:mt-10 rounded-2xl bg-ivory-deep p-6 border border-border">
-              <div className="flex items-center gap-3 mb-2">
+              <div className="flex items-center gap-3 mb-3">
                 <Heart className="h-5 w-5 text-leaf shrink-0" />
                 <h3 className="font-bold text-primary">
                   The Meaning of Niramayah
                 </h3>
               </div>
-              <p className="text-sm text-muted-foreground">
-                The name Niramayah itself speaks to our deepest purpose: rooted
-                in Sanskrit, it means free from disease.
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                Our name reflects our purpose, inspired by the Sanskrit prayer:
+                <br />
+                <br />
+                <strong className="text-primary font-medium tracking-wide">
+                  "सर्वे भवन्तु सुखिनः। सर्वे सन्तु निरामयाः॥"
+                </strong>
+                <br />
+                <span className="italic">
+                  "May all be happy. May all be free from illness."
+                </span>
+                <br />
+                <br />
+                This philosophy continues to guide every service we provide and
+                every relationship we build.
               </p>
             </div>
           </Reveal>
@@ -131,31 +152,31 @@ export function Story() {
                   alt="A family relaxing safely in their home"
                   className="h-64 sm:h-80 w-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/20 to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 text-white">
-                  <div className="text-[10px] sm:text-[11px] uppercase tracking-[0.2em] opacity-80">
+                  <div className="text-[10px] sm:text-[11px] uppercase tracking-[0.2em] opacity-90 font-medium">
                     Our Deepest Purpose
                   </div>
                   <div className="mt-1 font-display text-lg sm:text-xl">
-                    Free from disease.
+                    Free from illness.
                   </div>
                 </div>
               </div>
 
               {/* Added ml-4 on mobile so the timeline numbers don't bleed off screen */}
-              <ol className="mt-8 ml-4 md:ml-0 relative border-l border-border pl-6">
+              <ol className="mt-10 ml-4 md:ml-0 relative border-l border-border pl-6">
                 {timeline.map((t, i) => (
-                  <li key={t.year} className="relative pb-8 last:pb-0">
+                  <li key={t.year} className="relative pb-10 last:pb-0">
                     <span className="absolute -left-[33px] top-1 grid h-6 w-6 place-items-center rounded-full bg-gradient-leaf text-[10px] font-bold text-white shadow-soft">
                       {i + 1}
                     </span>
-                    <div className="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.18em] text-leaf">
+                    <div className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.18em] text-leaf">
                       {t.year}
                     </div>
                     <div className="mt-1 font-display text-base sm:text-lg text-primary">
                       {t.title}
                     </div>
-                    <p className="mt-1 text-xs sm:text-sm text-muted-foreground">
+                    <p className="mt-2 text-xs sm:text-sm text-muted-foreground leading-relaxed text-pretty">
                       {t.body}
                     </p>
                   </li>
@@ -722,7 +743,7 @@ export default function AboutClientPage() {
       <main>
         <Hero />
         <Certifications />
-        {/* <Story /> */}
+        <Story />
         <Values />
         {/* <HowWeWork /> */}
         {/* <TrustSection /> */}
