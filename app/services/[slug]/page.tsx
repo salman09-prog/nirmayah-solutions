@@ -34,6 +34,14 @@ import {
 
 import { AppointmentForm } from "@/components/AppointmentForm";
 import { MobileBar } from "@/components/layout/MobileBar";
+import cockroach from "@/public/cockroach-3.png"
+import termite from "@/public/termite.png"
+import rodent from "@/public/rodent-3.png"
+import bedbug from "@/public/bedbug-3.png"
+import mosquito from "@/public/mosquito-3.png"
+import fly from "@/public/fly-3.png"
+import grill from "@/public/grill-3.png"
+import birds from "@/public/birds-3.png"
 
 /* ---------- REVEAL ANIMATION ---------- */
 function Reveal({
@@ -73,13 +81,11 @@ function Reveal({
   );
 }
 
-/* ---------- MASSIVE CONVERSION-OPTIMIZED DATABASE ---------- */
 const SERVICE_DB: Record<string, any> = {
   "termite-control": {
     name: "Termite Control",
     tagline: "The Silent Destroyer",
-    heroImg:
-      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1600",
+    heroImg: termite, // Make sure 'termite' is imported/defined in your file
     description:
       "Termites secretly hollow out the structural integrity of your home from the inside. Our barrier treatment stops them at the source without filling your home with toxic fumes.",
     threatLevel: "High - Structural Damage",
@@ -159,11 +165,10 @@ const SERVICE_DB: Record<string, any> = {
     },
   },
 
-  "cockroach-control": {
+  "cockroach-management-services": {
     name: "Cockroach Control",
     tagline: "The Kitchen Invaders",
-    heroImg:
-      "https://images.unsplash.com/photo-1556910103-1c02745a872f?auto=format&fit=crop&q=80&w=1600",
+    heroImg: cockroach, // Make sure 'cockroach' is imported/defined
     description:
       "Fumigating kitchens is toxic and outdated. We use targeted gel baiting that is completely safe for food prep areas, children, and pets, while being absolutely lethal to roach colonies.",
     threatLevel: "Moderate - Health Risk",
@@ -233,11 +238,10 @@ const SERVICE_DB: Record<string, any> = {
     },
   },
 
-  "rodent-control": {
+  "rodent-management-services": {
     name: "Rodent Control",
     tagline: "The Property Damagers",
-    heroImg:
-      "https://images.unsplash.com/photo-1584824486516-0555a07fc511?auto=format&fit=crop&q=80&w=1600",
+    heroImg: rodent, // Make sure 'rodent' is imported/defined
     description:
       "Mice and rats spread disease, contaminate food, and cause serious fire hazards by gnawing on wires. We use a multi-tiered approach of exclusion and tamper-proof baiting to remove them.",
     threatLevel: "High - Disease & Fire Hazard",
@@ -306,11 +310,10 @@ const SERVICE_DB: Record<string, any> = {
     },
   },
 
-  "bed-bug-treatment": {
+  "bed-bug-management-services": {
     name: "Bed Bug Treatment",
     tagline: "The Sleep Disruptors",
-    heroImg:
-      "https://images.unsplash.com/photo-1522771731478-44fb10e48ee0?auto=format&fit=crop&q=80&w=1600",
+    heroImg: bedbug, // Make sure 'bedbug' is imported/defined
     description:
       "Bed bugs are notorious hitchhikers that ruin your peace of mind. Our thorough protocol targets both live bugs and hidden eggs in mattresses, furniture, and crevices to reclaim your sleep.",
     threatLevel: "Moderate - Severe Discomfort",
@@ -379,11 +382,10 @@ const SERVICE_DB: Record<string, any> = {
     },
   },
 
-  "mosquito-control": {
+  "mosquitoes-management-services": {
     name: "Mosquito Control",
     tagline: "The Airborne Threat",
-    heroImg:
-      "https://images.unsplash.com/photo-1558904541-efa843a96f0f?auto=format&fit=crop&q=80&w=1600",
+    heroImg: mosquito, // Make sure 'mosquito' is imported/defined
     description:
       "Beyond annoying bites, mosquitoes pose serious health risks like Dengue and Malaria. We target both breeding sources and resting areas to dramatically reduce populations around your property.",
     threatLevel: "Moderate - Health Risk",
@@ -601,6 +603,7 @@ const SERVICE_DB: Record<string, any> = {
     faqs: [{ q: "Is it safe?", a: "Yes." }],
     testimonial: { q: "Great service.", author: "Client", loc: "Mumbai" },
   },
+
   "wood-borer-treatment": {
     name: "Wood Borer Treatment",
     tagline: "The Furniture Eaters",
@@ -627,6 +630,204 @@ const SERVICE_DB: Record<string, any> = {
       q: "Saved my antique bed.",
       author: "Client",
       loc: "Mumbai",
+    },
+  },
+
+  // --- NEWLY ADDED SERVICES BELOW ---
+
+  "bird-control": {
+    name: "Bird Control Services",
+    tagline: "Humane & Effective Avian Deterrents",
+    heroImg: birds,
+    description:
+      "Pigeons and other birds can create severe hygiene issues and property damage with their droppings. Our humane netting and spiking solutions keep birds away without harming them, preserving your property's aesthetics and cleanliness.",
+    threatLevel: "Moderate - Hygiene & Property Damage",
+    warranty: "3-Year Netting Warranty",
+    safety: "100% Humane & Non-Lethal",
+    duration: "2–4 Hours",
+    prepTime: "15 Minutes",
+    signs: [
+      "Accumulation of bird droppings on balconies or AC units",
+      "Nesting materials in vents or corners",
+      "Constant cooing or bird noise",
+      "Foul odors from balconies",
+    ],
+    results: [
+      {
+        time: "Immediate",
+        desc: "Physical barrier prevents birds from landing or roosting instantly.",
+      },
+      {
+        time: "Ongoing",
+        desc: "Balconies and ledges remain clean, reducing disease risk and maintenance efforts.",
+      },
+    ],
+    protocol: [
+      {
+        t: "Site Assessment",
+        d: "We evaluate roosting patterns and measure the exact dimensions of balconies, ducts, or ledges.",
+        outcome:
+          "Custom-fit solutions that don't compromise building aesthetics.",
+      },
+      {
+        t: "Installation of Nets/Spikes",
+        d: "Using robust, UV-stabilized nets and weather-resistant spikes fastened securely with stainless steel hardware.",
+        outcome: "A durable barrier that withstands harsh weather conditions.",
+      },
+      {
+        t: "Sealing & Cleanup",
+        d: "We ensure all gaps are closed and the installation area is left spotless.",
+        outcome: "Immediate use of your clean, bird-free balcony.",
+      },
+    ],
+    prep: [
+      "Clear balconies of movable furniture or pots",
+      "Provide access to duct areas if required",
+    ],
+    faqs: [
+      {
+        q: "Will the net block my view?",
+        a: "We use high-quality, translucent nylon nets that are virtually invisible from a short distance and do not obstruct sunlight or ventilation.",
+      },
+      {
+        q: "Does this hurt the birds?",
+        a: "Not at all. Both our nets and anti-bird spikes are designed solely as physical deterrents to prevent landing, causing zero harm to the birds.",
+      },
+    ],
+    testimonial: {
+      q: "We finally have our balcony back! The netting is super neat, and we don't have to clean pigeon droppings every single morning anymore.",
+      author: "Kavita S.",
+      loc: "Chembur",
+    },
+  },
+
+  "invisible-grill-installation": {
+    name: "Invisible Grill Installation",
+    tagline: "Unobstructed Views, Uncompromised Safety",
+    heroImg: grill,
+    description:
+      "Enhance the safety of your home without sacrificing your beautiful views. Our high-tensile stainless steel invisible grills provide robust protection for children and pets on balconies and high-rise windows, seamlessly blending with modern architecture.",
+    threatLevel: "High - Fall Prevention & Safety",
+    warranty: "5-Year Rust & Tension Warranty",
+    safety: "High-Tensile SS316 Grade Steel",
+    duration: "3–6 Hours",
+    prepTime: "10 Minutes",
+    signs: [
+      "Open balconies posing risks to toddlers or pets",
+      "Desire for unobstructed views compared to traditional bulky MS grills",
+      "Need for modern aesthetic safety solutions",
+    ],
+    results: [
+      {
+        time: "Immediate",
+        desc: "Complete safety barrier installed, preventing accidental falls.",
+      },
+      {
+        time: "Ongoing",
+        desc: "Maintenance-free security that doesn't block ventilation or natural light.",
+      },
+    ],
+    protocol: [
+      {
+        t: "Precision Measurement",
+        d: "We take millimeter-accurate measurements of your balcony or window frames to custom-cut the tracks.",
+        outcome: "A flawless, gap-free installation.",
+      },
+      {
+        t: "Track Fixing",
+        d: "Heavy-duty aluminum tracks are firmly anchored into the concrete structure for maximum load-bearing capacity.",
+        outcome: "Guaranteed structural integrity.",
+      },
+      {
+        t: "Cable Tensioning",
+        d: "Nylon-coated, marine-grade stainless steel cables are threaded and machine-tensioned to prevent bending or spreading.",
+        outcome:
+          "A tough, resilient barrier that cannot be easily cut or forced open.",
+      },
+    ],
+    prep: [
+      "Remove pots or furniture from the balcony edges",
+      "Ensure society permissions for drilling are acquired if necessary",
+    ],
+    faqs: [
+      {
+        q: "Can my child push the wires apart?",
+        a: "No. The cables are machine-tensioned and spaced at strict intervals (usually 2 or 3 inches), making it impossible for a child to squeeze through or push them apart.",
+      },
+      {
+        q: "Will the wires rust over time?",
+        a: "We exclusively use SS316 marine-grade stainless steel with an anti-rust nylon coating, ensuring they withstand rain and coastal humidity without rusting.",
+      },
+    ],
+    testimonial: {
+      q: "We were terrified of letting our toddler on our 14th-floor balcony. The invisible grills look incredibly elegant, don't ruin the view, and give us complete peace of mind.",
+      author: "Sameer J.",
+      loc: "Worli",
+    },
+  },
+
+  "fly-management-services": {
+    name: "Fly Management",
+    tagline: "Hygiene Uncompromised",
+    heroImg: fly,
+    description:
+      "Flies are major vectors for diseases like Salmonella and E. coli. We employ a combination of targeted insecticidal baits, traps, and electronic fly killers (EFKs) to keep your residential or commercial space perfectly hygienic and fly-free.",
+    threatLevel: "Moderate - Contamination Risk",
+    warranty: "Service Guarantee & AMC",
+    safety: "Odourless & Non-Toxic Traps",
+    duration: "30–45 Minutes",
+    prepTime: "None",
+    signs: [
+      "Flies buzzing around food prep or dining areas",
+      "Maggots found in garbage bins",
+      "Compromised hygiene ratings in commercial kitchens",
+    ],
+    results: [
+      {
+        time: "Immediate",
+        desc: "Significant reduction in adult fly populations via knockdown sprays and traps.",
+      },
+      {
+        time: "Ongoing",
+        desc: "Strategic baiting and EFKs maintain a sterile, fly-free environment long-term.",
+      },
+    ],
+    protocol: [
+      {
+        t: "Sanitation Audit",
+        d: "We identify attractants like exposed garbage, decaying organic matter, and structural entry points.",
+        outcome: "Addresses the root cause of the infestation.",
+      },
+      {
+        t: "Baiting & Spraying",
+        d: "Odourless fly baits and residual sprays are applied to resting sites like walls and window frames.",
+        outcome:
+          "Continuous elimination of flies that land on treated surfaces.",
+      },
+      {
+        t: "Trap/EFK Installation",
+        d: "For commercial spaces, we strategically install UV Electronic Fly Killers or pheromone traps away from food zones.",
+        outcome: "24/7 automated monitoring and control.",
+      },
+    ],
+    prep: [
+      "Cover all exposed food and utensils",
+      "Empty garbage bins prior to treatment",
+    ],
+    faqs: [
+      {
+        q: "Is the spray safe around my kitchen?",
+        a: "Yes, we use targeted baits and safe residual treatments. For highly sensitive areas, we rely entirely on non-toxic traps and UV catchers.",
+      },
+      {
+        q: "Do you install Electronic Fly Killers for restaurants?",
+        a: "Yes, we provide end-to-end commercial fly management, including the supply, installation, and maintenance of regulatory-compliant EFKs.",
+      },
+    ],
+    testimonial: {
+      q: "Our bakery was constantly battling flies during the monsoon. Niramayah set up a combination of baits and a UV catcher. The place is completely clear now.",
+      author: "Rishabh K.",
+      loc: "Malad",
     },
   },
 };

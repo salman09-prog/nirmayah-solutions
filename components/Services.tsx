@@ -17,7 +17,7 @@ import bird from "@/public/bird-1.png"
 const HOMEPAGE_SERVICES = [
   {
     name: "Cockroach Management Services",
-    slug: "cockroach-control",
+    slug: "cockroach-management-services",
     short: "Hidden colonies behind high-heat appliances and dark cabinets.",
     price: "From ₹999*",
     duration: "30–45 mins",
@@ -26,7 +26,7 @@ const HOMEPAGE_SERVICES = [
   },
   {
     name: "Mosquitoes Management Services",
-    slug: "mosquito-control",
+    slug: "mosquitoes-management-services",
     short: "Foliage barrier sprays and source reduction breeding sweeps.",
     price: "From ₹1,199*",
     duration: "45 mins",
@@ -35,7 +35,7 @@ const HOMEPAGE_SERVICES = [
   },
   {
     name: "Rodent Management Services",
-    slug: "rodent-control",
+    slug: "rodent-management-services",
     short: "Contamination mapping, exclusion seals, and hidden pathways.",
     price: "From ₹1,499*",
     duration: "45–60 mins",
@@ -44,7 +44,7 @@ const HOMEPAGE_SERVICES = [
   },
   {
     name: "Bed bug Management Services",
-    slug: "bed-bug-treatment",
+    slug: "bed-bug-management-services",
     short: "Mattress-safe extraction and cycle-breaking hidden egg purges.",
     price: "From ₹1,999*",
     duration: "1–2 hours",
@@ -53,7 +53,7 @@ const HOMEPAGE_SERVICES = [
   },
   {
     name: "Fly Management Services",
-    slug: "fly-management",
+    slug: "fly-management-services",
     short:
       "Targeted baits, UV traps, and sanitation audits for a fly-free zone.",
     price: "From ₹1,299*",
@@ -63,7 +63,7 @@ const HOMEPAGE_SERVICES = [
   },
   {
     name: "Invisible Grill Installation",
-    slug: "invisible-grill",
+    slug: "invisible-grill-installation",
     short:
       "High-tensile, rust-proof stainless steel cables for safety and unblocked views.",
     price: "Custom Quote",
