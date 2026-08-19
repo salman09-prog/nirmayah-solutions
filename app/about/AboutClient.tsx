@@ -201,11 +201,11 @@ function Hero() {
       />
 
       <div className="relative z-10 mx-auto max-w-5xl px-5 text-center md:px-8">
-        <Reveal>
+        {/* <Reveal>
           <div className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white/60 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary shadow-soft backdrop-blur-md">
             <Sprout className="h-3.5 w-3.5 text-leaf" /> Our Story & Mission
           </div>
-        </Reveal>
+        </Reveal> */}
 
         <Reveal delay={100}>
           {/* Main Heading */}
@@ -656,10 +656,10 @@ export function FinalCTA() {
         />
         <div className="relative mx-auto max-w-4xl px-5 text-center md:px-8">
           <Reveal>
-            <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1 text-xs font-medium border border-white/20">
+            {/* <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1 text-xs font-medium border border-white/20">
               <Sparkles className="h-3.5 w-3.5 text-amber-warm" /> Ready when
               you are
-            </span>
+            </span> */}
             <h2 className="mt-5 sm:mt-6 font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl">
               Trusted pest protection starts with
               <span className="block italic text-amber-warm">

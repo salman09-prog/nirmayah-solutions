@@ -22,12 +22,12 @@ export function FinalCTA() {
       />
 
       <div className="relative mx-auto max-w-4xl px-5 text-center md:px-8">
-        <Reveal>
+        {/* <Reveal>
           <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-medium">
             <Sparkles className="h-3.5 w-3.5 text-amber-warm" /> Free inspection
             · No obligation
           </span>
-        </Reveal>
+        </Reveal> */}
         <Reveal delay={80}>
           <h2 className="mt-6 font-display text-4xl text-pretty md:text-6xl">
             Let's keep your home safe

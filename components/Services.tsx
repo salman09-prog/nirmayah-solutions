@@ -124,9 +124,9 @@ export function Services() {
                     className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent" />
-                  <div className="absolute top-4 left-4 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold text-primary tracking-wide shadow-soft">
+                  {/* <div className="absolute top-4 left-4 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold text-primary tracking-wide shadow-soft">
                     ✓ Verified Standard
-                  </div>
+                  </div> */}
                 </div>
 
                 {/* Core Context Block */}

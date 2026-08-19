@@ -27,7 +27,7 @@ export function CaseStudies() {
               <article className="overflow-hidden rounded-3xl border border-border bg-white shadow-soft">
                 <div className="relative h-48">
                   <Image src={c.img} alt={c.tag} className="h-full w-full object-cover" />
-                  <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-[11px] font-semibold text-primary">{c.tag}</span>
+                  {/* <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-[11px] font-semibold text-primary">{c.tag}</span> */}
                 </div>
                 <div className="space-y-4 p-6">
                   {[

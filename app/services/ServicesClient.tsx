@@ -290,10 +290,10 @@ export function ServiceOverview() {
                   className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent" />
-                <div className="absolute left-4 top-4 sm:left-5 sm:top-5 inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-white/95 px-2.5 py-1 sm:px-3 sm:py-1.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-leaf shadow-soft">
+                {/* <div className="absolute left-4 top-4 sm:left-5 sm:top-5 inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-white/95 px-2.5 py-1 sm:px-3 sm:py-1.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-leaf shadow-soft">
                   <Sparkles className="h-3 w-3 sm:h-3.5 sm:w-3.5" /> Featured
                   service
-                </div>
+                </div> */}
                 <div className="absolute bottom-4 left-4 sm:bottom-5 sm:left-5 right-4 sm:right-5 text-white">
                   <div className="text-[10px] sm:text-[11px] uppercase tracking-[0.2em] opacity-85">
                     Most requested
@@ -367,9 +367,9 @@ export function ServiceOverview() {
                         className="object-cover transition-transform duration-700 group-hover:scale-[1.06]"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent" />
-                      <div className="absolute left-3 top-3 sm:left-4 sm:top-4 grid h-8 w-8 sm:h-10 sm:w-10 place-items-center rounded-xl bg-white/95 text-leaf shadow-soft">
+                      {/* <div className="absolute left-3 top-3 sm:left-4 sm:top-4 grid h-8 w-8 sm:h-10 sm:w-10 place-items-center rounded-xl bg-white/95 text-leaf shadow-soft">
                         <s.icon className="h-4 w-4 sm:h-5 sm:w-5" />
-                      </div>
+                      </div> */}
                       <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 text-white font-display text-lg sm:text-xl">
                         {s.name}
                       </div>

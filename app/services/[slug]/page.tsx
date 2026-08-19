@@ -871,9 +871,9 @@ export default function ServiceDetailPage({
           <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-16 items-center">
             <div className="relative z-10">
               <Reveal delay={100}>
-                <div className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-amber-warm/30 bg-amber-warm/10 px-2.5 py-1 sm:px-3 sm:py-1 text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-amber-warm mb-4 sm:mb-6">
+                {/* <div className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-amber-warm/30 bg-amber-warm/10 px-2.5 py-1 sm:px-3 sm:py-1 text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-amber-warm mb-4 sm:mb-6">
                   {data.tagline}
-                </div>
+                </div> */}
                 <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-[76px] leading-[1.1] md:leading-[1.05] text-primary text-balance">
                   {data.name}
                 </h1>
@@ -1050,10 +1050,10 @@ export default function ServiceDetailPage({
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <Reveal>
             <div className="mb-10 sm:mb-16 md:text-center max-w-3xl md:mx-auto">
-              <span className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-sage/30 bg-white px-3 sm:px-3.5 py-1 text-[10px] sm:text-xs font-medium text-primary shadow-sm mb-3 sm:mb-4">
+              {/* <span className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-sage/30 bg-white px-3 sm:px-3.5 py-1 text-[10px] sm:text-xs font-medium text-primary shadow-sm mb-3 sm:mb-4">
                 <Microscope className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-leaf" />{" "}
                 Science Meets Safety
-              </span>
+              </span> */}
               <h2 className="font-display text-3xl sm:text-4xl text-primary md:text-5xl lg:text-6xl">
                 The Eradication{" "}
                 <span className="italic text-leaf">Protocol.</span>
@@ -1094,10 +1094,10 @@ export default function ServiceDetailPage({
         <div className="mx-auto max-w-5xl px-5 md:px-8">
           <Reveal>
             <div className="text-center mb-10 sm:mb-16">
-              <span className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-white/10 px-3 sm:px-3.5 py-1 text-[10px] sm:text-xs font-medium border border-white/20 mb-3 sm:mb-4">
+              {/* <span className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-white/10 px-3 sm:px-3.5 py-1 text-[10px] sm:text-xs font-medium border border-white/20 mb-3 sm:mb-4">
                 <Activity className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-amber-warm" />{" "}
                 Timeline
-              </span>
+              </span> */}
               <h2 className="font-display text-3xl sm:text-4xl md:text-5xl">
                 What happens{" "}
                 <span className="italic text-sage-soft block sm:inline">
