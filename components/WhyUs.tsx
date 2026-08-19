@@ -73,9 +73,9 @@ export function WhyUs() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal>
           <div className="mb-16">
-            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
+            {/* <span className="text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
               Why Choose Us
-            </span>
+            </span> */}
             <h2 className="mt-3 font-display text-4xl text-primary md:text-5xl">
               What Sets Niramayah Apart
             </h2>

@@ -37,9 +37,9 @@ export function IndustriesWeServe() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal>
           <div className="text-center mb-12">
-            <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
+            {/* <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
               Industries We Serve
-            </span>
+            </span> */}
             <h2 className="mt-4 font-display text-3xl sm:text-4xl text-primary">
               Trusted Across{" "}
               <span className="italic text-leaf">Every Sector</span>

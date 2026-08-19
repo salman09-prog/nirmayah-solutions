@@ -80,9 +80,9 @@ export function Reviews() {
         <div className="grid items-center gap-10 md:grid-cols-[1fr_1.2fr]">
           <Reveal>
             <div>
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
+              {/* <span className="text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
                 Loved by families
-              </span>
+              </span> */}
               <h2 className="mt-3 font-display text-4xl text-primary md:text-5xl">
                 A home is a feeling.{" "}
                 <span className="italic">We protect it.</span>

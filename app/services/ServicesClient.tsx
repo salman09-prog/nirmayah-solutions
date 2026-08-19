@@ -115,12 +115,12 @@ function ServicesHero() {
       />
 
       <div className="relative z-10 mx-auto max-w-5xl px-5 text-center md:px-8">
-        <Reveal>
+        {/* <Reveal>
           <div className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white/60 px-3 py-1.5 md:px-4 md:py-1.5 text-[10px] md:text-xs font-semibold uppercase tracking-wider text-primary shadow-soft backdrop-blur-md">
             <Sparkles className="h-3 w-3 md:h-3.5 md:w-3.5 text-amber-warm" />{" "}
             Specialized Treatments
           </div>
-        </Reveal>
+        </Reveal> */}
 
         <Reveal delay={100}>
           <h1 className="mt-6 md:mt-8 font-display text-4xl sm:text-5xl leading-[1.1] md:leading-[1.05] text-primary md:text-7xl lg:text-[80px] text-balance">
@@ -262,9 +262,9 @@ export function ServiceOverview() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
+            {/* <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
               <Bug className="h-3.5 w-3.5" /> What we treat
-            </span>
+            </span> */}
             <h2 className="mt-4 md:mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
               A service for every pest,{" "}
               <span className="italic text-leaf block sm:inline">
@@ -546,9 +546,9 @@ function Identification() {
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
+            {/* <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
               <Search className="h-3.5 w-3.5" /> Identify the pest
-            </span>
+            </span> */}
             <h2 className="mt-4 md:mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
               Don't know what it is?{" "}
               <span className="italic text-leaf block sm:inline">
@@ -689,9 +689,9 @@ function HowItWorks() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white px-3.5 py-1 text-xs font-medium text-primary">
+            {/* <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white px-3.5 py-1 text-xs font-medium text-primary">
               <Compass className="h-3.5 w-3.5" /> How the service works
-            </span>
+            </span> */}
             <h2 className="mt-4 md:mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
               Calm, clear,{" "}
               <span className="italic text-leaf">five quiet steps.</span>
@@ -771,9 +771,9 @@ function WhyChoose() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
+            {/* <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
               <ShieldCheck className="h-3.5 w-3.5" /> Why choose us
-            </span>
+            </span> */}
             <h2 className="mt-4 md:mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
               Professional standards that <br className="hidden sm:block" />
               <span className="italic text-leaf">protect your property.</span>
@@ -926,9 +926,9 @@ function Reviews() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
-            <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
+            {/* <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
               Verified Reviews
-            </span>
+            </span> */}
             <h2 className="mt-2 sm:mt-3 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
               Quiet trust,{" "}
               <span className="italic text-leaf">earned over years.</span>
@@ -1007,12 +1007,12 @@ export function FinalCTA() {
     <>
       <section className="relative overflow-hidden bg-ivory-deep py-16 md:py-24 lg:py-32 border-t border-border">
         <div className="relative mx-auto max-w-4xl px-5 text-center md:px-8">
-          <Reveal>
+          {/* <Reveal>
             <span className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-sage/30 bg-white px-3 sm:px-4 py-1.5 text-[10px] sm:text-xs font-medium shadow-sm">
               <Sparkles className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-amber-warm" />{" "}
               Free inspection · No obligation
             </span>
-          </Reveal>
+          </Reveal> */}
 
           <Reveal delay={80}>
             <h2 className="mt-5 sm:mt-6 font-display text-3xl sm:text-4xl text-primary md:text-6xl">

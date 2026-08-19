@@ -94,9 +94,9 @@ export function Story() {
         <div className="grid gap-14 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
           {/* LEFT COLUMN */}
           <Reveal>
-            <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
+            {/* <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
               <FileText className="h-3.5 w-3.5" /> Our story
-            </span>
+            </span> */}
             <h2 className="mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl leading-[1.15]">
               A healthy environment is the
               <span className="italic text-leaf block sm:inline">
@@ -277,9 +277,9 @@ export function Values() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white px-3.5 py-1 text-xs font-medium text-primary">
+            {/* <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white px-3.5 py-1 text-xs font-medium text-primary">
               <Compass className="h-3.5 w-3.5" /> What Drives Us
-            </span>
+            </span> */}
             <h2 className="mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
               Our Values & Commitments
             </h2>
@@ -481,9 +481,9 @@ export function LocalAuthority() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_1fr]">
           <Reveal>
-            <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white px-3.5 py-1 text-xs font-medium text-primary">
+            {/* <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white px-3.5 py-1 text-xs font-medium text-primary">
               <MapPin className="h-3.5 w-3.5" /> Local service, real presence
-            </span>
+            </span> */}
             <h2 className="mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
               Why Mumbai homes need <br />{" "}
               <span className="italic text-leaf">specialized care.</span>
@@ -563,9 +563,9 @@ export function SafetyPromise() {
                 className="h-full w-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-tr from-primary/40 via-transparent to-transparent" />
-              <div className="absolute left-4 top-4 sm:left-5 sm:top-5 inline-flex items-center gap-2 rounded-full bg-white/95 px-3 py-1.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-leaf shadow-soft">
+              {/* <div className="absolute left-4 top-4 sm:left-5 sm:top-5 inline-flex items-center gap-2 rounded-full bg-white/95 px-3 py-1.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-leaf shadow-soft">
                 <ShieldCheck className="h-3.5 w-3.5" /> Safety Promise
-              </div>
+              </div> */}
             </div>
 
             <div className="p-6 sm:p-8 md:p-12 flex flex-col justify-center">

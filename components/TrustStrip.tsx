@@ -1,16 +1,18 @@
 "use client";
 
-import { ShieldCheck, Bug, Rat, Home } from "lucide-react";
+import { ShieldCheck, Bug, Rat, Building2 } from "lucide-react";
 import { Reveal } from "@/components/Reveal"; // Adjust path if necessary
+import Link from "next/link";
 
 export function TrustStrip() {
+  // Added hrefs corresponding to the slugs in your SERVICE_DB
   const heroServices = [
-    { icon: ShieldCheck, label: "Pest Management services" },
-    { icon: Bug, label: "Termite Treatment" },
-    { icon: Rat, label: "Rodent Control" },
-    { icon: Bug, label: "Cockroach Elimination" },
-    { icon: Bug, label: "Bed Bug Treatment" },
-    { icon: Home, label: "Safe & Hygienic Environment" },
+    { icon: ShieldCheck, label: "General Pest Control", href: "/services/general-pest-management" },
+    { icon: Bug, label: "Termite Treatment", href: "/services/termite-control" },
+    { icon: Rat, label: "Rodent Control", href: "/services/rodent-management-services" },
+    { icon: Bug, label: "Cockroach Elimination", href: "/services/cockroach-management-services" },
+    { icon: Bug, label: "Bed Bug Treatment", href: "/services/bed-bug-management-services" },
+    { icon: Building2, label: "Commercial Pest Mgmt", href: "/services/commercial-pest-mgmt" },
   ];
 
   return (
@@ -23,14 +25,20 @@ export function TrustStrip() {
             <Reveal
               key={i}
               delay={i * 100}
-              className="flex flex-col items-center text-center gap-1.5 sm:gap-3 p-4 sm:p-6 md:p-6 lg:p-8"
+              // Removed padding/flex from Reveal to apply it to the Link for a better click target
+              className="group h-full block" 
             >
-              {/* Smaller icon on mobile */}
-              <c.icon className="h-6 w-6 sm:h-8 sm:w-8 text-leaf shrink-0" />
-              {/* Smaller text on mobile */}
-              <div className="text-[10px] sm:text-sm font-bold uppercase tracking-wider text-primary text-balance">
-                {c.label}
-              </div>
+              <Link 
+                href={c.href}
+                className="flex flex-col h-full items-center justify-center text-center gap-1.5 sm:gap-3 p-4 sm:p-6 md:p-6 lg:p-8 rounded-xl lg:rounded-none hover:bg-slate-50 transition-colors"
+              >
+                {/* Smaller icon on mobile, added subtle scale effect on hover */}
+                <c.icon className="h-6 w-6 sm:h-8 sm:w-8 text-leaf shrink-0 transition-transform duration-300 group-hover:scale-110" />
+                {/* Smaller text on mobile */}
+                <div className="text-[10px] sm:text-sm font-bold uppercase tracking-wider text-primary text-balance transition-colors group-hover:text-leaf">
+                  {c.label}
+                </div>
+              </Link>
             </Reveal>
           ))}
         </div>

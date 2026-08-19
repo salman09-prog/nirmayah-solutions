@@ -56,9 +56,9 @@ export function FAQ() {
         {/* Left Column: Sticky Header */}
         <Reveal>
           <div className="lg:sticky lg:top-24">
-            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
+            {/* <span className="text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
               FAQ
-            </span>
+            </span> */}
             <h2 className="mt-3 font-display text-4xl text-primary md:text-5xl">
               Everything you may want to know.
             </h2>

@@ -92,9 +92,9 @@ export function Services() {
         <div className="flex flex-wrap items-end justify-between gap-6 border-b border-border/40 pb-8">
           <Reveal>
             <div>
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
+              {/* <span className="text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
                 Comprehensive Protection
-              </span>
+              </span> */}
               <h2 className="mt-3 font-display text-4xl text-primary md:text-5xl">
                 What We Do
               </h2>

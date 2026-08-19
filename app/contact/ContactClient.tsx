@@ -86,12 +86,12 @@ function Hero() {
       />
 
       <div className="relative z-10 mx-auto max-w-6xl px-5 text-center md:px-8">
-        <Reveal>
+        {/* <Reveal>
           <div className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white/60 px-3 py-1.5 md:px-4 md:py-1.5 text-[10px] md:text-xs font-semibold uppercase tracking-wider text-primary shadow-soft backdrop-blur-md">
             <Sparkles className="h-3 w-3 md:h-3.5 md:w-3.5 text-amber-warm" />{" "}
             Fast, Safe & Reliable
           </div>
-        </Reveal>
+        </Reveal> */}
 
     <Reveal delay={100}>
           <h1 className="mt-6 md:mt-8 font-display text-4xl sm:text-5xl leading-[1.1] md:leading-[1.05] text-primary md:text-7xl lg:text-[80px] text-balance">
@@ -200,9 +200,9 @@ function QuickContact() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
+            {/* <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
               <Heart className="h-3.5 w-3.5" /> Reach us your way
-            </span>
+            </span> */}
             <h2 className="mt-4 md:mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
               Pick the channel{" "}
               <span className="italic text-leaf">that feels easiest.</span>
@@ -868,12 +868,12 @@ export function FinalCTA() {
         />
 
         <div className="relative mx-auto max-w-4xl px-5 text-center md:px-8">
-          <Reveal>
+          {/* <Reveal>
             <span className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-white/20 bg-white/10 px-3 sm:px-4 py-1.5 text-[10px] sm:text-xs font-medium shadow-sm backdrop-blur-sm">
               <Sparkles className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-amber-warm" />{" "}
               Top Rated in Mumbai
             </span>
-          </Reveal>
+          </Reveal> */}
 
           <Reveal delay={80}>
             <h2 className="mt-5 sm:mt-6 font-display text-3xl sm:text-4xl text-pretty md:text-6xl">

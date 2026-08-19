@@ -13,10 +13,22 @@ export function Footer() {
       h: "Services",
       items: [
         { label: "Termite Control", href: "/services/termite-control" },
-        { label: "Cockroach Control", href: "/services/cockroach-control" },
-        { label: "Rodent Control", href: "/services/rodent-control" },
-        { label: "Mosquito Control", href: "/services/mosquito-control" },
-        { label: "Bed Bug Treatment", href: "/services/bed-bug-treatment" },
+        {
+          label: "Cockroach Control",
+          href: "/services/cockroach-management-services",
+        },
+        {
+          label: "Rodent Control",
+          href: "/services/rodent-management-services",
+        },
+        {
+          label: "Mosquito Control",
+          href: "/services/mosquitoes-management-services",
+        },
+        {
+          label: "Bed Bug Treatment",
+          href: "/services/bed-bug-management-services",
+        },
         { label: "Commercial IPM", href: "/services/commercial-pest-mgmt" },
       ],
     },
@@ -108,7 +120,7 @@ export function Footer() {
                   <PhoneCall className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-leaf shrink-0" />{" "}
                   <span className="truncate">+91 91364 49149</span>
                 </a>
-                     <a
+                <a
                   href="tel:+910000000000"
                   className="flex items-center justify-center lg:justify-start gap-2 sm:gap-2.5 hover:text-leaf transition-colors"
                 >
@@ -147,9 +159,8 @@ export function Footer() {
                   <span className="leading-snug text-pretty text-center lg:text-left">
                     Headquarters <br />
                     <span className="text-[10px] sm:text-xs font-normal text-muted-foreground">
-                      Unit #3, The Heights
-                      Marol Maroshi Bus Depot,
-                      Andheri East, Mumbai-400059
+                      Unit #3, The Heights Marol Maroshi Bus Depot, Andheri
+                      East, Mumbai-400059
                     </span>
                   </span>
                 </a>
