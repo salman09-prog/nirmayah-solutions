@@ -475,14 +475,14 @@ function TrustSection() {
 
 export function LocalAuthority() {
   const areas = ["Pan India"];
-
   return (
     <section className="bg-ivory-deep py-16 md:py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_1fr]">
           <Reveal>
             {/* <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white px-3.5 py-1 text-xs font-medium text-primary">
-              <MapPin className="h-3.5 w-3.5" /> Local service, real presence
+              <MapPin className="h-3.5 w-3.5" />
+              Local service, real presence
             </span> */}
             <h2 className="mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl">
               Why Mumbai homes need <br />{" "}
@@ -521,7 +521,7 @@ export function LocalAuthority() {
           <Reveal delay={120}>
             <div className="relative overflow-hidden rounded-3xl border border-border bg-white shadow-glow h-[400px] w-full">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120563.85600213854!2d72.8258!3d19.2319!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b1029c7b5b5b%3A0x63351d18f572719d!2sMira%20Road%2C%20Thane%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+                src="https://maps.google.com/maps?q=Unit%20%233,%20The%20Heights%20Marol%20Maroshi%20Bus%20Depot,%20Andheri%20East,%20Mumbai-400059&t=&z=15&ie=UTF8&iwloc=&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}

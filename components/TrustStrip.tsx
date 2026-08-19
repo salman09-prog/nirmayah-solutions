@@ -1,18 +1,42 @@
 "use client";
 
-import { ShieldCheck, Bug, Rat, Building2 } from "lucide-react";
+import { ShieldCheck, Bug, Rat } from "lucide-react";
 import { Reveal } from "@/components/Reveal"; // Adjust path if necessary
 import Link from "next/link";
 
 export function TrustStrip() {
-  // Added hrefs corresponding to the slugs in your SERVICE_DB
+  // Strictly using only services from your provided SERVICE_DB
   const heroServices = [
-    { icon: ShieldCheck, label: "General Pest Control", href: "/services/general-pest-management" },
-    { icon: Bug, label: "Termite Treatment", href: "/services/termite-control" },
-    { icon: Rat, label: "Rodent Control", href: "/services/rodent-management-services" },
-    { icon: Bug, label: "Cockroach Elimination", href: "/services/cockroach-management-services" },
-    { icon: Bug, label: "Bed Bug Treatment", href: "/services/bed-bug-management-services" },
-    { icon: Building2, label: "Commercial Pest Mgmt", href: "/services/commercial-pest-mgmt" },
+    {
+      icon: Bug,
+      label: "Termite Treatment",
+      href: "/services/termite-control",
+    },
+    {
+      icon: Bug,
+      label: "Cockroach Control",
+      href: "/services/cockroach-management-services",
+    },
+    {
+      icon: Rat,
+      label: "Rodent Control",
+      href: "/services/rodent-management-services",
+    },
+    {
+      icon: Bug,
+      label: "Bed Bug Treatment",
+      href: "/services/bed-bug-management-services",
+    },
+    {
+      icon: Bug,
+      label: "Mosquito Control",
+      href: "/services/mosquitoes-management-services",
+    },
+    {
+      icon: ShieldCheck,
+      label: "Bird Control",
+      href: "/services/bird-control",
+    },
   ];
 
   return (
@@ -26,9 +50,9 @@ export function TrustStrip() {
               key={i}
               delay={i * 100}
               // Removed padding/flex from Reveal to apply it to the Link for a better click target
-              className="group h-full block" 
+              className="group h-full block"
             >
-              <Link 
+              <Link
                 href={c.href}
                 className="flex flex-col h-full items-center justify-center text-center gap-1.5 sm:gap-3 p-4 sm:p-6 md:p-6 lg:p-8 rounded-xl lg:rounded-none hover:bg-slate-50 transition-colors"
               >

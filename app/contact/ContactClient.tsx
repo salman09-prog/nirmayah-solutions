@@ -704,16 +704,7 @@ function InfoCard({
 
 /* ---------- 4. HIGH-CONVERSION MAPS INTEGRATION ---------- */
 function OfficeInfo() {
-  const areas = [
-    // "Andheri",
-    // "Borivali",
-    // "Bandra",
-    // "Goregaon",
-    // "Powai",
-    // "Thane",
-    // "Navi Mumbai",
-    "Pan India"
-  ];
+  const areas = ["Pan India"];
   const reasons = [
     "Govt. Approved Chemicals",
     "Safe for Children & Pets",
@@ -744,7 +735,6 @@ function OfficeInfo() {
       value: "Same-day on request",
     },
   ];
-
   return (
     <section className="bg-background py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
@@ -764,7 +754,8 @@ function OfficeInfo() {
                       key={area}
                       className="inline-flex items-center gap-1 sm:gap-1.5 text-[10px] sm:text-xs font-semibold bg-white border border-border text-primary px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-full shadow-sm"
                     >
-                      <Check className="h-3 w-3 text-leaf" /> {area}
+                      <Check className="h-3 w-3 text-leaf" />
+                      {area}
                     </span>
                   ))}
                 </div>
@@ -774,7 +765,7 @@ function OfficeInfo() {
                 className="relative h-[200px] sm:h-[250px] md:h-[300px] w-full rounded-xl sm:rounded-2xl overflow-hidden shadow-soft border border-border group"
               >
                 <iframe
-                  src="https://maps.google.com/maps?q=Mumbai,+Maharashtra+400001&t=&z=11&ie=UTF8&iwloc=&output=embed"
+                  src="https://maps.google.com/maps?q=Unit%20%233,%20The%20Heights%20Marol%20Maroshi%20Bus%20Depot,%20Andheri%20East,%20Mumbai-400059&t=&z=15&ie=UTF8&iwloc=&output=embed"
                   className="absolute inset-0 h-full w-full border-0 grayscale-[15%] contrast-[105%]"
                   allowFullScreen={false}
                   loading="lazy"
@@ -788,8 +779,8 @@ function OfficeInfo() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-full bg-white/95 px-4 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-sm font-semibold text-primary shadow-lg pointer-events-auto hover:bg-leaf hover:text-white transition-colors w-full justify-center"
                   >
-                    <Map className="h-3.5 w-3.5 sm:h-4 sm:w-4" /> Get Directions
-                    to HQ
+                    <Map className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                    Get Directions to HQ
                   </a>
                 </div>
               </Reveal>
@@ -815,7 +806,8 @@ function OfficeInfo() {
                 <h2 className="font-display text-3xl sm:text-4xl text-primary">
                   Calm, useful support —
                   <span className="block italic text-leaf">
-                    whenever you need us.
+                    {" "}
+                    whenever you need us.{" "}
                   </span>
                 </h2>
                 <p className="mt-4 sm:mt-5 text-sm sm:text-base text-foreground/80 text-pretty">
