@@ -1,23 +1,28 @@
 import type { Metadata } from "next";
-import { Inter, Fraunces } from "next/font/google";
+import { Lora, Manrope } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 
-const inter = Inter({
+const manrope = Manrope({
   subsets: ["latin"],
-  variable: "--font-sans",
+  variable: "--font-manrope",
   display: "swap",
-});
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-display",
-  display: "swap",
+  weight: ["400", "500", "600", "700", "800"],
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.niramayah.in";
+const lora = Lora({
+  subsets: ["latin"],
+  variable: "--font-lora",
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+});
+
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.niramayah.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -79,15 +84,18 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${fraunces.variable} h-full antialiased`}
+      className={`${manrope.variable} ${lora.variable} h-full antialiased`}
     >
       <head>
         <Script
           id="schema-website"
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteSchema),
+          }}
           strategy="beforeInteractive"
         />
+
         <Script
           id="schema-local-business"
           type="application/ld+json"
@@ -97,12 +105,12 @@ export default function RootLayout({
           strategy="beforeInteractive"
         />
       </head>
-      <body className="flex flex-col">
+
+      <body className="flex min-h-full flex-col font-sans">
         <Nav />
         <main className="min-h-full overflow-x-hidden">{children}</main>
         <Footer />
 
-        {/* Responsive WhatsApp Button Wrapper */}
         <div className="hidden md:block">
           <WhatsAppButton />
         </div>

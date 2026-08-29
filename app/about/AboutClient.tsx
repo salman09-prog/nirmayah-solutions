@@ -28,7 +28,7 @@ import {
   Leaf,
 } from "lucide-react";
 import Image from "next/image";
-import aboutUsImg from "@/public/about-us.jpeg"; 
+import aboutUsImg from "@/public/about-us.jpeg";
 
 import safetyPromise from "@/public/safety-promise.jpeg";
 import { MobileBar } from "@/components/layout/MobileBar";
@@ -107,9 +107,9 @@ export function Story() {
 
             <div className="mt-6 md:mt-8 space-y-4 md:space-y-5 text-sm md:text-base text-foreground/80 text-pretty">
               <p>
-                What began as a determined entrepreneurial journey has grown into
-                a trusted pest management company, driven by quality, integrity,
-                and customer satisfaction.
+                What began as a determined entrepreneurial journey has grown
+                into a trusted pest management company, driven by quality,
+                integrity, and customer satisfaction.
               </p>
               <p>
                 We combine technical expertise, quality products, and trained
@@ -553,7 +553,6 @@ export function SafetyPromise() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="overflow-hidden rounded-[2rem] sm:rounded-[2.5rem] border border-border bg-white shadow-glow">
           <div className="grid lg:grid-cols-2">
-            
             {/* FIXED: Replaced non-existent h-66/h-90 with standard h-72/h-96. 
                 Added lg:h-full so the image perfectly matches the text container's height on desktop. */}
             <div className="relative h-72 sm:h-96 lg:h-full lg:min-h-[450px] w-full">
@@ -594,7 +593,6 @@ export function SafetyPromise() {
                 </ul>
               </Reveal>
             </div>
-            
           </div>
         </div>
       </div>
@@ -673,24 +671,27 @@ export function FinalCTA() {
             </p>
 
             {/* Buttons stack cleanly on mobile */}
-            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+            {/* CTAs always remain in one row */}
+            <div className="mx-auto mt-8 grid w-full max-w-md grid-cols-2 gap-2.5 sm:flex sm:w-auto sm:max-w-none sm:items-center sm:justify-center sm:gap-3">
               <button
                 onClick={() => {
                   setIsModalOpen(true);
-                  document.body.style.overflow = "hidden"; // Prevent background scrolling
+                  document.body.style.overflow = "hidden";
                 }}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-gradient-amber px-7 py-3.5 text-sm font-bold text-accent-foreground shadow-amber transition hover:-translate-y-0.5"
+                className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full bg-gradient-amber px-2.5 py-3 text-[11px] font-bold text-accent-foreground shadow-amber transition hover:-translate-y-0.5 sm:w-auto sm:gap-2 sm:rounded-full sm:px-7 sm:py-3.5 sm:text-sm"
               >
-                Book Appointment <ArrowRight className="h-4 w-4" />
+                <span className="truncate">Book Appointment</span>
+                <ArrowRight className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
               </button>
+
               <a
                 href="tel:+910000000000"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-white/10 px-6 py-3.5 text-sm font-bold border border-white/20 hover:bg-white/15 transition"
+                className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-2.5 py-3 text-[11px] font-bold text-primary-foreground transition hover:bg-white/15 sm:w-auto sm:gap-2 sm:rounded-full sm:px-6 sm:py-3.5 sm:text-sm"
               >
-                <PhoneCall className="h-4 w-4" /> Call Now
+                <PhoneCall className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
+                <span className="truncate">Call Now</span>
               </a>
             </div>
-
             <div className="mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-3 md:gap-4 text-[10px] sm:text-xs md:text-sm font-medium text-white/80">
               <span className="flex items-center gap-1 sm:gap-1.5">
                 <Check className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-amber-warm" />{" "}

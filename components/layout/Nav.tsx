@@ -36,17 +36,24 @@ export function Nav() {
     <>
       <header className="sticky top-0 z-50 glass-card border-b border-border/60 bg-white/80 backdrop-blur-lg">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-8">
-          <Link href="/" className="flex items-center gap-2 md:gap-3">
+          <Link
+            href="/"
+            className="flex min-w-0 items-center gap-2 sm:gap-3"
+            aria-label="Niramayah Solutions home"
+          >
             <Image
               src={logo}
-              alt="Niramayah Solutions"
-              className="h-10 w-10 md:h-12 md:w-12 rounded-full object-contain bg-white p-1 shadow-soft"
+              alt=""
+              priority
+              className="h-9 w-9 shrink-0 rounded-full bg-white p-1 object-contain shadow-soft sm:h-10 sm:w-10 md:h-12 md:w-12"
             />
-            <div className="leading-tight hidden sm:block">
-              <div className="font-display text-base md:text-lg text-primary">
+
+            <div className="min-w-0 leading-tight">
+              <div className="truncate font-display text-[13px] text-primary sm:text-base md:text-lg">
                 Niramayah Solutions
               </div>
-              <div className="text-[9px] md:text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
+
+              <div className="truncate text-[7px] uppercase tracking-[0.13em] text-muted-foreground sm:text-[9px] sm:tracking-[0.18em] md:text-[10px]">
                 Healthy Home Protection
               </div>
             </div>

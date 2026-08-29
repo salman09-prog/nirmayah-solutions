@@ -1,10 +1,8 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
-/* Dark mode configuration */
 @custom-variant dark (&:is(.dark *));
 
-/* Tailwind v4 Inline Theme Configuration */
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -33,7 +31,6 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  /* Brand colors */
   --color-sage: var(--sage);
   --color-sage-soft: var(--sage-soft);
   --color-amber-warm: var(--amber-warm);
@@ -41,9 +38,9 @@
   --color-ivory-deep: var(--ivory-deep);
   --color-leaf: var(--leaf);
 
-  /* Typography */
-  --font-display: "Fraunces", Georgia, serif;
-  --font-sans: "Inter", system-ui, sans-serif;
+  /* Maps Tailwind font utilities to next/font variables */
+  --font-sans: var(--font-manrope);
+  --font-display: var(--font-lora);
 }
 
 /* CSS Variables */
@@ -118,18 +115,67 @@
   body {
     background: var(--background);
     color: var(--foreground);
-    font-family: var(--font-sans);
+    font-family: var(--font-manrope), system-ui, sans-serif;
     font-feature-settings: "ss01", "cv11";
     -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
+  /* Default Lora headings */
   h1,
   h2,
   h3,
   h4 {
-    font-family: var(--font-display);
-    letter-spacing: -0.02em;
-    font-weight: 500;
+    font-family: var(--font-lora), Georgia, serif;
+    font-weight: 600;
+    letter-spacing: -0.035em;
+    line-height: 1.08;
+  }
+
+  h1 {
+    letter-spacing: -0.055em;
+    line-height: 0.98;
+  }
+
+  h2 {
+    letter-spacing: -0.045em;
+    line-height: 1.04;
+  }
+
+  h3,
+  h4 {
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+  }
+
+  /* Default Manrope UI and content text */
+  p,
+  li,
+  a,
+  span,
+  small,
+  strong,
+  em,
+  button,
+  input,
+  textarea,
+  select,
+  label,
+  option,
+  textarea {
+    font-family: var(--font-manrope), system-ui, sans-serif;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button {
+    font-weight: 600;
+    letter-spacing: -0.01em;
   }
 }
 

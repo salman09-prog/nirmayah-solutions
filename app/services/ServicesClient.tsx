@@ -1024,24 +1024,27 @@ export function FinalCTA() {
 
           <Reveal delay={240}>
             {/* Mobile: Buttons stack and take full width. Desktop: Side-by-side */}
-            <div className="mt-7 sm:mt-9 flex flex-col sm:flex-row justify-center gap-3">
-              <a
-                href="tel:+910000000000"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-gradient-amber px-6 sm:px-7 py-3.5 text-sm font-semibold text-accent-foreground shadow-amber hover:-translate-y-0.5 transition"
-              >
-                <PhoneCall className="h-4 w-4" /> Call Now
-              </a>
+{/* CTAs stay in one row on every screen size */}
+<div className="mx-auto mt-7 grid w-full max-w-md grid-cols-2 gap-2.5 sm:mt-9 sm:flex sm:w-auto sm:max-w-none sm:justify-center sm:gap-3">
+  <a
+    href="tel:+910000000000"
+    className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full bg-gradient-amber px-2.5 py-3.5 text-[11px] font-semibold text-accent-foreground shadow-amber transition hover:-translate-y-0.5 sm:w-auto sm:gap-2 sm:px-7 sm:text-sm"
+  >
+    <PhoneCall className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
+    <span className="truncate">Call Now</span>
+  </a>
 
-              <button
-                onClick={() => {
-                  setIsModalOpen(true);
-                  document.body.style.overflow = "hidden";
-                }}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-primary/15 bg-white px-6 py-3.5 text-sm font-semibold text-primary hover:bg-secondary transition"
-              >
-                Book Appointment <ArrowRight className="h-4 w-4" />
-              </button>
-            </div>
+  <button
+    onClick={() => {
+      setIsModalOpen(true);
+      document.body.style.overflow = "hidden";
+    }}
+    className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full border border-primary/15 bg-white px-2.5 py-3.5 text-[11px] font-semibold text-primary transition hover:bg-secondary sm:w-auto sm:gap-2 sm:px-6 sm:text-sm"
+  >
+    <span className="truncate">Book Appointment</span>
+    <ArrowRight className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
+  </button>
+</div>
           </Reveal>
         </div>
       </section>
