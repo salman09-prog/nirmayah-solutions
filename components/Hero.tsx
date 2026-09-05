@@ -66,7 +66,7 @@ export function Hero() {
                   <ArrowRight className="h-3.5 w-3.5 shrink-0 transition-transform group-hover:translate-x-1 sm:h-4 sm:w-4" />
                 </button>
                 <a
-                  href="https://wa.me/910000000000?text=Hi%20Niramayah%20Team!%20I%20just%20submitted%20a%20request%20online%20and%20need%20urgent%20assistance."
+                  href="https://wa.me/919136449149?text=Hi%20Niramayah%20Team!%20I%20just%20submitted%20a%20request%20online%20and%20need%20urgent%20assistance."
                   target="_blank"
                   rel="noopener noreferrer"
                   /* Adjusted padding, font size, and gaps for mobile, restored with sm: prefixes for desktop */

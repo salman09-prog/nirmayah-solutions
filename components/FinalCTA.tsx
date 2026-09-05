@@ -44,13 +44,13 @@ export function FinalCTA() {
         <Reveal delay={240}>
           <div className="mt-9 flex flex-wrap justify-center gap-3">
             <a
-              href="tel:+910000000000"
+              href="tel:+919136449149"
               className="inline-flex items-center gap-2 rounded-full bg-white/10 px-6 py-3.5 text-sm font-semibold border border-white/20 hover:bg-white/15 transition"
             >
               <PhoneCall className="h-4 w-4" /> Call Now
             </a>
             <a
-              href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
+              href="https://wa.me/919136449149?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
               className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-primary hover:bg-white/90 transition"
             >
               <MessageCircle className="h-4 w-4 text-leaf" /> WhatsApp Us

@@ -86,12 +86,16 @@ export function WhyUs() {
           {features.map((f, i) => (
             <Reveal key={f.title} delay={i * 100}>
               <div className="rounded-3xl border border-border bg-white p-8 shadow-soft h-full hover:border-leaf/30 transition-colors">
-                <div className="grid h-12 w-12 place-items-center rounded-2xl bg-secondary text-leaf mb-6">
-                  <f.icon className="h-6 w-6" />
+                {/* Wrapped icon and title in a flex row */}
+                <div className="flex items-center gap-4 mb-4 sm:mb-5">
+                  <div className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-secondary text-leaf">
+                    <f.icon className="h-6 w-6" />
+                  </div>
+                  <h3 className="font-display text-xl text-primary leading-tight">
+                    {f.title}
+                  </h3>
                 </div>
-                <h3 className="font-display text-xl text-primary mb-3">
-                  {f.title}
-                </h3>
+
                 <p className="text-muted-foreground text-sm leading-relaxed">
                   {f.desc}
                 </p>

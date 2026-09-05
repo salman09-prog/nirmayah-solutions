@@ -1027,7 +1027,7 @@ export function FinalCTA() {
 {/* CTAs stay in one row on every screen size */}
 <div className="mx-auto mt-7 grid w-full max-w-md grid-cols-2 gap-2.5 sm:mt-9 sm:flex sm:w-auto sm:max-w-none sm:justify-center sm:gap-3">
   <a
-    href="tel:+910000000000"
+    href="tel:+919136449149"
     className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full bg-gradient-amber px-2.5 py-3.5 text-[11px] font-semibold text-accent-foreground shadow-amber transition hover:-translate-y-0.5 sm:w-auto sm:gap-2 sm:px-7 sm:text-sm"
   >
     <PhoneCall className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />

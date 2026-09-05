@@ -67,13 +67,13 @@ export function FAQ() {
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               <a
-                href="tel:+910000000000"
+                href="tel:+919136449149"
                 className="inline-flex items-center gap-2 rounded-full border border-primary/15 bg-white px-4 py-2 text-sm font-medium text-primary hover:bg-secondary transition"
               >
                 <PhoneCall className="h-4 w-4" /> Call
               </a>
               <a
-                href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
+                href="https://wa.me/919136449149?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-leaf px-4 py-2 text-sm font-medium text-white hover:opacity-95 transition"
@@ -129,7 +129,7 @@ export function FAQ() {
                 </p>
               </div>
               <a
-                href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
+                href="https://wa.me/919136449149?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="shrink-0 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3.5 text-sm font-bold text-white shadow-soft hover:-translate-y-0.5 transition"
