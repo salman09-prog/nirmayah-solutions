@@ -406,10 +406,12 @@ export function ServiceOverview() {
                         </div> */}
                       </div>
 
-                      <div className="mt-auto inline-flex items-center gap-1 text-xs sm:text-sm font-bold text-leaf group-hover:text-amber-warm transition-colors">
-                        View Details{" "}
-                        <ArrowRight className="h-3 w-3 sm:h-3.5 sm:w-3.5 transition-transform group-hover:translate-x-1" />
-                      </div>
+                      <Link
+                    href={`/services/${featured.slug}`}
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-gradient-amber px-6 py-3.5 text-sm font-semibold text-accent-foreground shadow-amber hover:-translate-y-0.5 transition"
+                  >
+                    View Protocol & Book <ArrowRight className="h-4 w-4" />
+                  </Link>
                     </div>
                   </article>
                 </Link>

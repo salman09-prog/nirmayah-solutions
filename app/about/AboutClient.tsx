@@ -108,8 +108,8 @@ export function Story() {
                 What began as a focused tactical initiative has grown into a
                 trusted pest management company built on quality, integrity, and
                 customer satisfaction. Our professional journey also includes
-                working across India and several international markets, including
-                Thailand, Vietnam, Malaysia, Nepal, and Kenya.
+                working across India and several international markets,
+                including Thailand, Vietnam, Malaysia, Nepal, and Kenya.
               </p>
             </div>
 
@@ -285,13 +285,20 @@ export function Values() {
           {values.map((v, i) => (
             <Reveal key={v.title} delay={i * 70}>
               <div className="group h-full rounded-3xl border border-border bg-white p-6 sm:p-7 shadow-soft transition hover:-translate-y-1 hover:shadow-glow">
-                <div className="grid h-12 w-12 place-items-center rounded-2xl bg-secondary text-leaf transition group-hover:bg-gradient-leaf group-hover:text-white">
-                  <v.icon className="h-5 w-5" />
+                {/* Flex container to keep Icon and Title side-by-side */}
+                <div className="flex items-center gap-4 mb-5">
+                  {/* Added shrink-0 to prevent the icon container from squishing */}
+                  <div className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-secondary text-leaf transition group-hover:bg-gradient-leaf group-hover:text-white">
+                    <v.icon className="h-5 w-5" />
+                  </div>
+
+                  {/* Removed mt-5 and added leading-tight for better alignment */}
+                  <div className="font-display text-xl text-primary leading-tight">
+                    {v.title}
+                  </div>
                 </div>
-                <div className="mt-5 font-display text-xl text-primary">
-                  {v.title}
-                </div>
-                <p className="mt-2 text-sm text-foreground/75 text-pretty">
+
+                <p className="text-sm text-foreground/75 text-pretty">
                   {v.body}
                 </p>
               </div>
