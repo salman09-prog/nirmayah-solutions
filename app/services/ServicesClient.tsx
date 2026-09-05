@@ -407,11 +407,11 @@ export function ServiceOverview() {
                       </div>
 
                       <Link
-                    href={`/services/${featured.slug}`}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-gradient-amber px-6 py-3.5 text-sm font-semibold text-accent-foreground shadow-amber hover:-translate-y-0.5 transition"
-                  >
-                    View Protocol & Book <ArrowRight className="h-4 w-4" />
-                  </Link>
+                        href={`/services/${featured.slug}`}
+                        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-gradient-amber px-6 py-3.5 text-sm font-semibold text-accent-foreground shadow-amber hover:-translate-y-0.5 transition"
+                      >
+                        View Protocol & Book <ArrowRight className="h-4 w-4" />
+                      </Link>
                     </div>
                   </article>
                 </Link>
@@ -701,7 +701,7 @@ function HowItWorks() {
           </div>
         </Reveal>
 
-        <div className="mt-10 md:mt-14">
+    <div className="mt-10 md:mt-14">
           {/* Responsive Grid: 1 col -> 2 cols -> 5 cols */}
           <div className="relative grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-5">
             <div
@@ -710,16 +710,24 @@ function HowItWorks() {
             />
             {STEPS.map((s, i) => (
               <Reveal key={s.n} delay={i * 90}>
-                <div className="relative h-full rounded-3xl border border-border bg-white p-5 sm:p-6 shadow-soft transition hover:-translate-y-1 hover:shadow-glow">
-                  <div className="relative z-10 grid h-12 w-12 sm:h-14 sm:w-14 place-items-center rounded-full bg-gradient-leaf text-white shadow-soft">
-                    <s.icon className="h-5 w-5 sm:h-6 sm:w-6" />
+                <div className="relative h-full rounded-3xl border border-border bg-white p-5 sm:p-6 shadow-soft transition hover:-translate-y-1 hover:shadow-glow flex flex-col">
+                  {/* New flex container for icon and serial number in one line */}
+                  <div className="flex items-center gap-3">
+                    {/* Icon container */}
+                    <div className="relative z-10 grid h-12 w-12 sm:h-14 sm:w-14 place-items-center rounded-full bg-gradient-leaf text-white shadow-soft">
+                      <s.icon className="h-5 w-5 sm:h-6 sm:w-6" />
+                    </div>
+                    {/* Serial Number div */}
+                    <div className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] text-leaf">
+                      {s.n}
+                    </div>
                   </div>
-                  <div className="mt-4 sm:mt-5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] text-leaf">
-                    {s.n}
-                  </div>
-                  <div className="mt-1 font-display text-base sm:text-lg text-primary">
+
+                  {/* Title div in its current place, now below the combined icon/serial number line */}
+                  <div className="mt-4 sm:mt-5 font-display text-base sm:text-lg text-primary">
                     {s.t}
                   </div>
+                  {/* Description */}
                   <p className="mt-1.5 sm:mt-2 text-xs sm:text-sm text-muted-foreground">
                     {s.d}
                   </p>
@@ -783,17 +791,26 @@ function WhyChoose() {
           </div>
         </Reveal>
 
-        <div className="mt-10 md:mt-14 grid gap-4 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
+  <div className="mt-10 md:mt-14 grid gap-4 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((v, i) => (
             <Reveal key={v.t} delay={i * 60}>
               <div className="group h-full rounded-3xl border border-border bg-white p-6 sm:p-7 shadow-soft transition hover:-translate-y-1 hover:shadow-glow">
-                <div className="grid h-10 w-10 sm:h-12 sm:w-12 place-items-center rounded-xl sm:rounded-2xl bg-secondary text-leaf transition group-hover:bg-gradient-leaf group-hover:text-white">
-                  <v.icon className="h-4 w-4 sm:h-5 sm:w-5" />
+                
+                {/* Flex container to keep Icon and Title side-by-side */}
+                <div className="flex items-center gap-3 sm:gap-4 mb-3 sm:mb-4">
+                  {/* Added shrink-0 to prevent squishing */}
+                  <div className="grid h-10 w-10 sm:h-12 sm:w-12 shrink-0 place-items-center rounded-xl sm:rounded-2xl bg-secondary text-leaf transition group-hover:bg-gradient-leaf group-hover:text-white">
+                    <v.icon className="h-4 w-4 sm:h-5 sm:w-5" />
+                  </div>
+                  
+                  {/* Removed mt-4/mt-5 and added leading-tight for proper vertical alignment */}
+                  <h3 className="font-display text-lg sm:text-xl text-primary leading-tight">
+                    {v.t}
+                  </h3>
                 </div>
-                <h3 className="mt-4 sm:mt-5 font-display text-lg sm:text-xl text-primary">
-                  {v.t}
-                </h3>
-                <p className="mt-1.5 sm:mt-2 text-xs sm:text-sm text-muted-foreground text-pretty">
+
+                {/* Removed mt-1.5/mt-2 since spacing is handled by the flex container's bottom margin */}
+                <p className="text-xs sm:text-sm text-muted-foreground text-pretty">
                   {v.d}
                 </p>
               </div>
@@ -1026,27 +1043,27 @@ export function FinalCTA() {
 
           <Reveal delay={240}>
             {/* Mobile: Buttons stack and take full width. Desktop: Side-by-side */}
-{/* CTAs stay in one row on every screen size */}
-<div className="mx-auto mt-7 grid w-full max-w-md grid-cols-2 gap-2.5 sm:mt-9 sm:flex sm:w-auto sm:max-w-none sm:justify-center sm:gap-3">
-  <a
-    href="tel:+919136449149"
-    className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full bg-gradient-amber px-2.5 py-3.5 text-[11px] font-semibold text-accent-foreground shadow-amber transition hover:-translate-y-0.5 sm:w-auto sm:gap-2 sm:px-7 sm:text-sm"
-  >
-    <PhoneCall className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
-    <span className="truncate">Call Now</span>
-  </a>
+            {/* CTAs stay in one row on every screen size */}
+            <div className="mx-auto mt-7 grid w-full max-w-md grid-cols-2 gap-2.5 sm:mt-9 sm:flex sm:w-auto sm:max-w-none sm:justify-center sm:gap-3">
+              <a
+                href="tel:+919136449149"
+                className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full bg-gradient-amber px-2.5 py-3.5 text-[11px] font-semibold text-accent-foreground shadow-amber transition hover:-translate-y-0.5 sm:w-auto sm:gap-2 sm:px-7 sm:text-sm"
+              >
+                <PhoneCall className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
+                <span className="truncate">Call Now</span>
+              </a>
 
-  <button
-    onClick={() => {
-      setIsModalOpen(true);
-      document.body.style.overflow = "hidden";
-    }}
-    className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full border border-primary/15 bg-white px-2.5 py-3.5 text-[11px] font-semibold text-primary transition hover:bg-secondary sm:w-auto sm:gap-2 sm:px-6 sm:text-sm"
-  >
-    <span className="truncate">Book Appointment</span>
-    <ArrowRight className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
-  </button>
-</div>
+              <button
+                onClick={() => {
+                  setIsModalOpen(true);
+                  document.body.style.overflow = "hidden";
+                }}
+                className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full border border-primary/15 bg-white px-2.5 py-3.5 text-[11px] font-semibold text-primary transition hover:bg-secondary sm:w-auto sm:gap-2 sm:px-6 sm:text-sm"
+              >
+                <span className="truncate">Book Appointment</span>
+                <ArrowRight className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
+              </button>
+            </div>
           </Reveal>
         </div>
       </section>
