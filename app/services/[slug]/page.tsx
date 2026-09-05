@@ -386,7 +386,7 @@ const SERVICE_DB: Record<string, any> = {
     },
   },
 
-  "mosquitoes-management-services": {
+  "mosquitoe-management-services": {
     name: "Mosquito Control",
     tagline: "The Airborne Threat",
     heroImg: mosquito,
