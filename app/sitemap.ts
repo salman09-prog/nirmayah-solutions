@@ -1,19 +1,18 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nirmayah.in';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.niramayah.in';
 
   // Your dynamic service routes
   const serviceSlugs = [
     'termite-control',
-    'cockroach-control',
-    'rodent-control',
-    'mosquito-control',
-    'bed-bug-treatment',
-    'ant-control',
-    'wood-borer-treatment',
-    'commercial-pest-mgmt',
-    'general-pest-management'
+    'cockroach-management-services',
+    'rodent-management-services',
+    'mosquitoe-management-services',
+    'bed-bug-management-services',
+    'fly-management-services',
+    'invisible-grill-installation',
+    'bird-control'
   ];
 
   const serviceUrls = serviceSlugs.map((slug) => ({

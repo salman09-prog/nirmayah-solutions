@@ -159,7 +159,7 @@ const SERVICES = [
   {
     id: "cockroach",
     name: "Cockroach Management Services",
-    slug: "cockroach-control",
+    slug: "cockroach-management-services",
     short: "Hidden colonies behind high-heat appliances and dark cabinets.",
     benefit:
       "We flush them out at the source, preventing recurring infestations.",
@@ -172,7 +172,7 @@ const SERVICES = [
   {
     id: "mosquito",
     name: "Mosquitoe Management Services",
-    slug: "mosquito-control",
+    slug: "mosquitoe-management-services",
     short: "Foliage barrier sprays and source reduction breeding sweeps.",
     benefit:
       "Reduces biting population immediately while breaking the breeding cycle.",
@@ -185,7 +185,7 @@ const SERVICES = [
   {
     id: "rodent",
     name: "Rodent Management Services",
-    slug: "rodent-control",
+    slug: "rodent-management-services",
     short: "Contamination mapping, exclusion seals, and hidden pathways.",
     benefit: "Secures entry points and eliminates nesting sites permanently.",
     // price: "From ₹1,499*",
@@ -197,7 +197,7 @@ const SERVICES = [
   {
     id: "bedbug",
     name: "Bed bug Management Services",
-    slug: "bed-bug-treatment",
+    slug: "bed-bug-management-services",
     short: "Mattress-safe extraction and cycle-breaking hidden egg purges.",
     benefit:
       "High-heat and targeted application to ensure complete eradication.",
@@ -210,7 +210,7 @@ const SERVICES = [
   {
     id: "fly",
     name: "Fly Management Services",
-    slug: "fly-management",
+    slug: "fly-management-services",
     short:
       "Targeted baits, UV traps, and sanitation audits for a fly-free zone.",
     benefit: "Ensures hygienic environments for food preparation areas.",
@@ -223,7 +223,7 @@ const SERVICES = [
   {
     id: "grill",
     name: "Invisible Grill Installation",
-    slug: "invisible-grill",
+    slug: "invisible-grill-installation",
     short:
       "High-tensile, rust-proof stainless steel cables for safety and unblocked views.",
     benefit:

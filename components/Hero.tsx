@@ -32,17 +32,9 @@ export function Hero() {
           className="pointer-events-none absolute -right-24 top-40 h-[360px] w-[360px] rounded-full bg-amber-warm/20 blur-3xl"
         />
 
-        {/* Added pb-16 lg:pb-32 here to make room for the overlapping box from the next section */}
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 pt-8 pb-16 md:px-8 lg:grid-cols-[1.05fr_1fr] lg:gap-14 lg:pt-12 lg:pb-32">
           {/* LEFT */}
           <div className="relative">
-            {/* <Reveal>
-              <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-white/70 px-4 py-1.5 text-xs font-medium text-primary">
-                <Sparkles className="h-3.5 w-3.5 text-amber-warm" /> Trusted by
-                5,000+ households
-              </span>
-            </Reveal> */}
-
             <Reveal delay={80}>
               <h1 className="mt-5 font-display text-4xl leading-[1.05] text-primary md:text-6xl lg:text-[68px]">
                 Protecting Spaces,
@@ -60,24 +52,28 @@ export function Hero() {
             </Reveal>
 
             <Reveal delay={240}>
-              <div className="mt-6 flex flex-col sm:flex-row flex-wrap items-center gap-3">
+              {/* Changed container to grid-cols-2 on mobile, flex on desktop */}
+              <div className="mt-6 grid grid-cols-2 gap-2 sm:flex sm:gap-3">
                 <button
                   onClick={() => {
                     setIsModalOpen(true);
                     document.body.style.overflow = "hidden";
                   }}
-                  className="w-full sm:w-auto group inline-flex items-center justify-center gap-2 rounded-full bg-gradient-amber px-7 py-3.5 text-sm font-semibold text-accent-foreground shadow-amber transition hover:-translate-y-0.5"
+                  /* Adjusted padding, font size, and gaps for mobile, restored with sm: prefixes for desktop */
+                  className="group inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-gradient-amber px-2 py-3 text-[11px] font-semibold tracking-tight text-accent-foreground shadow-amber transition hover:-translate-y-0.5 sm:w-auto sm:gap-2 sm:px-7 sm:py-3.5 sm:text-sm sm:tracking-normal"
                 >
-                  Book Appointment
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  <span className="truncate">Book Appointment</span>
+                  <ArrowRight className="h-3.5 w-3.5 shrink-0 transition-transform group-hover:translate-x-1 sm:h-4 sm:w-4" />
                 </button>
                 <a
                   href="https://wa.me/910000000000?text=Hi%20Niramayah%20Team!%20I%20just%20submitted%20a%20request%20online%20and%20need%20urgent%20assistance."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-primary/15 bg-white px-6 py-3.5 text-sm font-semibold text-primary hover:bg-secondary transition"
+                  /* Adjusted padding, font size, and gaps for mobile, restored with sm: prefixes for desktop */
+                  className="inline-flex w-full items-center justify-center gap-1.5 rounded-full border border-primary/15 bg-white px-2 py-3 text-[11px] font-semibold tracking-tight text-primary transition hover:bg-secondary sm:w-auto sm:gap-2 sm:px-6 sm:py-3.5 sm:text-sm sm:tracking-normal"
                 >
-                  <MessageCircle className="h-4 w-4 text-leaf" /> WhatsApp Us
+                  <MessageCircle className="h-3.5 w-3.5 shrink-0 text-leaf sm:h-4 sm:w-4" />
+                  <span className="truncate">WhatsApp Us</span>
                 </a>
               </div>
             </Reveal>
@@ -141,6 +137,7 @@ export function Hero() {
             className="absolute inset-0 bg-primary/40 backdrop-blur-sm"
             aria-hidden="true"
           />
+
           <div className="relative z-10 w-full max-w-2xl max-h-[90vh] overflow-y-auto scrollbar-thin rounded-3xl bg-white shadow-2xl">
             <button
               onClick={() => {
@@ -152,6 +149,7 @@ export function Hero() {
             >
               <X className="h-4 w-4" />
             </button>
+
             <div className="p-1">
               <AppointmentForm sourcePage="Homepage Hero" />
             </div>

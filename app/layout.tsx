@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Lora, Manrope } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
+
 import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -21,8 +22,7 @@ const lora = Lora({
   style: ["normal", "italic"],
 });
 
-const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://www.niramayah.in";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.niramayah.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -56,7 +56,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{ children: React.ReactNode }>) {
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -84,7 +86,8 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${manrope.variable} ${lora.variable} h-full antialiased`}
+      /* Added overflow-x-clip here to strictly prevent mobile shifting */
+      className={`${manrope.variable} ${lora.variable} h-full antialiased overflow-x-clip`}
     >
       <head>
         <Script
@@ -95,7 +98,6 @@ export default function RootLayout({
           }}
           strategy="beforeInteractive"
         />
-
         <Script
           id="schema-local-business"
           type="application/ld+json"
@@ -105,12 +107,12 @@ export default function RootLayout({
           strategy="beforeInteractive"
         />
       </head>
-
-      <body className="flex min-h-full flex-col font-sans">
+      {/* Changed overflow-x-hidden to overflow-x-clip and added w-full max-w-[100vw] */}
+      <body className="flex min-h-full flex-col font-sans overflow-x-clip w-full max-w-[100vw]">
         <Nav />
-        <main className="min-h-full overflow-x-hidden">{children}</main>
+        {/* Ensured main takes full width but never exceeds it */}
+        <main className="min-h-full w-full">{children}</main>
         <Footer />
-
         <div className="hidden md:block">
           <WhatsAppButton />
         </div>
