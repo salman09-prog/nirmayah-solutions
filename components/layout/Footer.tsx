@@ -164,7 +164,7 @@ export function Footer() {
                     <Mail className="h-4 w-4 shrink-0 text-leaf" />
 
                     <span className="break-all">
-                      [info@niramayahsolutions.in](mailto:info@niramayahsolutions.in)
+                      info@niramayahsolutions.in
                     </span>
                   </a>
                 </li>
@@ -284,7 +284,7 @@ export function Footer() {
                   <Mail className="h-4 w-4 shrink-0 text-leaf" />
 
                   <span className="break-all">
-                    [info@niramayahsolutions.in](mailto:info@niramayahsolutions.in)
+                    info@niramayahsolutions.in
                   </span>
                 </a>
               </li>

@@ -70,21 +70,22 @@ function Certifications() {
 }
 
 export function Story() {
+  // We mapped the detailed historical text provided by the client into the timeline design.
   const timeline = [
     {
       year: "2021",
-      title: "The Foundation",
-      body: "Founded by Mr. Vishnu Pandey during the challenging COVID-19 pandemic. Our operations were further strengthened through the dedicated leadership of Mrs. Sunita Pandey and Mr. Kavi Arason.",
+      title: "Niramayah Solutions is Founded",
+      body: "Niramayah Solutions was founded in 2021 by Mr. Vishnu Pandey during the COVID-19 pandemic with a vision of creating healthier, safer, and pest-free environments for homes, businesses, and industries. The organization was further strengthened through the contributions of Mrs. Sunita Pandey and Mr. Kavi Arason, who played a key role in establishing and expanding the business.",
     },
     {
       year: "2026",
-      title: "Leadership Expansion",
-      body: "Mr. Sudhir Mishra joined as Co-Founder, bringing over 18 years of rich industry experience from PCI, ISS Hicare, and Arbuda Agrochemicals Ltd. to accelerate our growth and strategic vision.",
+      title: "Co-Founder Sudhir Mishra Joins",
+      body: "In 2026, Mr. Sudhir Mishra joined as Co-Founder, bringing over 18 years of industry experience. Having built his career with PCI, ISS Hicare, and Arbuda Agrochemicals Ltd., where he last served as NSM (National Sales Manager), he has extensive expertise in operations, technical services, business development, sales leadership, and channel management.",
     },
     {
       year: "Today",
-      title: "A United Vision",
-      body: "Under our combined leadership, we deliver scientifically driven, eco-conscious pest management to residential, commercial, industrial, healthcare, hospitality, and infrastructure sectors.",
+      title: "Led by Experts, Driven by Science",
+      body: "Today, Mr. Vishnu Pandey serves as the Mentor, guiding the company's long-term vision and strategic direction. Niramayah Solutions is led by Co-Founder Sudhir Mishra, with support of Sunita Pandey and Kavi Arason. The company delivers scientifically driven, safe, eco-conscious, and effective pest management solutions across residential, commercial, industrial, healthcare, hospitality, and infrastructure sectors.",
     },
   ];
 
@@ -94,9 +95,6 @@ export function Story() {
         <div className="grid gap-14 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
           {/* LEFT COLUMN */}
           <Reveal>
-            {/* <span className="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-secondary px-3.5 py-1 text-xs font-medium text-primary">
-              <FileText className="h-3.5 w-3.5" /> Our story
-            </span> */}
             <h2 className="mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl leading-[1.15]">
               A healthy environment is the
               <span className="italic text-leaf block sm:inline">
@@ -105,16 +103,13 @@ export function Story() {
               </span>
             </h2>
 
-            <div className="mt-6 md:mt-8 space-y-4 md:space-y-5 text-sm md:text-base text-foreground/80 text-pretty">
+            <div className="mt-6 md:mt-8 space-y-4 md:space-y-5 text-sm md:text-base text-foreground/80 text-pretty leading-relaxed">
               <p>
-                What began as a determined entrepreneurial journey has grown
-                into a trusted pest management company, driven by quality,
-                integrity, and customer satisfaction.
-              </p>
-              <p>
-                We combine technical expertise, quality products, and trained
-                professionals to provide professional pest management services
-                using safe, effective, and scientifically proven methods.
+                What began as a focused tactical initiative has grown into a
+                trusted pest management company built on quality, integrity, and
+                customer satisfaction. Our professional journey also includes
+                working across India and several international markets, including
+                Thailand, Vietnam, Malaysia, Nepal, and Kenya.
               </p>
             </div>
 
@@ -125,8 +120,8 @@ export function Story() {
                   The Meaning of Niramayah
                 </h3>
               </div>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                Our name reflects our purpose, inspired by the Sanskrit prayer:
+              <p className="text-sm text-muted-foreground leading-relaxed text-pretty">
+                Our name is inspired by the Sanskrit prayer:
                 <br />
                 <br />
                 <strong className="text-primary font-medium tracking-wide">
@@ -138,8 +133,8 @@ export function Story() {
                 </span>
                 <br />
                 <br />
-                This philosophy continues to guide every service we provide and
-                every relationship we build.
+                This philosophy continues to inspire every service we provide
+                and every relationship we build.
               </p>
             </div>
           </Reveal>
@@ -159,8 +154,8 @@ export function Story() {
                   <div className="text-[10px] sm:text-[11px] uppercase tracking-[0.2em] opacity-90 font-medium">
                     Our Deepest Purpose
                   </div>
-                  <div className="mt-1 font-display text-lg sm:text-xl">
-                    Free from illness.
+                  <div className="mt-1 font-display text-lg sm:text-xl leading-tight">
+                    Free from disease.
                   </div>
                 </div>
               </div>
@@ -175,7 +170,7 @@ export function Story() {
                     <div className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.18em] text-leaf">
                       {t.year}
                     </div>
-                    <div className="mt-1 font-display text-base sm:text-lg text-primary">
+                    <div className="mt-1 font-display text-base sm:text-lg text-primary leading-snug">
                       {t.title}
                     </div>
                     <p className="mt-2 text-xs sm:text-sm text-muted-foreground leading-relaxed text-pretty">

@@ -166,7 +166,7 @@ function QuickContact() {
       icon: PhoneCall,
       label: "Phone",
       line: "Talk to a real human, anytime during service hours.",
-      href: "tel:+910000000000",
+      href: "tel:+919136449149",
       cta: "Call Now",
       external: false,
     },
@@ -174,7 +174,7 @@ function QuickContact() {
       icon: MessageCircle,
       label: "WhatsApp",
       line: "Chat with us, share photos, get quick guidance.",
-      href: "https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property.",
+      href: "https://wa.me/919136449149?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property.",
       cta: "Start Chat",
       external: true,
     },
@@ -182,19 +182,28 @@ function QuickContact() {
       icon: Mail,
       label: "Email",
       line: "Send details and we'll come back with a plan.",
-      href: "mailto:care@niramayah.in",
+      href: "mailto:info@niramayahsolutions.in",
       cta: "Email Us",
       external: false,
     },
     {
       icon: MapPin,
       label: "Headquarters",
-      line: "Visit our main office to discuss commercial contracts.",
+      line: (
+        <>
+          Unit #3, The Heights Marol
+          <br />
+          Maroshi Bus Depot, Andheri
+          <br />
+          East, Mumbai-400059
+        </>
+      ),
       href: MAPS_LINK,
       cta: "Get Directions",
       external: true,
     },
   ];
+  
   return (
     <section className="bg-background py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-5 md:px-8">

@@ -171,7 +171,7 @@ const SERVICES = [
   },
   {
     id: "mosquito",
-    name: "Mosquitoes Management Services",
+    name: "Mosquitoe Management Services",
     slug: "mosquito-control",
     short: "Foliage barrier sprays and source reduction breeding sweeps.",
     benefit:
@@ -624,7 +624,7 @@ function Identification() {
                             Not sure?
                           </div>
                           <a
-                            href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
+                            href="https://wa.me/919136449149?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
                             target="_blank"
                             rel="noopener noreferrer"
                             className="mt-1 flex items-center gap-1.5 text-[10px] sm:text-xs font-bold text-leaf hover:text-amber-warm transition-colors"
