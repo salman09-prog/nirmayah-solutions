@@ -341,7 +341,7 @@ export function ServiceOverview() {
 
                 <div className="mt-auto flex flex-wrap items-center gap-3">
                   <Link
-                    href={`/services/${featuredSlug}`}
+                    href={`/services/${featured.slug}`}
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-gradient-amber px-6 py-3.5 text-sm font-semibold text-accent-foreground shadow-amber hover:-translate-y-0.5 transition"
                   >
                     View Protocol & Book <ArrowRight className="h-4 w-4" />

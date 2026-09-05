@@ -93,7 +93,7 @@ function Hero() {
           </div>
         </Reveal> */}
 
-    <Reveal delay={100}>
+        <Reveal delay={100}>
           <h1 className="mt-6 md:mt-8 font-display text-4xl sm:text-5xl leading-[1.1] md:leading-[1.05] text-primary md:text-7xl lg:text-[80px] text-balance">
             One quick conversation. <br className="hidden sm:block" />
             <span className="italic text-leaf">Total peace of mind.</span>
@@ -203,7 +203,7 @@ function QuickContact() {
       external: true,
     },
   ];
-  
+
   return (
     <section className="bg-background py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
@@ -744,6 +744,7 @@ function OfficeInfo() {
       value: "Same-day on request",
     },
   ];
+
   return (
     <section className="bg-background py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
@@ -769,6 +770,7 @@ function OfficeInfo() {
                   ))}
                 </div>
               </Reveal>
+
               <Reveal
                 delay={100}
                 className="relative h-[200px] sm:h-[250px] md:h-[300px] w-full rounded-xl sm:rounded-2xl overflow-hidden shadow-soft border border-border group"
@@ -793,23 +795,27 @@ function OfficeInfo() {
                   </a>
                 </div>
               </Reveal>
+
               <Reveal delay={200}>
-                <h3 className="text-[10px] sm:text-sm font-bold uppercase tracking-widest text-primary mb-3 sm:mb-4 mt-1 sm:mt-2">
+                {/* Center-aligned heading on mobile, left-aligned on desktop */}
+                <h3 className="text-[10px] sm:text-sm font-bold uppercase tracking-widest text-primary mb-3 sm:mb-4 mt-1 sm:mt-2 text-center lg:text-left">
                   Why Customers Choose Us
                 </h3>
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-2 sm:gap-y-3 gap-x-2">
+                {/* 2 columns on mobile (creates a 3x2 grid), 3 columns on tablet/desktop */}
+                <ul className="grid grid-cols-2 md:grid-cols-3 gap-2 sm:gap-3">
                   {reasons.map((reason) => (
                     <li
                       key={reason}
-                      className="flex items-start gap-2 text-xs sm:text-sm font-medium text-foreground/80"
+                      className="flex flex-col items-center justify-center text-center gap-1.5 bg-white border border-border rounded-xl p-2.5 sm:p-3 shadow-sm text-[10px] sm:text-xs font-bold text-primary"
                     >
-                      <CheckCircle2 className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-leaf shrink-0 mt-0.5" />{" "}
+                      <CheckCircle2 className="h-4 w-4 sm:h-5 sm:w-5 text-leaf shrink-0" />
                       {reason}
                     </li>
                   ))}
                 </ul>
               </Reveal>
             </div>
+
             <div className="p-6 sm:p-8 md:p-12 flex flex-col justify-center">
               <Reveal>
                 <h2 className="font-display text-3xl sm:text-4xl text-primary">
@@ -824,6 +830,7 @@ function OfficeInfo() {
                   is answered by someone who can actually help. No call trees,
                   no chasing follow-ups.
                 </p>
+
                 <dl className="mt-6 sm:mt-8 grid gap-3 sm:gap-4 grid-cols-1 sm:grid-cols-2">
                   {items.map((it) => (
                     <div
@@ -885,27 +892,27 @@ export function FinalCTA() {
           </Reveal>
 
           <Reveal delay={240}>
-         {/* CTAs stay in one row on every screen size */}
-<div className="mx-auto mt-7 grid w-full max-w-md grid-cols-2 gap-2.5 sm:mt-9 sm:flex sm:w-auto sm:max-w-none sm:justify-center sm:gap-3">
-  <a
-    href="tel:+910000000000"
-    className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full bg-gradient-amber px-2.5 py-3.5 text-[11px] font-semibold text-accent-foreground shadow-amber transition hover:-translate-y-0.5 sm:w-auto sm:gap-2 sm:px-7 sm:text-sm"
-  >
-    <PhoneCall className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
-    <span className="truncate">Call Now</span>
-  </a>
+            {/* CTAs stay in one row on every screen size */}
+            <div className="mx-auto mt-7 grid w-full max-w-md grid-cols-2 gap-2.5 sm:mt-9 sm:flex sm:w-auto sm:max-w-none sm:justify-center sm:gap-3">
+              <a
+                href="tel:+910000000000"
+                className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full bg-gradient-amber px-2.5 py-3.5 text-[11px] font-semibold text-accent-foreground shadow-amber transition hover:-translate-y-0.5 sm:w-auto sm:gap-2 sm:px-7 sm:text-sm"
+              >
+                <PhoneCall className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
+                <span className="truncate">Call Now</span>
+              </a>
 
-  <button
-    onClick={() => {
-      setIsModalOpen(true);
-      document.body.style.overflow = "hidden";
-    }}
-    className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full border border-primary/15 bg-white px-2.5 py-3.5 text-[11px] font-semibold text-primary transition hover:bg-secondary sm:w-auto sm:gap-2 sm:px-6 sm:text-sm"
-  >
-    <span className="truncate">Book Appointment</span>
-    <ArrowRight className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
-  </button>
-</div>
+              <button
+                onClick={() => {
+                  setIsModalOpen(true);
+                  document.body.style.overflow = "hidden";
+                }}
+                className="inline-flex min-w-0 items-center justify-center gap-1.5 rounded-full border border-primary/15 bg-white px-2.5 py-3.5 text-[11px] font-semibold text-primary transition hover:bg-secondary sm:w-auto sm:gap-2 sm:px-6 sm:text-sm"
+              >
+                <span className="truncate">Book Appointment</span>
+                <ArrowRight className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
+              </button>
+            </div>
 
             <div className="mt-6 sm:mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-3 md:gap-4 text-[10px] sm:text-xs md:text-sm font-medium text-white/80">
               <span className="flex items-center gap-1 sm:gap-1.5">

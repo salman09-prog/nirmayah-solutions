@@ -34,14 +34,15 @@ import {
 
 import { AppointmentForm } from "@/components/AppointmentForm";
 import { MobileBar } from "@/components/layout/MobileBar";
-import cockroach from "@/public/cockroach-3.png"
-import termite from "@/public/termite.png"
-import rodent from "@/public/rodent-3.png"
-import bedbug from "@/public/bedbug-3.png"
-import mosquito from "@/public/mosquito-3.png"
-import fly from "@/public/fly-3.png"
-import grill from "@/public/grill-3.png"
-import birds from "@/public/birds-3.png"
+
+import cockroach from "@/public/cockroach-3.png";
+import termite from "@/public/termite.png";
+import rodent from "@/public/rodent-3.png";
+import bedbug from "@/public/bedbug-3.png";
+import mosquito from "@/public/mosquito-3.png";
+import fly from "@/public/fly-3.png";
+import grill from "@/public/grill-3.png";
+import birds from "@/public/birds-3.png";
 
 /* ---------- REVEAL ANIMATION ---------- */
 function Reveal({
@@ -55,9 +56,11 @@ function Reveal({
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState(false);
+
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+
     const io = new IntersectionObserver(
       ([e]) => {
         if (e.isIntersecting) {
@@ -70,6 +73,7 @@ function Reveal({
     io.observe(el);
     return () => io.disconnect();
   }, []);
+
   return (
     <div
       ref={ref}
@@ -85,7 +89,7 @@ const SERVICE_DB: Record<string, any> = {
   "termite-control": {
     name: "Termite Control",
     tagline: "The Silent Destroyer",
-    heroImg: termite, // Make sure 'termite' is imported/defined in your file
+    heroImg: termite,
     description:
       "Termites secretly hollow out the structural integrity of your home from the inside. Our barrier treatment stops them at the source without filling your home with toxic fumes.",
     threatLevel: "High - Structural Damage",
@@ -168,7 +172,7 @@ const SERVICE_DB: Record<string, any> = {
   "cockroach-management-services": {
     name: "Cockroach Control",
     tagline: "The Kitchen Invaders",
-    heroImg: cockroach, // Make sure 'cockroach' is imported/defined
+    heroImg: cockroach,
     description:
       "Fumigating kitchens is toxic and outdated. We use targeted gel baiting that is completely safe for food prep areas, children, and pets, while being absolutely lethal to roach colonies.",
     threatLevel: "Moderate - Health Risk",
@@ -241,7 +245,7 @@ const SERVICE_DB: Record<string, any> = {
   "rodent-management-services": {
     name: "Rodent Control",
     tagline: "The Property Damagers",
-    heroImg: rodent, // Make sure 'rodent' is imported/defined
+    heroImg: rodent,
     description:
       "Mice and rats spread disease, contaminate food, and cause serious fire hazards by gnawing on wires. We use a multi-tiered approach of exclusion and tamper-proof baiting to remove them.",
     threatLevel: "High - Disease & Fire Hazard",
@@ -313,7 +317,7 @@ const SERVICE_DB: Record<string, any> = {
   "bed-bug-management-services": {
     name: "Bed Bug Treatment",
     tagline: "The Sleep Disruptors",
-    heroImg: bedbug, // Make sure 'bedbug' is imported/defined
+    heroImg: bedbug,
     description:
       "Bed bugs are notorious hitchhikers that ruin your peace of mind. Our thorough protocol targets both live bugs and hidden eggs in mattresses, furniture, and crevices to reclaim your sleep.",
     threatLevel: "Moderate - Severe Discomfort",
@@ -385,7 +389,7 @@ const SERVICE_DB: Record<string, any> = {
   "mosquitoes-management-services": {
     name: "Mosquito Control",
     tagline: "The Airborne Threat",
-    heroImg: mosquito, // Make sure 'mosquito' is imported/defined
+    heroImg: mosquito,
     description:
       "Beyond annoying bites, mosquitoes pose serious health risks like Dengue and Malaria. We target both breeding sources and resting areas to dramatically reduce populations around your property.",
     threatLevel: "Moderate - Health Risk",
@@ -452,7 +456,7 @@ const SERVICE_DB: Record<string, any> = {
       loc: "Goregaon",
     },
   },
-  
+
   "ant-control": {
     name: "Ant Control",
     tagline: "The Relentless Foragers",
@@ -728,7 +732,6 @@ export default function ServiceDetailPage({
           aria-hidden
           className="pointer-events-none absolute -right-40 top-0 h-[400px] w-[400px] md:h-[600px] md:w-[600px] rounded-full bg-sage-soft/30 blur-[120px]"
         />
-
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <Reveal>
             <Link
@@ -774,24 +777,24 @@ export default function ServiceDetailPage({
               </Reveal>
 
               <Reveal delay={200}>
-                <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
-                  {/* MODAL TRIGGER BUTTON */}
+                {/* UPDATED: Changed from flex-col to grid-cols-2 for mobile CTA layout */}
+                <div className="mt-8 sm:mt-10 grid grid-cols-2 gap-2 sm:flex sm:gap-4">
                   <button
                     onClick={() => {
                       setIsModalOpen(true);
                       document.body.style.overflow = "hidden";
                     }}
-                    className="w-full sm:w-auto inline-flex justify-center items-center gap-2 rounded-full bg-gradient-amber px-6 sm:px-8 py-3.5 sm:py-4 text-sm font-semibold text-accent-foreground shadow-amber hover:-translate-y-0.5 transition"
+                    className="group inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-gradient-amber px-2 py-3 text-[11px] font-semibold tracking-tight text-accent-foreground shadow-amber hover:-translate-y-0.5 transition sm:w-auto sm:gap-2 sm:px-8 sm:py-4 sm:text-sm sm:tracking-normal"
                   >
-                    Book Appointment{" "}
-                    <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                    <span className="truncate">Book Appointment</span>
+                    <ArrowRight className="h-3.5 w-3.5 shrink-0 transition-transform group-hover:translate-x-1 sm:h-4 sm:w-4" />
                   </button>
                   <a
                     href="tel:+910000000000"
-                    className="w-full sm:w-auto inline-flex justify-center items-center gap-2 rounded-full border border-primary/15 bg-white px-6 sm:px-8 py-3.5 sm:py-4 text-sm font-semibold text-primary hover:bg-secondary transition"
+                    className="inline-flex w-full items-center justify-center gap-1.5 rounded-full border border-primary/15 bg-white px-2 py-3 text-[11px] font-semibold tracking-tight text-primary hover:bg-secondary transition sm:w-auto sm:gap-2 sm:px-8 sm:py-4 sm:text-sm sm:tracking-normal"
                   >
-                    <PhoneCall className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-leaf" />{" "}
-                    Call Pest Expert
+                    <PhoneCall className="h-3.5 w-3.5 shrink-0 text-leaf sm:h-4 sm:w-4" />
+                    <span className="truncate">Call Pest Expert</span>
                   </a>
                 </div>
               </Reveal>
@@ -832,7 +835,6 @@ export default function ServiceDetailPage({
                 </div>
               </div>
             </Reveal>
-
             <Reveal
               delay={200}
               className="flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-3 sm:gap-4 md:p-6 lg:p-8"
@@ -847,7 +849,6 @@ export default function ServiceDetailPage({
                 </div>
               </div>
             </Reveal>
-
             <Reveal
               delay={300}
               className="flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-3 sm:gap-4 md:p-6 lg:p-8"
@@ -862,7 +863,6 @@ export default function ServiceDetailPage({
                 </div>
               </div>
             </Reveal>
-
             <Reveal
               delay={400}
               className="flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-3 sm:gap-4 md:p-6 lg:p-8"
@@ -929,8 +929,7 @@ export default function ServiceDetailPage({
                 Science Meets Safety
               </span> */}
               <h2 className="font-display text-3xl sm:text-4xl text-primary md:text-5xl lg:text-6xl">
-                The Eradication{" "}
-                <span className="italic text-leaf">Protocol.</span>
+                The Eradication <span className="italic text-leaf">Protocol.</span>
               </h2>
             </div>
           </Reveal>
@@ -1052,6 +1051,7 @@ export default function ServiceDetailPage({
               Why Customers Choose Us
             </h2>
           </Reveal>
+
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
             {[
               { icon: ShieldCheck, t: "Govt. Approved Chemicals" },
@@ -1111,6 +1111,7 @@ export default function ServiceDetailPage({
               </h2>
             </div>
           </Reveal>
+
           <div className="space-y-3 sm:space-y-4">
             {data.faqs.map((faq: any, i: number) => (
               <Reveal key={i} delay={i * 50}>
@@ -1132,16 +1133,10 @@ export default function ServiceDetailPage({
       </section>
 
       {/* ---------- 10. BOOKING FORM (INLINE RENDERING) ---------- */}
-      {/* <section
-        id="inspection"
-        className="bg-background py-16 md:py-24 lg:py-32"
-      >
+      {/* <section id="inspection" className="bg-background py-16 md:py-24 lg:py-32" >
         <div className="mx-auto max-w-3xl px-5 md:px-8">
           <Reveal>
-            <AppointmentForm
-              sourcePage={`Service Page Inline: ${data.name}`}
-              prefilledService={data.name}
-            />
+            <AppointmentForm sourcePage={`Service Page Inline: ${data.name}`} prefilledService={data.name} />
           </Reveal>
         </div>
       </section> */}
@@ -1182,22 +1177,23 @@ export default function ServiceDetailPage({
               Book your free inspection today. No obligation. Same-day slots
               available.
             </p>
-            <div className="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4">
-              {/* MODAL TRIGGER BUTTON */}
+            {/* UPDATED: Changed from flex-col to grid-cols-2 for mobile CTA layout */}
+            <div className="grid grid-cols-2 justify-center gap-2 sm:flex sm:gap-4">
               <button
                 onClick={() => {
                   setIsModalOpen(true);
                   document.body.style.overflow = "hidden";
                 }}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 sm:px-8 py-3.5 sm:py-4 text-sm font-bold text-white shadow-glow hover:bg-primary/95 transition"
+                className="group inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-primary px-2 py-3 text-[11px] font-bold tracking-tight text-white shadow-glow hover:bg-primary/95 transition sm:w-auto sm:gap-2 sm:px-8 sm:py-4 sm:text-sm sm:tracking-normal"
               >
-                Book Appointment
+                <span className="truncate">Book Appointment</span>
               </button>
               <a
                 href="https://wa.me/910000000000?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-border bg-white px-6 sm:px-8 py-3.5 sm:py-4 text-sm font-bold text-primary hover:bg-secondary transition"
+                className="inline-flex w-full items-center justify-center gap-1.5 rounded-full border border-border bg-white px-2 py-3 text-[11px] font-bold tracking-tight text-primary hover:bg-secondary transition sm:w-auto sm:gap-2 sm:px-8 sm:py-4 sm:text-sm sm:tracking-normal"
               >
-                <MessageCircle className="h-4 w-4 text-leaf" /> Chat on WhatsApp
+                <MessageCircle className="h-3.5 w-3.5 shrink-0 text-leaf sm:h-4 sm:w-4" />
+                <span className="truncate">Chat on WhatsApp</span>
               </a>
             </div>
           </Reveal>

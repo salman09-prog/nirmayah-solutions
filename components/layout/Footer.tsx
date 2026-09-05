@@ -12,18 +12,12 @@ const services = [
     label: "Cockroach Control",
     href: "/services/cockroach-management-services",
   },
-  {
-    label: "Rodent Control",
-    href: "/services/rodent-management-services",
-  },
+  { label: "Rodent Control", href: "/services/rodent-management-services" },
   {
     label: "Mosquito Control",
     href: "/services/mosquitoes-management-services",
   },
-  {
-    label: "Bed Bug Treatment",
-    href: "/services/bed-bug-management-services",
-  },
+  { label: "Bed Bug Treatment", href: "/services/bed-bug-management-services" },
   { label: "Commercial IPM", href: "/services/commercial-pest-mgmt" },
 ];
 
@@ -82,18 +76,15 @@ export function Footer() {
                 alt="Niramayah Solutions"
                 className="h-14 w-14 shrink-0 rounded-full bg-white object-contain p-1 shadow-soft sm:h-12 sm:w-12"
               />
-
               <div className="text-center">
                 <div className="font-display text-xl text-primary sm:text-lg">
                   Niramayah Solutions
                 </div>
-
                 <div className="mt-0.5 text-[10px] uppercase tracking-[0.18em] text-muted-foreground sm:text-[9px]">
                   सुरक्षा की अदृश्य दिवार
                 </div>
               </div>
             </div>
-
             <p className="mt-4 max-w-sm text-center text-sm leading-6 text-muted-foreground text-pretty">
               Protecting homes, families, and businesses through safe,
               professional, and reliable pest management.
@@ -106,7 +97,6 @@ export function Footer() {
               <FooterHeading>Services</FooterHeading>
               <FooterLinks items={services} />
             </div>
-
             <div className="flex flex-col items-center text-center">
               <FooterHeading>Company</FooterHeading>
               <FooterLinks items={company} />
@@ -121,48 +111,39 @@ export function Footer() {
 
           {/* Contact section */}
           <div className="mt-8 flex flex-col items-center text-center">
-            <FooterHeading className="w-full translate-x-12 !text-left">
-              Contact
-            </FooterHeading>
-
-            <div className="mt-4 grid w-full grid-cols-2 gap-x-5">
+            <FooterHeading className="mb-4">Contact</FooterHeading>
+            <div className="grid w-full grid-cols-2 gap-x-5 text-left">
               {/* Contact details */}
-              <ul className="flex flex-col items-center space-y-3 text-center text-xs font-medium text-foreground/80 sm:text-sm">
+              <ul className="flex flex-col items-start space-y-4 text-xs font-medium text-foreground/80 sm:text-sm">
                 <li>
                   <a
                     href="tel:+919136449149"
-                    className="flex flex-col items-center gap-1.5 transition-colors hover:text-leaf"
+                    className="flex items-start gap-2 transition-colors hover:text-leaf"
                   >
-                    <PhoneCall className="h-4 w-4 shrink-0 text-leaf" />
-
+                    <PhoneCall className="h-4 w-4 shrink-0 text-leaf mt-0.5" />
                     <span className="leading-5">
-                      +91 91364 49149
-                      <br />
+                      +91 91364 49149 <br />
                       +91 91364 49150
                     </span>
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="https://wa.me/919136449149?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex flex-col items-center gap-1.5 transition-colors hover:text-leaf"
+                    className="flex items-center gap-2 transition-colors hover:text-leaf"
                   >
                     <MessageCircle className="h-4 w-4 shrink-0 text-leaf" />
-
                     <span>WhatsApp 7am — 10pm</span>
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="mailto:info@niramayahsolutions.in"
-                    className="flex flex-col items-center gap-1.5 transition-colors hover:text-leaf"
+                    className="flex items-center gap-2 transition-colors hover:text-leaf"
                   >
                     <Mail className="h-4 w-4 shrink-0 text-leaf" />
-
                     <span className="break-all">
                       info@niramayahsolutions.in
                     </span>
@@ -175,10 +156,9 @@ export function Footer() {
                 href={MAPS_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex flex-col items-center gap-1.5 text-center text-xs font-medium text-foreground/80 transition-colors hover:text-leaf sm:text-sm"
+                className="flex items-start gap-2 text-left text-xs font-medium text-foreground/80 transition-colors hover:text-leaf sm:text-sm"
               >
-                <MapPin className="h-4 w-4 shrink-0 text-leaf" />
-
+                <MapPin className="h-4 w-4 shrink-0 text-leaf mt-0.5" />
                 <span className="leading-snug">
                   Headquarters
                   <br />
@@ -207,18 +187,15 @@ export function Footer() {
                 alt="Niramayah Solutions"
                 className="h-12 w-12 shrink-0 rounded-full bg-white object-contain p-1 shadow-soft"
               />
-
               <div className="text-center">
                 <div className="font-display text-lg text-primary">
                   Niramayah Solutions
                 </div>
-
                 <div className="mt-0.5 text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
                   सुरक्षा की अदृश्य दिवार
                 </div>
               </div>
             </div>
-
             <p className="mt-5 max-w-xs text-center text-sm leading-6 text-muted-foreground text-pretty">
               Protecting homes, families, and businesses through safe,
               professional, and reliable pest management.
@@ -246,66 +223,53 @@ export function Footer() {
           {/* Contact */}
           <div className="flex flex-col items-center text-center">
             <FooterHeading>Contact</FooterHeading>
-
-            <ul className="mt-4 flex flex-col items-center space-y-4 text-center text-sm font-medium text-foreground/80">
+            {/* Added items-start and text-left here to align icons perfectly */}
+            <ul className="mt-4 inline-flex flex-col items-start space-y-4 text-left text-sm font-medium text-foreground/80">
               <li>
                 <a
                   href="tel:+919136449149"
-                  className="flex flex-col items-center gap-1.5 transition-colors hover:text-leaf"
+                  className="flex items-start gap-2 transition-colors hover:text-leaf"
                 >
-                  <PhoneCall className="h-4 w-4 shrink-0 text-leaf" />
-
+                  <PhoneCall className="h-4 w-4 shrink-0 text-leaf mt-0.5" />
                   <span className="leading-5">
-                    +91 91364 49149
-                    <br />
+                    +91 91364 49149 <br />
                     +91 91364 49150
                   </span>
                 </a>
               </li>
-
               <li>
                 <a
                   href="https://wa.me/919136449149?text=Hi%20Niramayah%20Solutions!%20I%20need%20help%20with%20a%20pest%20problem%20at%20my%20property."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex flex-col items-center gap-1.5 transition-colors hover:text-leaf"
+                  className="flex items-center gap-2 transition-colors hover:text-leaf"
                 >
                   <MessageCircle className="h-4 w-4 shrink-0 text-leaf" />
-
                   <span>WhatsApp 7am — 10pm</span>
                 </a>
               </li>
-
               <li>
                 <a
                   href="mailto:info@niramayahsolutions.in"
-                  className="flex flex-col items-center gap-1.5 transition-colors hover:text-leaf"
+                  className="flex items-center gap-2 transition-colors hover:text-leaf"
                 >
                   <Mail className="h-4 w-4 shrink-0 text-leaf" />
-
-                  <span className="break-all">
-                    info@niramayahsolutions.in
-                  </span>
+                  <span className="break-all">info@niramayahsolutions.in</span>
                 </a>
               </li>
-
               <li>
                 <a
                   href={MAPS_LINK}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex flex-col items-center gap-1.5 transition-colors hover:text-leaf"
+                  className="flex items-start gap-2 transition-colors hover:text-leaf"
                 >
-                  <MapPin className="h-4 w-4 shrink-0 text-leaf" />
-
+                  <MapPin className="h-4 w-4 shrink-0 text-leaf mt-0.5" />
                   <span className="leading-snug">
-                    Headquarters
-                    <br />
+                    Headquarters <br />
                     <span className="text-xs font-normal text-muted-foreground">
-                      Unit #3, The Heights Marol
-                      <br />
-                      Maroshi Bus Depot, Andheri
-                      <br />
+                      Unit #3, The Heights Marol <br />
+                      Maroshi Bus Depot, Andheri <br />
                       East, Mumbai-400059
                     </span>
                   </span>
@@ -321,16 +285,13 @@ export function Footer() {
             © {new Date().getFullYear()} Niramayah Solutions. Healthy Home
             Protection.
           </div>
-
           <div className="flex flex-wrap justify-center gap-4 font-medium sm:gap-5">
             <Link href="#" className="transition-colors hover:text-primary">
               Privacy
             </Link>
-
             <Link href="#" className="transition-colors hover:text-primary">
               Terms
             </Link>
-
             <Link href="#" className="transition-colors hover:text-primary">
               Warranty
             </Link>
