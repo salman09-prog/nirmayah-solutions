@@ -93,7 +93,7 @@ export function Story() {
     <section className="bg-background py-16 md:py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="grid gap-14 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
-          {/* LEFT COLUMN */}
+          {/* LEFT COLUM */}
           <Reveal>
             <h2 className="mt-5 font-display text-3xl sm:text-4xl text-primary md:text-5xl leading-[1.15]">
               A healthy environment is the
